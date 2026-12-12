@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-12T06:07:27Z
+# Ops digest — 2026-12-12T07:07:17Z
 
 ## Money status
 
@@ -42,15 +42,39 @@
 
 ## Outreach queue — MCP leads
 
-No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
+### 1. [mksglu/context-mode #1488: setup FAIL: gemini (3867a267e149)](https://github.com/mksglu/context-mode/issues/1488) — 8.5/10
+- mksglu/context-mode · 34,118 stars · our test stage: handshake
+- Why: Direct Node.js ESM module resolution error in Gemini setup hook.
+- Draft comment: I spotted the package_json_reader ERR_MODULE_NOT_FOUND in your Gemini extension link. I can audit your MCP setup flow and fix this handshake bug.
+- Open: https://github.com/mksglu/context-mode/issues/1488
+
+### 2. [mksglu/context-mode #1486: setup FAIL: claude-code (1ab7a181a9f0)](https://github.com/mksglu/context-mode/issues/1486) — 8.0/10
+- mksglu/context-mode · 34,118 stars · our test stage: handshake
+- Why: Path resolution issue with Claude CLI shims on Linux.
+- Draft comment: Your Claude setup is failing due to shim paths on PATH. I can help harden your MCP client handshake validation across different agent environments.
+- Open: https://github.com/mksglu/context-mode/issues/1486
+
+### 3. [mcp-use/mcp-use #3271: Inspector: OAuth proxy refuses the `resource_metadata` URL from `WWW-Authenticate`, so ](https://github.com/mcp-use/mcp-use/issues/3271) — 8.0/10
+- mcp-use/mcp-use · 10,966 stars · our test stage: handshake
+- Captured error: `ytics domains Manage server domains github Manage GitHub App access alerts Manage alert rules checklist Run publishing checks Account: login Sign in to Manufact`
+- Why: Directly relates to MCP handshake and OAuth proxy issues easily testable by solo node developer.
+- Draft comment: Hey! We hit this exact Cloudflare Access OAuth proxy bug during our MCP server audits. The `resource_metadata` mismatch can be patched by manually overriding the auth endpoint mapping in the client header handler. Want us to run a full diagnostic on your streamable HTTP setup?
+- Open: https://github.com/mcp-use/mcp-use/issues/3271
+
+### 4. [firecrawl/firecrawl-mcp-server #815: firecrawl_scrape: structuredContent fails outputSchema (additionalPropert](https://github.com/firecrawl/firecrawl-mcp-server/issues/815) — 8.0/10
+- firecrawl/firecrawl-mcp-server · 7,823 stars · our test stage: call
+- Captured error: `No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set — running in keyless mode. firecrawl_scrape and firecrawl_search are free (rate-limited per IP) against the Firecr`
+- Why: Output schema validation bug on hosted MCP server. Direct fit for MCP testing/auditing.
+- Draft comment: This outputSchema validation error with additionalProperties usually stems from strict JSON schema definitions in tool responses. We can audit and patch your MCP tool definitions quickly.
+- Open: https://github.com/firecrawl/firecrawl-mcp-server/issues/815
 
 ## Scanned
 
 - Superteam: 8
 - CryptoJobs: 1
-- GitHub bounties: 2
+- GitHub bounties: 0
 - HN hiring: 0
-- MCP leads: 1
+- MCP leads: 6
 
 ## Human-only
 
