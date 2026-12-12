@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-12T19:07:21Z
+# Ops digest — 2026-12-12T20:07:15Z
 
 ## Money status
 
@@ -29,7 +29,7 @@
 - Open: https://superteam.fun/earn/listing/superteam-uk-internships-with-startups
 
 ### 4. [Build Station: Winter Challenge | Race Updates](https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates) — 1.0/10
-- Superteam · $1,000 USDC · due 2027-01-19 · 61 submissions/comments
+- Superteam · $1,000 USDC · due 2027-01-19 · 63 submissions/comments
 - Why: Requires video content creation and community engagement, not technical development.
 - Draft first line: N/A
 - Open: https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates
@@ -42,7 +42,29 @@
 
 ## Outreach queue — MCP leads
 
-No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
+### 1. [mksglu/context-mode #1492: setup FAIL: qwen (aa1ad8d76bbc)](https://github.com/mksglu/context-mode/issues/1492) — 9.0/10
+- mksglu/context-mode · 34,118 stars · our test stage: handshake
+- Why: Classic MCP setup failure; perfect candidate for a quick audit and fix.
+- Draft comment: I can audit your context-mode setup to resolve the Qwen module resolution error. I'll verify your MCP server handshake and environment pathing to ensure all agents initialize correctly.
+- Open: https://github.com/mksglu/context-mode/issues/1492
+
+### 2. [mksglu/context-mode #1488: setup FAIL: gemini (3867a267e149)](https://github.com/mksglu/context-mode/issues/1488) — 8.5/10
+- mksglu/context-mode · 34,118 stars · our test stage: handshake
+- Why: Direct Node.js ESM module resolution error in Gemini setup hook.
+- Draft comment: I spotted the package_json_reader ERR_MODULE_NOT_FOUND in your Gemini extension link. I can audit your MCP setup flow and fix this handshake bug.
+- Open: https://github.com/mksglu/context-mode/issues/1488
+
+### 3. [mksglu/context-mode #1486: setup FAIL: claude-code (1ab7a181a9f0)](https://github.com/mksglu/context-mode/issues/1486) — 8.0/10
+- mksglu/context-mode · 34,118 stars · our test stage: handshake
+- Why: Path resolution issue with Claude CLI shims on Linux.
+- Draft comment: Your Claude setup is failing due to shim paths on PATH. I can help harden your MCP client handshake validation across different agent environments.
+- Open: https://github.com/mksglu/context-mode/issues/1486
+
+### 4. [mksglu/context-mode #1484: setup FAIL: claude-code (7add70286275)](https://github.com/mksglu/context-mode/issues/1484) — 7.5/10
+- mksglu/context-mode · 34,118 stars · our test stage: handshake
+- Why: Timeout or unhandled exit in Claude setup hook.
+- Draft comment: The Claude setup hook timed out during initialization. I specialize in debugging MCP server handhooks and async startup sequences.
+- Open: https://github.com/mksglu/context-mode/issues/1484
 
 ## Scanned
 
@@ -50,7 +72,7 @@ No lead scored 5+/10 this run. Automated setup reports are not buyers; do not ch
 - CryptoJobs: 1
 - GitHub bounties: 0
 - HN hiring: 0
-- MCP leads: 1
+- MCP leads: 6
 
 ## Human-only
 
