@@ -157,4 +157,6 @@ Verified via HTML file `site/google9f09114e25b7f264.html` (already committed; do
   GSC accepted it (**"Sitemap submitted successfully"**) and created a separate row. It still
   shows "Couldn't fetch" immediately, but with no last-read timestamp yet — give it 24h.
 - If the variant is also stuck, next step is a `sitemap-index.xml` wrapper; avoid removing and
-  re-verifying the property.
+  re-verifying the property. The wrapper is now deployed at
+  `https://vedanshio.github.io/cash-register/sitemap-index.xml` (one child, the existing
+  `sitemap.xml`) but **not submitted yet**; submit only if the 12/14 recheck still fails.
