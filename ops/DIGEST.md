@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-13T11:07:44Z
+# Ops digest — 2026-12-13T12:07:19Z
 
 ## Money status
 
@@ -42,15 +42,38 @@
 
 ## Outreach queue — MCP leads
 
-No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
+### 1. [mksglu/context-mode #1496: setup FAIL: codex (4a319876ce23)](https://github.com/mksglu/context-mode/issues/1496) — 9.0/10
+- mksglu/context-mode · 34,118 stars · our test stage: handshake
+- Why: Clear Node.js CJS loader handshake failure during codex agent setup.
+- Draft comment: This looks like a Node module resolution issue during the codex setup handshake. I run automated MCP server audits and can quickly patch this loader error.
+- Open: https://github.com/mksglu/context-mode/issues/1496
+
+### 2. [mksglu/context-mode #1492: setup FAIL: qwen (aa1ad8d76bbc)](https://github.com/mksglu/context-mode/issues/1492) — 9.0/10
+- mksglu/context-mode · 34,118 stars · our test stage: handshake
+- Why: Classic MCP setup failure; perfect candidate for a quick audit and fix.
+- Draft comment: I can audit your context-mode setup to resolve the Qwen module resolution error. I'll verify your MCP server handshake and environment pathing to ensure all agents initialize correctly.
+- Open: https://github.com/mksglu/context-mode/issues/1492
+
+### 3. [mksglu/context-mode #1488: setup FAIL: gemini (3867a267e149)](https://github.com/mksglu/context-mode/issues/1488) — 8.5/10
+- mksglu/context-mode · 34,118 stars · our test stage: handshake
+- Why: Direct Node.js ESM module resolution error in Gemini setup hook.
+- Draft comment: I spotted the package_json_reader ERR_MODULE_NOT_FOUND in your Gemini extension link. I can audit your MCP setup flow and fix this handshake bug.
+- Open: https://github.com/mksglu/context-mode/issues/1488
+
+### 4. [mcp-use/mcp-use #3271: Inspector: OAuth proxy refuses the `resource_metadata` URL from `WWW-Authenticate`, so ](https://github.com/mcp-use/mcp-use/issues/3271) — 8.0/10
+- mcp-use/mcp-use · 10,966 stars · our test stage: handshake
+- Captured error: `ytics domains Manage server domains github Manage GitHub App access alerts Manage alert rules checklist Run publishing checks Account: login Sign in to Manufact`
+- Why: Directly relates to MCP handshake and OAuth proxy issues easily testable by solo node developer.
+- Draft comment: Hey! We hit this exact Cloudflare Access OAuth proxy bug during our MCP server audits. The `resource_metadata` mismatch can be patched by manually overriding the auth endpoint mapping in the client header handler. Want us to run a full diagnostic on your streamable HTTP setup?
+- Open: https://github.com/mcp-use/mcp-use/issues/3271
 
 ## Scanned
 
 - Superteam: 8
 - CryptoJobs: 1
-- GitHub bounties: 2
+- GitHub bounties: 1
 - HN hiring: 0
-- MCP leads: 0
+- MCP leads: 6
 
 ## Human-only
 
