@@ -26,11 +26,11 @@
     }
   },
   "fx": {
-    "usd_btc": 2.057486163405551e-05,
-    "usd_eth": 0.0006700077720901563,
-    "usd_sol": 0.017176228100309172,
+    "usd_btc": 2.058672156459084e-05,
+    "usd_eth": 0.0006702143345441873,
+    "usd_sol": 0.017179178835251673,
     "source": "live",
-    "updated_at": "2026-12-13T08:00:05Z"
+    "updated_at": "2026-12-13T08:10:03Z"
   },
   "tools": {
     "crypto-invoice-generator": {
@@ -125,7 +125,7 @@
     },
     "citation-audit-once": {
       "name": "AI Visibility Audit \u2014 One-Time (36 questions)",
-      "blurb": "A one-time 36-question AI visibility audit across two engines: exact answers, competitor gaps, quoted sources, and three ranked fixes \u2014 emailed as a self-contained HTML report in 3 business days.",
+      "blurb": "A one-time 36-question AI visibility audit across two engines: exact answers, competitor gaps, quoted answers, and three ranked fixes \u2014 emailed as a self-contained HTML report in 3 business days.",
       "price_usd": 49,
       "chains": [
         "eth",
@@ -140,7 +140,7 @@
     },
     "agency-audit-white-label": {
       "name": "White-Label AI Visibility Audit \u2014 One Brand",
-      "blurb": "Agency-branded 36-question audit: real buyer questions, share of voice against competitors, the sources AI quotes, and three ranked fixes \u2014 a client-ready report emailed in 48 hours with your logo.",
+      "blurb": "Agency-branded 36-question audit: real buyer questions, share of voice against competitors, the exact answers AI gives, and three ranked fixes \u2014 a client-ready report emailed in 48 hours with your logo.",
       "price_usd": 149,
       "chains": [
         "eth",
@@ -176,5 +176,5 @@
     "release_file": "cash-register-bundle-v1.1.1.zip"
   },
   "manual_confirm_note": "Payments are confirmed by the founder (manual CSV, assisted by on-chain watchers). Allow a few minutes after paying.",
-  "generated_at": "2026-12-13T08:00:05Z"
+  "generated_at": "2026-12-13T08:10:03Z"
 }
