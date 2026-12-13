@@ -1,7 +1,9 @@
 {
  "alerted": [
   "mcp:ruvnet/ruflo:5315",
-  "mcp:kajisho5/ffmpeg-skill:838"
+  "mcp:kajisho5/ffmpeg-skill:838",
+  "mcp:apify/apify-mcp-server:2023",
+  "mcp:firecrawl/firecrawl-mcp-server:815"
  ],
  "balances": {
   "btc": {
