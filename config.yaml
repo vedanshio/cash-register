@@ -134,7 +134,7 @@ tools:
 
   citation-audit-once:
     name: "AI Visibility Audit — One-Time (36 questions)"
-    blurb: "A one-time 36-question AI visibility audit across two engines: exact answers, competitor gaps, quoted sources, and three ranked fixes — emailed as a self-contained HTML report in 3 business days."
+    blurb: "A one-time 36-question AI visibility audit across two engines: exact answers, competitor gaps, quoted answers, and three ranked fixes — emailed as a self-contained HTML report in 3 business days."
     price_usd: 49
     chains: [eth, sol, btc]
     default_chain: eth
@@ -146,7 +146,7 @@ tools:
 
   agency-audit-white-label:
     name: "White-Label AI Visibility Audit — One Brand"
-    blurb: "Agency-branded 36-question audit: real buyer questions, share of voice against competitors, the sources AI quotes, and three ranked fixes — a client-ready report emailed in 48 hours with your logo."
+    blurb: "Agency-branded 36-question audit: real buyer questions, share of voice against competitors, the exact answers AI gives, and three ranked fixes — a client-ready report emailed in 48 hours with your logo."
     price_usd: 149
     chains: [eth, sol, btc]
     default_chain: eth

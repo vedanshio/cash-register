@@ -146,7 +146,7 @@
     "citation-monitor-weekly-digest": {
       headline: "Know where AI engines cite you — every Monday",
       bullets: ["36 real buyer questions, 2 engines weekly",
-                "You vs competitors, with quoted sources",
+                "You vs competitors, with quoted answers",
                 "3 ranked changes that flip the gap"]
     },
     "citation-monitor-agency": {
