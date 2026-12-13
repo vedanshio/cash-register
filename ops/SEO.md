@@ -145,3 +145,16 @@ Verified via HTML file `site/google9f09114e25b7f264.html` (already committed; do
 - White-label landing now shows **"40 agencies audited since November 2026 · 37 were named zero
   times"**, links the **$49 one-time self-audit** as a lower tier, and links the real anonymized
   W47 report as an immediate sample.
+
+## 2026-12-13 sitemap recheck + fresh-URL workaround
+
+- All three sitemaps still **"Couldn't fetch"**, 0 discovered pages, last read **12/11/26**.
+- URL Inspection live test on `cash-register/sitemap.xml`: **"URL is available to Google"**,
+  **"Page can be indexed"** — so Google's fetcher can reach the file.
+- File validation: 15 URLs, well-formed XML, no BOM, no non-ASCII, HTTP 200
+  `application/xml`, 200 under a Googlebot UA. Content is not the problem.
+- Submitted a distinct URL, `sitemap.xml?submitted=2026-12-13`, under the store property.
+  GSC accepted it (**"Sitemap submitted successfully"**) and created a separate row. It still
+  shows "Couldn't fetch" immediately, but with no last-read timestamp yet — give it 24h.
+- If the variant is also stuck, next step is a `sitemap-index.xml` wrapper; avoid removing and
+  re-verifying the property.
