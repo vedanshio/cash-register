@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-13T18:07:17Z
+# Ops digest — 2026-12-13T19:07:22Z
 
 ## Money status
 
@@ -42,19 +42,7 @@
 
 ## Outreach queue — MCP leads
 
-### 1. [mcp-use/mcp-use #3271: Inspector: OAuth proxy refuses the `resource_metadata` URL from `WWW-Authenticate`, so ](https://github.com/mcp-use/mcp-use/issues/3271) — 8.0/10
-- mcp-use/mcp-use · 10,966 stars · our test stage: handshake
-- Captured error: `ytics domains Manage server domains github Manage GitHub App access alerts Manage alert rules checklist Run publishing checks Account: login Sign in to Manufact`
-- Why: Directly relates to MCP handshake and OAuth proxy issues easily testable by solo node developer.
-- Draft comment: Hey! We hit this exact Cloudflare Access OAuth proxy bug during our MCP server audits. The `resource_metadata` mismatch can be patched by manually overriding the auth endpoint mapping in the client header handler. Want us to run a full diagnostic on your streamable HTTP setup?
-- Open: https://github.com/mcp-use/mcp-use/issues/3271
-
-### 2. [firecrawl/firecrawl-mcp-server #815: firecrawl_scrape: structuredContent fails outputSchema (additionalPropert](https://github.com/firecrawl/firecrawl-mcp-server/issues/815) — 8.0/10
-- firecrawl/firecrawl-mcp-server · 7,823 stars · our test stage: call
-- Captured error: `No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set — running in keyless mode. firecrawl_scrape and firecrawl_search are free (rate-limited per IP) against the Firecr`
-- Why: Output schema validation bug on hosted MCP server. Direct fit for MCP testing/auditing.
-- Draft comment: This outputSchema validation error with additionalProperties usually stems from strict JSON schema definitions in tool responses. We can audit and patch your MCP tool definitions quickly.
-- Open: https://github.com/firecrawl/firecrawl-mcp-server/issues/815
+No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
 
 ## Scanned
 
@@ -62,7 +50,7 @@
 - CryptoJobs: 1
 - GitHub bounties: 1
 - HN hiring: 0
-- MCP leads: 4
+- MCP leads: 0
 
 ## Human-only
 
