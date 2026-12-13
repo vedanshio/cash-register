@@ -17,7 +17,7 @@
    "lamports": 0
   }
  },
- "last_run": "2026-12-13T17:07:21Z",
+ "last_run": "2026-12-13T18:07:18Z",
  "scores": {
   "cj:46755028a9ffaa0d": {
    "pitch": "N/A",
@@ -63,6 +63,11 @@
    "pitch": "Hey! Planning 5.0's breaking changes and tool contracts in FFmpeg-skill is tricky. Want an automated audit script to validate your new tool schemas and Python 3.11 compatibility before release?",
    "reason": "Directly touches Python and MCP tool design planning, perfectly aligning with operator audit skills.",
    "score": 8.0
+  },
+  "mcp:koala73/worldmonitor:12469": {
+   "pitch": "Hey! Missing Axiom query tokens on Convex prod break your API burst scans. If you want a quick audit of your MCP setup or logging pipelines, let's talk!",
+   "reason": "Convex backend and Axiom token configuration issue, outside standard MCP server handshake/tools audit scope.",
+   "score": 3.0
   },
   "mcp:mcp-use/mcp-use:3170": {
    "pitch": "Our zero-config harness also failed on this server (our run: handshake stage: ytics domains Manage server domains github Manage GitHub App access alerts Manage alert ru). Public result: https://vedanshio.github.io/mcp-health/server/mcp-use-mcp-use.html \u2014 I can share the run log o",
@@ -123,6 +128,11 @@
    "pitch": "This looks like a Node module resolution issue during the codex setup handshake. I run automated MCP server audits and can quickly patch this loader error.",
    "reason": "Clear Node.js CJS loader handshake failure during codex agent setup.",
    "score": 9.0
+  },
+  "mcp:mksglu/context-mode:1506": {
+   "pitch": "Hey! That v1 to v2 npm package upgrade loop in context-mode settings is tricky. If you need your MCP configuration and agent manifests audited, I can help!",
+   "reason": "NPM package setup loop and version migration bug, partially touches CLI agent configs but lacks a direct MCP testing hook.",
+   "score": 4.5
   },
   "mcp:ruvnet/ruflo:5270": {
    "pitch": "Our zero-config harness also failed on this server (our run: handshake stage). Public result: https://vedanshio.github.io/mcp-health/server/ruvnet-ruflo.html \u2014 I can share the run log or exact repro command if that helps narrow it down.",
@@ -186,16 +196,17 @@
   }
  },
  "seen": {
-  "cj:46755028a9ffaa0d": "2026-12-13T17:07:21Z",
+  "cj:46755028a9ffaa0d": "2026-12-13T18:07:18Z",
   "gh:6905893590": "2026-12-13T11:07:45Z",
-  "gh:6916373218": "2026-12-13T17:07:21Z",
+  "gh:6916373218": "2026-12-13T18:07:18Z",
   "mcp:apify/apify-mcp-server:2023": "2026-12-11T10:07:16Z",
   "mcp:autonomous-ai/openharness:5184": "2026-12-11T12:07:24Z",
   "mcp:firecrawl/firecrawl-mcp-server:710": "2026-12-10T06:59:33Z",
-  "mcp:firecrawl/firecrawl-mcp-server:815": "2026-12-13T15:07:24Z",
+  "mcp:firecrawl/firecrawl-mcp-server:815": "2026-12-13T18:07:18Z",
   "mcp:kajisho5/ffmpeg-skill:838": "2026-12-13T09:07:19Z",
+  "mcp:koala73/worldmonitor:12469": "2026-12-13T18:07:18Z",
   "mcp:mcp-use/mcp-use:3170": "2026-12-10T06:59:33Z",
-  "mcp:mcp-use/mcp-use:3271": "2026-12-13T15:07:24Z",
+  "mcp:mcp-use/mcp-use:3271": "2026-12-13T18:07:18Z",
   "mcp:mksglu/context-mode:1475": "2026-12-10T10:07:23Z",
   "mcp:mksglu/context-mode:1476": "2026-12-10T10:07:23Z",
   "mcp:mksglu/context-mode:1478": "2026-12-11T13:07:17Z",
@@ -206,42 +217,43 @@
   "mcp:mksglu/context-mode:1492": "2026-12-13T12:07:20Z",
   "mcp:mksglu/context-mode:1495": "2026-12-13T12:07:20Z",
   "mcp:mksglu/context-mode:1496": "2026-12-13T12:07:20Z",
+  "mcp:mksglu/context-mode:1506": "2026-12-13T18:07:18Z",
   "mcp:ruvnet/ruflo:5270": "2026-12-10T06:59:33Z",
   "mcp:ruvnet/ruflo:5315": "2026-12-10T06:59:33Z",
   "mcp:ruvnet/ruflo:5375": "2026-12-12T20:07:15Z",
   "mcp:samuelgursky/davinci-resolve-mcp:432": "2026-12-13T17:07:21Z",
-  "st:2a2bcef7-ba20-4799-ae5a-6fb09d89cf5a": "2026-12-13T17:07:21Z",
-  "st:33b93316-956c-436d-ad73-856aa8986a32": "2026-12-13T17:07:21Z",
-  "st:4a19829a-05ba-43ba-a55e-8f77ec989d6e": "2026-12-13T17:07:21Z",
-  "st:5457fede-a7b9-4a35-9f46-f46b7f870fce": "2026-12-13T17:07:21Z",
-  "st:591423c3-bb3e-4f91-8ff0-69f163038ede": "2026-12-13T17:07:21Z",
-  "st:6506004c-0442-4233-8af1-cf5e26919d71": "2026-12-13T17:07:21Z",
-  "st:b8818072-79a0-4dbf-9091-72d902907757": "2026-12-13T17:07:21Z",
-  "st:b9bb7618-20a9-4df8-ac79-4f26be59709e": "2026-12-13T17:07:21Z"
+  "st:2a2bcef7-ba20-4799-ae5a-6fb09d89cf5a": "2026-12-13T18:07:18Z",
+  "st:33b93316-956c-436d-ad73-856aa8986a32": "2026-12-13T18:07:18Z",
+  "st:4a19829a-05ba-43ba-a55e-8f77ec989d6e": "2026-12-13T18:07:18Z",
+  "st:5457fede-a7b9-4a35-9f46-f46b7f870fce": "2026-12-13T18:07:18Z",
+  "st:591423c3-bb3e-4f91-8ff0-69f163038ede": "2026-12-13T18:07:18Z",
+  "st:6506004c-0442-4233-8af1-cf5e26919d71": "2026-12-13T18:07:18Z",
+  "st:b8818072-79a0-4dbf-9091-72d902907757": "2026-12-13T18:07:18Z",
+  "st:b9bb7618-20a9-4df8-ac79-4f26be59709e": "2026-12-13T18:07:18Z"
  },
  "target_scans": {
   "AgentDeskAI/browser-tools-mcp": "2026-12-13T16:07:08Z",
-  "DeusData/codebase-memory-mcp": "2026-12-13T15:07:15Z",
+  "DeusData/codebase-memory-mcp": "2026-12-13T18:07:09Z",
   "IvanMurzak/Unity-MCP": "2026-12-13T16:07:14Z",
   "KnockOutEZ/wigolo": "2026-12-13T16:07:11Z",
   "achromat-ai/achromat-mcp-server": "2026-12-13T17:07:09Z",
   "agent-bev/bev-door": "2026-12-13T17:07:11Z",
   "agenttrust/mcp-server": "2026-12-13T17:07:11Z",
   "antvis/mcp-server-chart": "2026-12-13T16:07:15Z",
-  "apify/apify-mcp-server": "2026-12-13T15:07:18Z",
+  "apify/apify-mcp-server": "2026-12-13T18:07:11Z",
   "autonomous-ai/openharness": "2026-12-13T17:07:09Z",
   "clidey/whodb": "2026-12-13T16:07:12Z",
-  "czlonkowski/n8n-mcp": "2026-12-13T15:07:16Z",
-  "firecrawl/firecrawl-mcp-server": "2026-12-13T15:07:19Z",
+  "czlonkowski/n8n-mcp": "2026-12-13T18:07:10Z",
+  "firecrawl/firecrawl-mcp-server": "2026-12-13T18:07:13Z",
   "getsentry/MobileBuildMCP": "2026-12-13T16:07:09Z",
   "kajisho5/ffmpeg-skill": "2026-12-13T16:07:10Z",
-  "koala73/worldmonitor": "2026-12-13T15:07:13Z",
-  "mcp-use/mcp-use": "2026-12-13T15:07:19Z",
+  "koala73/worldmonitor": "2026-12-13T18:07:07Z",
+  "mcp-use/mcp-use": "2026-12-13T18:07:12Z",
   "menaker/adtest-mcp": "2026-12-13T17:07:10Z",
-  "mksglu/context-mode": "2026-12-13T15:07:16Z",
+  "mksglu/context-mode": "2026-12-13T18:07:10Z",
   "onehumanbeing/esp32-iphone-agent": "2026-12-13T16:07:13Z",
   "rooz21/x402": "2026-12-13T17:07:12Z",
-  "ruvnet/ruflo": "2026-12-13T15:07:13Z",
+  "ruvnet/ruflo": "2026-12-13T18:07:08Z",
   "samuelgursky/davinci-resolve-mcp": "2026-12-13T17:07:07Z",
   "thetahealth/mirobody": "2026-12-13T17:07:08Z"
  }
