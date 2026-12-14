@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-14T19:07:19Z
+# Ops digest — 2026-12-14T20:07:20Z
 
 ## Money status
 
@@ -9,7 +9,7 @@
 ## Top paid work
 
 ### 1. [Build an Autonomous Capital Agent on Solana & Compete for $500 in Rewards](https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards) — 6.5/10
-- Superteam · $500 USDC · due 2026-12-24 · 44 submissions/comments
+- Superteam · $500 USDC · due 2026-12-24 · 45 submissions/comments
 - Why: Technical task involving agent deployment; fits Python/automation skills well.
 - Draft first line: I can help configure your autonomous agent's risk controls and Python-based automation scripts. Let's ensure your capital agent is robustly deployed on Solana.
 - Application questions: Share your agent wallet adress + any transaction link on Solana explorer / solscan if rele
@@ -29,7 +29,7 @@
 - Open: https://superteam.fun/earn/listing/superteam-uk-internships-with-startups
 
 ### 4. [Build Station: Winter Challenge | Race Updates](https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates) — 1.0/10
-- Superteam · $1,000 USDC · due 2027-01-19 · 80 submissions/comments
+- Superteam · $1,000 USDC · due 2027-01-19 · 81 submissions/comments
 - Why: Requires video content creation and community engagement, not technical development.
 - Draft first line: N/A
 - Open: https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates
@@ -50,7 +50,7 @@ No lead scored 5+/10 this run. Automated setup reports are not buyers; do not ch
 - CryptoJobs: 1
 - GitHub bounties: 1
 - HN hiring: 0
-- MCP leads: 0
+- MCP leads: 1
 
 ## Human-only
 
