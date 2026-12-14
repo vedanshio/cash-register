@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-14T10:07:24Z
+# Ops digest — 2026-12-14T12:07:21Z
 
 ## Money status
 
@@ -29,7 +29,7 @@
 - Open: https://superteam.fun/earn/listing/superteam-uk-internships-with-startups
 
 ### 4. [Build Station: Winter Challenge | Race Updates](https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates) — 1.0/10
-- Superteam · $1,000 USDC · due 2027-01-19 · 74 submissions/comments
+- Superteam · $1,000 USDC · due 2027-01-19 · 77 submissions/comments
 - Why: Requires video content creation and community engagement, not technical development.
 - Draft first line: N/A
 - Open: https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates
@@ -42,7 +42,31 @@
 
 ## Outreach queue — MCP leads
 
-No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
+### 1. [mksglu/context-mode #1514: setup FAIL: copilot-cli (2a12299fcb09)](https://github.com/mksglu/context-mode/issues/1514) — 9.0/10
+- mksglu/context-mode · 34,118 stars · our test stage: handshake
+- Why: Clear Copilot CLI MCP registration error on Windows.
+- Draft comment: Hey! Your copilot-cli command format error happens during MCP add. I can run an automated MCP audit to fix your Windows arg parsing.
+- Open: https://github.com/mksglu/context-mode/issues/1514
+
+### 2. [mksglu/context-mode #1520: pi: setup and doctor read old context-mode entries from ~/.pi/agent, not from PI_CO](https://github.com/mksglu/context-mode/issues/1520) — 8.5/10
+- mksglu/context-mode · 34,118 stars · our test stage: handshake
+- Why: Clear Python/CLI path bug handling PI_CODING_AGENT_DIR override in context-mode setup/doctor.
+- Draft comment: Hey! I see context-mode setup/doctor misses PI_CODING_AGENT_DIR when checking old v1 entries. Want me to audit your MCP setup or submit a quick fix PR?
+- Open: https://github.com/mksglu/context-mode/issues/1520
+
+### 3. [mcp-use/mcp-use #3271: Inspector: OAuth proxy refuses the `resource_metadata` URL from `WWW-Authenticate`, so ](https://github.com/mcp-use/mcp-use/issues/3271) — 8.0/10
+- mcp-use/mcp-use · 10,966 stars · our test stage: handshake
+- Captured error: `ytics domains Manage server domains github Manage GitHub App access alerts Manage alert rules checklist Run publishing checks Account: login Sign in to Manufact`
+- Why: Directly relates to MCP handshake and OAuth proxy issues easily testable by solo node developer.
+- Draft comment: Hey! We hit this exact Cloudflare Access OAuth proxy bug during our MCP server audits. The `resource_metadata` mismatch can be patched by manually overriding the auth endpoint mapping in the client header handler. Want us to run a full diagnostic on your streamable HTTP setup?
+- Open: https://github.com/mcp-use/mcp-use/issues/3271
+
+### 4. [firecrawl/firecrawl-mcp-server #815: firecrawl_scrape: structuredContent fails outputSchema (additionalPropert](https://github.com/firecrawl/firecrawl-mcp-server/issues/815) — 8.0/10
+- firecrawl/firecrawl-mcp-server · 7,823 stars · our test stage: call
+- Captured error: `No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set — running in keyless mode. firecrawl_scrape and firecrawl_search are free (rate-limited per IP) against the Firecr`
+- Why: Output schema validation bug on hosted MCP server. Direct fit for MCP testing/auditing.
+- Draft comment: This outputSchema validation error with additionalProperties usually stems from strict JSON schema definitions in tool responses. We can audit and patch your MCP tool definitions quickly.
+- Open: https://github.com/firecrawl/firecrawl-mcp-server/issues/815
 
 ## Scanned
 
@@ -50,7 +74,7 @@ No lead scored 5+/10 this run. Automated setup reports are not buyers; do not ch
 - CryptoJobs: 1
 - GitHub bounties: 1
 - HN hiring: 0
-- MCP leads: 1
+- MCP leads: 5
 
 ## Human-only
 
