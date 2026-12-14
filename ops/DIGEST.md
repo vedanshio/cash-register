@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-13T14:34:41Z
+# Ops digest — 2026-12-14T05:45:40Z
 
 ## Money status
 
@@ -29,7 +29,7 @@
 - Open: https://superteam.fun/earn/listing/superteam-uk-internships-with-startups
 
 ### 4. [Build Station: Winter Challenge | Race Updates](https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates) — 1.0/10
-- Superteam · $1,000 USDC · due 2027-01-19 · 71 submissions/comments
+- Superteam · $1,000 USDC · due 2027-01-19 · 74 submissions/comments
 - Why: Requires video content creation and community engagement, not technical development.
 - Draft first line: N/A
 - Open: https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates
@@ -42,34 +42,25 @@
 
 ## Outreach queue — MCP leads
 
-### 1. [mcp-use/mcp-use #3271: Inspector: OAuth proxy refuses the `resource_metadata` URL from `WWW-Authenticate`, so ](https://github.com/mcp-use/mcp-use/issues/3271) — 8.0/10
-- mcp-use/mcp-use · 10,966 stars · our test stage: handshake
-- Captured error: `ytics domains Manage server domains github Manage GitHub App access alerts Manage alert rules checklist Run publishing checks Account: login Sign in to Manufact`
-- Why: Directly relates to MCP handshake and OAuth proxy issues easily testable by solo node developer.
-- Draft comment: Hey! We hit this exact Cloudflare Access OAuth proxy bug during our MCP server audits. The `resource_metadata` mismatch can be patched by manually overriding the auth endpoint mapping in the client header handler. Want us to run a full diagnostic on your streamable HTTP setup?
-- Open: https://github.com/mcp-use/mcp-use/issues/3271
+### 1. [kajisho5/ffmpeg-skill #838: Plan: what 5.0 carries (Python 3.11 floor, fewer tools, one shape for "not measure](https://github.com/kajisho5/ffmpeg-skill/issues/838) — 8.0/10
+- kajisho5/ffmpeg-skill · 5,565 stars · our test stage: handshake
+- Why: Directly touches Python and MCP tool design planning, perfectly aligning with operator audit skills.
+- Draft comment: Hey! Planning 5.0's breaking changes and tool contracts in FFmpeg-skill is tricky. Want an automated audit script to validate your new tool schemas and Python 3.11 compatibility before release?
+- Open: https://github.com/kajisho5/ffmpeg-skill/issues/838
 
-### 2. [firecrawl/firecrawl-mcp-server #815: firecrawl_scrape: structuredContent fails outputSchema (additionalPropert](https://github.com/firecrawl/firecrawl-mcp-server/issues/815) — 8.0/10
-- firecrawl/firecrawl-mcp-server · 7,823 stars · our test stage: call
-- Captured error: `No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set — running in keyless mode. firecrawl_scrape and firecrawl_search are free (rate-limited per IP) against the Firecr`
-- Why: Output schema validation bug on hosted MCP server. Direct fit for MCP testing/auditing.
-- Draft comment: This outputSchema validation error with additionalProperties usually stems from strict JSON schema definitions in tool responses. We can audit and patch your MCP tool definitions quickly.
-- Open: https://github.com/firecrawl/firecrawl-mcp-server/issues/815
-
-### 3. [firecrawl/firecrawl-mcp-server #710: Dependency Security & AI Context: hono@4.12.27 OSV advisories + 120k snap](https://github.com/firecrawl/firecrawl-mcp-server/issues/710) — 6.6/10
-- firecrawl/firecrawl-mcp-server · 7,823 stars · our test stage: call
-- Captured error: `No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set — running in keyless mode. firecrawl_scrape and firecrawl_search are free (rate-limited per IP) against the Firecr`
+### 2. [kajisho5/ffmpeg-skill #696: Open items re-verified on 4.5.0 (from #470, #539 and #558)](https://github.com/kajisho5/ffmpeg-skill/issues/696) — 6.6/10
+- kajisho5/ffmpeg-skill · 5,565 stars · our test stage: handshake
 - Why: Recent setup issue in a repo we already tested
-- Draft comment: Our zero-config harness also failed on this server (our run: call stage: No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set — running in keyless mode. firecrawl_scrape ). Public result: https://vedanshio.github.io/mcp-health/server/firecrawl-firecrawl-mcp-server.html — I can share the
-- Open: https://github.com/firecrawl/firecrawl-mcp-server/issues/710
+- Draft comment: Our zero-config harness also failed on this server (our run: handshake stage). Public result: https://vedanshio.github.io/mcp-health/server/kajisho5-ffmpeg-skill.html — I can share the run log or exact repro command if that helps narrow it down.
+- Open: https://github.com/kajisho5/ffmpeg-skill/issues/696
 
 ## Scanned
 
-- Superteam: 8
+- Superteam: 7
 - CryptoJobs: 1
 - GitHub bounties: 1
 - HN hiring: 0
-- MCP leads: 4
+- MCP leads: 2
 
 ## Human-only
 
