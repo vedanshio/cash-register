@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-14T18:07:19Z
+# Ops digest — 2026-12-14T19:07:19Z
 
 ## Money status
 
@@ -42,30 +42,7 @@
 
 ## Outreach queue — MCP leads
 
-### 1. [mksglu/context-mode #1522: setup FAIL: codex (0beb28680e2b)](https://github.com/mksglu/context-mode/issues/1522) — 9.0/10
-- mksglu/context-mode · 34,118 stars · our test stage: handshake
-- Why: Clear setup failure in MCP handshake with Codex; easily reproducible and solvable.
-- Draft comment: Noticed your Codex MCP setup failure. I can audit your handshake and fix the registration path in minutes. Want a quick patch?
-- Open: https://github.com/mksglu/context-mode/issues/1522
-
-### 2. [mksglu/context-mode #1514: setup FAIL: copilot-cli (2a12299fcb09)](https://github.com/mksglu/context-mode/issues/1514) — 9.0/10
-- mksglu/context-mode · 34,118 stars · our test stage: handshake
-- Why: Clear Copilot CLI MCP registration error on Windows.
-- Draft comment: Hey! Your copilot-cli command format error happens during MCP add. I can run an automated MCP audit to fix your Windows arg parsing.
-- Open: https://github.com/mksglu/context-mode/issues/1514
-
-### 3. [mksglu/context-mode #1520: pi: setup and doctor read old context-mode entries from ~/.pi/agent, not from PI_CO](https://github.com/mksglu/context-mode/issues/1520) — 8.5/10
-- mksglu/context-mode · 34,118 stars · our test stage: handshake
-- Why: Clear Python/CLI path bug handling PI_CODING_AGENT_DIR override in context-mode setup/doctor.
-- Draft comment: Hey! I see context-mode setup/doctor misses PI_CODING_AGENT_DIR when checking old v1 entries. Want me to audit your MCP setup or submit a quick fix PR?
-- Open: https://github.com/mksglu/context-mode/issues/1520
-
-### 4. [mcp-use/mcp-use #3271: Inspector: OAuth proxy refuses the `resource_metadata` URL from `WWW-Authenticate`, so ](https://github.com/mcp-use/mcp-use/issues/3271) — 8.0/10
-- mcp-use/mcp-use · 10,966 stars · our test stage: handshake
-- Captured error: `ytics domains Manage server domains github Manage GitHub App access alerts Manage alert rules checklist Run publishing checks Account: login Sign in to Manufact`
-- Why: Directly relates to MCP handshake and OAuth proxy issues easily testable by solo node developer.
-- Draft comment: Hey! We hit this exact Cloudflare Access OAuth proxy bug during our MCP server audits. The `resource_metadata` mismatch can be patched by manually overriding the auth endpoint mapping in the client header handler. Want us to run a full diagnostic on your streamable HTTP setup?
-- Open: https://github.com/mcp-use/mcp-use/issues/3271
+No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
 
 ## Scanned
 
@@ -73,7 +50,7 @@
 - CryptoJobs: 1
 - GitHub bounties: 1
 - HN hiring: 0
-- MCP leads: 4
+- MCP leads: 0
 
 ## Human-only
 
