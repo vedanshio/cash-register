@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-15T16:07:16Z
+# Ops digest — 2026-12-15T17:07:20Z
 
 ## Money status
 
@@ -29,7 +29,7 @@
 - Open: https://superteam.fun/earn/listing/superteam-uk-internships-with-startups
 
 ### 4. [Build Station: Winter Challenge | Race Updates](https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates) — 1.0/10
-- Superteam · $1,000 USDC · due 2027-01-19 · 96 submissions/comments
+- Superteam · $1,000 USDC · due 2027-01-19 · 97 submissions/comments
 - Why: Requires video content creation and community engagement, not technical development.
 - Draft first line: N/A
 - Open: https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates
