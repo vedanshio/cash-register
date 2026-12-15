@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-15T08:07:19Z
+# Ops digest — 2026-12-15T09:07:18Z
 
 ## Money status
 
@@ -29,7 +29,7 @@
 - Open: https://superteam.fun/earn/listing/superteam-uk-internships-with-startups
 
 ### 4. [Build Station: Winter Challenge | Race Updates](https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates) — 1.0/10
-- Superteam · $1,000 USDC · due 2027-01-19 · 83 submissions/comments
+- Superteam · $1,000 USDC · due 2027-01-19 · 84 submissions/comments
 - Why: Requires video content creation and community engagement, not technical development.
 - Draft first line: N/A
 - Open: https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates
@@ -42,7 +42,11 @@
 
 ## Outreach queue — MCP leads
 
-No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
+### 1. [mksglu/context-mode #1535: setup FAIL: qwen (de0a04974b61)](https://github.com/mksglu/context-mode/issues/1535) — 8.5/10
+- mksglu/context-mode · 34,118 stars · our test stage: handshake
+- Why: Direct MCP setup and CLI integration failure with Qwen/Qoder provider. Fits solo debugging capability.
+- Draft comment: I can audit your MCP setup failure and fix the Qwen/Qoder extension linking issue quickly. Would you like a targeted patch or a full MCP reliability audit?
+- Open: https://github.com/mksglu/context-mode/issues/1535
 
 ## Scanned
 
