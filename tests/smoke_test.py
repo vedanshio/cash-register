@@ -367,7 +367,7 @@ def main() -> None:
           'class="hero-art"' in idx_text and idx_text.count("<radialGradient") == 3
           and "glyph-btc" in idx_text and "solbar-grad" in idx_text)
     check("trust strip under hero (3 offer proof points)",
-          all(s in idx_text for s in ("25 audits done", "48h turnaround", "White-label")))
+          all(s in idx_text for s in ("37 agencies audited", "48h turnaround", "White-label")))
     check("redesigned cards: outcome copy + <=3 bullets + mono price in renderHome",
           "CARD_COPY" in store_js and "tool-card--bullets" in store_js
           and "price--big" in store_js)
