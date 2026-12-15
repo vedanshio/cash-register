@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-15T15:07:37Z
+# Ops digest — 2026-12-15T16:07:16Z
 
 ## Money status
 
@@ -29,7 +29,7 @@
 - Open: https://superteam.fun/earn/listing/superteam-uk-internships-with-startups
 
 ### 4. [Build Station: Winter Challenge | Race Updates](https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates) — 1.0/10
-- Superteam · $1,000 USDC · due 2027-01-19 · 95 submissions/comments
+- Superteam · $1,000 USDC · due 2027-01-19 · 96 submissions/comments
 - Why: Requires video content creation and community engagement, not technical development.
 - Draft first line: N/A
 - Open: https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates
@@ -42,23 +42,7 @@
 
 ## Outreach queue — MCP leads
 
-### 1. [mksglu/context-mode #1537: setup FAIL: gemini (ca6a653dac82)](https://github.com/mksglu/context-mode/issues/1537) — 9.5/10
-- mksglu/context-mode · 34,118 stars · our test stage: handshake
-- Why: Direct MCP setup failure perfectly matches operator expertise; high-value technical troubleshooting with clear reproduction steps.
-- Draft comment: I can debug your context-mode Gemini handshake failure immediately. I specialize in MCP server auditing and can identify the specific CLI flag mismatch or environment configuration causing the exit code 1. Let's resolve this in a 15-minute session.
-- Open: https://github.com/mksglu/context-mode/issues/1537
-
-### 2. [mksglu/context-mode #1535: setup FAIL: qwen (de0a04974b61)](https://github.com/mksglu/context-mode/issues/1535) — 8.5/10
-- mksglu/context-mode · 34,118 stars · our test stage: handshake
-- Why: Direct MCP setup and CLI integration failure with Qwen/Qoder provider. Fits solo debugging capability.
-- Draft comment: I can audit your MCP setup failure and fix the Qwen/Qoder extension linking issue quickly. Would you like a targeted patch or a full MCP reliability audit?
-- Open: https://github.com/mksglu/context-mode/issues/1535
-
-### 3. [ruvnet/ruflo #5409: Sanitize untrusted inputs and require confirmation before mutating actions across GitHub a](https://github.com/ruvnet/ruflo/issues/5409) — 8.0/10
-- ruvnet/ruflo · 81,754 stars · our test stage: handshake
-- Why: Clear security vulnerability in MCP agent workflow; direct technical entry point for audit.
-- Draft comment: Hey @ruvnet, noticed your auto-mutation handling passes untrusted inputs directly to `ruv-swarm`. I can run a quick security audit on your MCP tool definitions and handlers to lock down input sanitization.
-- Open: https://github.com/ruvnet/ruflo/issues/5409
+No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
 
 ## Scanned
 
@@ -66,7 +50,7 @@
 - CryptoJobs: 1
 - GitHub bounties: 0
 - HN hiring: 0
-- MCP leads: 3
+- MCP leads: 1
 
 ## Human-only
 
