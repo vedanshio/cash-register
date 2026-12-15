@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-15T11:07:20Z
+# Ops digest — 2026-12-15T12:07:23Z
 
 ## Money status
 
@@ -16,7 +16,7 @@
 - Open: https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards
 
 ### 2. [MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share](https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1) — 2.0/10
-- Superteam · $5,000 USDC · due 2027-01-11 · 106 submissions/comments
+- Superteam · $5,000 USDC · due 2027-01-11 · 107 submissions/comments
 - Why: Too broad, high competition, and requires long-term business development rather than technical delivery.
 - Draft first line: I can build the backend automation for your MultiHopper integration. Let's focus on the technical execution of your routing logic to ensure reliable onchain transaction flow.
 - Open: https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1
@@ -42,7 +42,17 @@
 
 ## Outreach queue — MCP leads
 
-No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
+### 1. [mksglu/context-mode #1537: setup FAIL: gemini (ca6a653dac82)](https://github.com/mksglu/context-mode/issues/1537) — 9.5/10
+- mksglu/context-mode · 34,118 stars · our test stage: handshake
+- Why: Direct MCP setup failure perfectly matches operator expertise; high-value technical troubleshooting with clear reproduction steps.
+- Draft comment: I can debug your context-mode Gemini handshake failure immediately. I specialize in MCP server auditing and can identify the specific CLI flag mismatch or environment configuration causing the exit code 1. Let's resolve this in a 15-minute session.
+- Open: https://github.com/mksglu/context-mode/issues/1537
+
+### 2. [mksglu/context-mode #1535: setup FAIL: qwen (de0a04974b61)](https://github.com/mksglu/context-mode/issues/1535) — 8.5/10
+- mksglu/context-mode · 34,118 stars · our test stage: handshake
+- Why: Direct MCP setup and CLI integration failure with Qwen/Qoder provider. Fits solo debugging capability.
+- Draft comment: I can audit your MCP setup failure and fix the Qwen/Qoder extension linking issue quickly. Would you like a targeted patch or a full MCP reliability audit?
+- Open: https://github.com/mksglu/context-mode/issues/1535
 
 ## Scanned
 
@@ -50,7 +60,7 @@ No lead scored 5+/10 this run. Automated setup reports are not buyers; do not ch
 - CryptoJobs: 1
 - GitHub bounties: 0
 - HN hiring: 0
-- MCP leads: 1
+- MCP leads: 2
 
 ## Human-only
 
