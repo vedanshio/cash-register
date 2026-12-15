@@ -142,7 +142,7 @@ tools:
     billing: one-off
     landing: "/tools/citation-audit-once/"
     checkout: "/tools/citation-audit-once/checkout.html"
-    delivery_note: "One-time audit delivered by email within 3 business days of payment. Send your product URL, 3–5 competitors, and the receiving inbox after checkout."
+    delivery_note: "One-time audit delivered by email within 3 business days of payment. Send your brand URL, one line on what you sell, your 3 main buyer use cases, 3–5 competitors, and the receiving inbox after checkout."
 
   agency-audit-white-label:
     name: "White-Label AI Visibility Audit — One Brand"
@@ -154,7 +154,7 @@ tools:
     billing: one-off
     landing: "/tools/agency-audit-white-label/"
     checkout: "/checkout.html?item=agency-audit-white-label"
-    delivery_note: "White-label report emailed within 48 hours of receiving the brand URL, 3–5 competitors, and your agency logo. Delivered by email only — no download."
+    delivery_note: "White-label report emailed within 48 hours of receiving the brand URL, one line on what the client sells, 3 buyer use cases, 3–5 competitors, and your agency logo. Delivered by email only — no download."
 
   agency-audit-white-label-3:
     name: "White-Label AI Visibility Audit — 3 Brands"
@@ -166,7 +166,7 @@ tools:
     billing: one-off
     landing: "/tools/agency-audit-white-label/"
     checkout: "/checkout.html?item=agency-audit-white-label-3"
-    delivery_note: "Three white-label reports emailed within 5 business days of receiving the 3 brand URLs, competitors, and your agency logo. Delivered by email only — no download."
+    delivery_note: "Three white-label reports emailed within 5 business days of receiving the 3 brand URLs, one line on what each client sells, buyer use cases, competitors, and your agency logo. Delivered by email only — no download."
 
 bundle:
   price_usd: 39

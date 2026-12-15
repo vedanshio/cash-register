@@ -51,6 +51,8 @@
     ];
     if (tool.id === "agency-audit-white-label") return [
       "the brand URL",
+      "one line on what the client sells",
+      "the client's 3 main buyer use cases",
       "3–5 competitor names",
       "your logo file",
       "the cover name",
@@ -58,6 +60,8 @@
     ];
     if (tool.id === "agency-audit-white-label-3") return [
       "the 3 brand URLs",
+      "one line on what each client sells",
+      "each client's 3 main buyer use cases",
       "3–5 competitor names for each brand",
       "your logo file",
       "the cover names",
@@ -65,11 +69,14 @@
     ];
     if (tool.billing === "monthly") return [
       "the product or brand URL to track",
+      "one line on what you sell",
       "3–5 competitor names",
       "the inbox that should receive the digest"
     ];
     return [
-      "the product or brand URL to track",
+      "the brand URL",
+      "one line on what you sell",
+      "your 3 main buyer use cases",
       "3–5 competitor names",
       "the inbox that should receive the report"
     ];
