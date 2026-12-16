@@ -3,9 +3,11 @@
 **A reusable crypto-checkout + digital-product-delivery stack** — plus the first
 three sellable micro-tools. Built for a solo founder with a $0 service budget:
 
-- **Decentralized, non-freezable assets only**: native **BTC**, native **ETH**
-  (on Base), native **SOL**. No Stripe, no PayPal, no KYC — and **no centralized
-  stablecoins** (USDT/USDC/…), because a handful of issuer keys can freeze them.
+- **Decentralized assets first**: native **BTC**, native **ETH** (on Base) and
+  native **SOL** are the primary rails. No Stripe, no PayPal, no KYC, no card
+  processors. Centralized stablecoins (USDC / USDT / USDG) are a **manual
+  fallback** for buyers who cannot pay those, and are swapped to BTC / ETH / SOL
+  immediately on receipt.
 - **Static storefront**: pure HTML/CSS/JS, no framework, no build step.
   Serves from GitHub Pages or Cloudflare Pages for free.
 - **Semi-automated confirmation**: manual CSV (v0) + keyless on-chain watchers
@@ -21,13 +23,25 @@ three sellable micro-tools. Built for a solo founder with a $0 service budget:
 
 ## Asset policy (founder decision, enforced in code)
 
-Only **BTC / ETH / SOL, native**. The payments module, checkout pages, catalog
-and watchers have no stablecoin or token paths at all — `tests/smoke_test.py`
-guards this (config values and module code must be free of USDT/USDC/Tether
-references). One deliberate exception lives **outside** our flow: the Crypto
-Invoice Generator has an optional *custom token* field so a freelancer using
-their own copy of the tool can bill in whatever their client insists on —
-their choice, made locally, never routed through this store.
+**Decentralized first.** Native **BTC**, native **ETH** (Base) and native
+**SOL** are the primary rails, the first options at checkout, and the only
+chains the automated watchers handle. `tests/smoke_test.py` guards this: the
+payments module, `config.yaml`, the catalog and the watchers stay free of
+USDT/USDC/Tether references and know only `eth/sol/btc`.
+
+**Stablecoins are a manual fallback.** A buyer who holds only USDC / USDT /
+USDG can still pay: the checkout has a collapsed fallback panel
+(`site/data/stablecoins.json`) listing eight verified network options. It uses
+the same order id / memo, shows the receiving address and a QR, and emails
+`vedansh.desk@gmail.com` to report the txid. These payments are confirmed by
+hand — they never touch the watcher — and are swapped to BTC / ETH / SOL
+immediately on receipt. The fallback is site-level config only; no stablecoin
+path exists in the payments module or `config.yaml`.
+
+One deliberate exception lives **outside** our flow: the Crypto Invoice
+Generator has an optional *custom token* field so a freelancer using their own
+copy of the tool can bill in whatever their client insists on — their choice,
+made locally, never routed through this store.
 
 ## Repository layout
 
@@ -48,7 +62,7 @@ their choice, made locally, never routed through this store.
 │   ├── index.html             # home: tool grid from data/catalog.json
 │   ├── status.html            # order status lookup
 │   ├── download.html          # unlocked download page
-│   ├── data/                  # catalog.json + per-order JSON + QR SVGs (generated)
+│   ├── data/                  # catalog.json, stablecoins.json (fallback), orders/ + QR SVGs
 │   └── tools/<slug>/          # landing + checkout per tool (+ the invoice app)
 ├── tools_src/
 │   ├── cron_ping/             # tool #2: cron pinger + static status page

@@ -4,9 +4,10 @@
 Run from the repo root:  python3 tests/smoke_test.py
 No network required: FX and watchers fall back to config rates / graceful skip.
 
-Policy guards included: the store accepts ONLY decentralized, non-freezable
-assets (native BTC / ETH / SOL) — no centralized stablecoins anywhere in the
-payment flow.
+Policy guards included: native BTC / ETH / SOL are the only automated rails
+and stay stablecoin-free in config.yaml and payments/; centralized stablecoins
+exist only as a site-level, manually confirmed fallback
+(site/data/stablecoins.json) and are validated separately here.
 """
 from __future__ import annotations
 
@@ -182,6 +183,49 @@ def main() -> None:
     check("landing carries the policy line", "coins nobody can freeze" in html or "no company can freeze" in html)
     app_js = (site / "tools" / "crypto-invoice-generator" / "app.js").read_text(encoding="utf-8")
     check("app has custom-token option", "tokenContract" in app_js and "custom" in app_js)
+
+    # 13b. stablecoin fallback is site-only and validated --------------------------------
+    sc_path = site / "data" / "stablecoins.json"
+    check("stablecoins.json exists", sc_path.is_file())
+    sc = json.loads(sc_path.read_text(encoding="utf-8"))
+    coins = sc.get("coins") or []
+    check("stablecoin fallback has 8 entries", len(coins) == 8)
+    check("stablecoin policy states fallback-only", "fallback" in sc.get("policy", "").lower())
+    evm_addr = "0x45df2a94a66b948cfd167ee60d3ca682ba61d575"
+    sol_addr = "9kAAxiK2jc2DgZojDhkkQ7dQhTVbyyWQThMXLecaLtGt"
+    pairs = [(c.get("symbol"), c.get("network")) for c in coins]
+    check("stablecoin (symbol, network) pairs unique", len(set(pairs)) == len(pairs))
+    check("stablecoin pairs match approved set", set(pairs) == {
+        ("USDC", "Arc"), ("USDC", "Ethereum"), ("USDC", "Solana"),
+        ("USDT", "Solana"), ("USDT", "Ethereum"),
+        ("USDG", "Robinhood Chain"), ("USDG", "Solana"), ("USDG", "Ethereum"),
+    })
+    ok_addr = True
+    ok_contract = True
+    ok_meta = True
+    for c in coins:
+        addr = str(c.get("address") or "")
+        if not (re.fullmatch(r"0x[0-9a-fA-F]{40}", addr) or re.fullmatch(r"[1-9A-HJ-NP-Za-km-z]{32,44}", addr)):
+            ok_addr = False
+        contract = str(c.get("contract") or "")
+        if not (re.fullmatch(r"0x[0-9a-fA-F]{40}", contract) or re.fullmatch(r"[1-9A-HJ-NP-Za-km-z]{32,44}", contract)):
+            ok_contract = False
+        if c.get("decimals") != 6 or not c.get("label") or not c.get("note"):
+            ok_meta = False
+    check("stablecoin addresses are valid EVM or Solana shapes", ok_addr)
+    check("stablecoin contracts/mints are valid shapes", ok_contract)
+    check("stablecoin entries carry 6 decimals, label and note", ok_meta)
+    check("stablecoin wallet addresses match the approved wallets",
+          all(str(c["address"]).lower() == evm_addr or c["address"] == sol_addr for c in coins))
+    check("stablecoins absent from config.yaml (native-only rails)",
+          not any(sym.lower() in json.dumps(parse_config(
+              (REPO / "config.yaml").read_text(encoding="utf-8"))).lower()
+              for sym in ("usdc", "usdt", "usdg")))
+    store_js = (site / "js" / "store.js").read_text(encoding="utf-8")
+    check("store renders the stablecoin fallback from site data",
+          "stablecoins.json" in store_js and "stablefallback" in store_js)
+    checkout_html = (site / "checkout.html").read_text(encoding="utf-8")
+    check("checkout loads store.js", "store.js?v=" in checkout_html)
 
     # 14. bundle is a first-class purchasable item (regression: $19 bug) ------------------
     bcfg = _bundle_item(cfg, "bundle")
