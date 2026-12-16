@@ -541,6 +541,29 @@ input::placeholder, textarea::placeholder {
 }
 .chainpick input { margin-right: 6px; }
 .chainpick label:has(input:checked) { border-color: var(--accent); background: var(--accent-soft); }
+
+/* stablecoin fallback: collapsed by default, below the native BTC/ETH/SOL rails */
+.stablefallback { padding: 0; }
+.stablefallback > summary {
+  cursor: pointer; padding: 18px 52px 18px 22px; font-weight: 600;
+  list-style: none; position: relative;
+}
+.stablefallback > summary::-webkit-details-marker { display: none; }
+.stablefallback > summary::after {
+  content: "+"; position: absolute; right: 22px; top: 16px;
+  font-size: 1.2rem; line-height: 1; color: var(--muted);
+  transition: transform 0.2s ease;
+}
+.stablefallback[open] > summary::after { transform: rotate(45deg); }
+.stablebody { padding: 0 22px 22px; }
+.stablecontract { margin: 10px 0; }
+.stablecontract summary { cursor: pointer; color: var(--muted); font-size: 0.9rem; }
+.stablecontract .kv { margin-top: 8px; }
+@media (max-width: 640px) {
+  .stablefallback > summary { padding: 16px 46px 16px 16px; }
+  .stablefallback > summary::after { right: 16px; top: 14px; }
+  .stablebody { padding: 0 16px 18px; }
+}
 .qrbox { text-align: center; }
 .qrbox .qr { display: inline-block; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 10px; }
 .qrbox svg, .qrbox img { display: block; }

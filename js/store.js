@@ -33,6 +33,17 @@
     return catalogPromise;
   }
 
+  /* Stablecoin fallback config is site-only and deliberately NOT part of the
+   * payments module: BTC/ETH/SOL stay the only automated watcher rails.
+   * These payments are confirmed manually and swapped immediately. */
+  var stablecoinsPromise = null;
+  function stablecoins() {
+    if (!stablecoinsPromise) {
+      stablecoinsPromise = fetchJSON("/data/stablecoins.json").catch(function () { return null; });
+    }
+    return stablecoinsPromise;
+  }
+
   function esc(s) {
     return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
@@ -390,17 +401,95 @@
             "<p class='hint'>Pay with any wallet that supports " + esc(o.chain_name) + ". The memo/unique amount is how the payment is matched to this order.</p>" +
             "</div><div class='qrbox'><div class='qr' id='qrhost'></div>" +
             "<p class='hint'>scan with your wallet</p></div></div>" +
+            "<div id='stablehost'></div>" +
             ivePaidBox(o)) +
         "<p><a href='" + esc(abs(o.status_url)) + "'>Check order status →</a></p>";
       if (o.payment_uri && o.status !== "paid") makeQR(o.payment_uri, $("#qrhost"));
       wireCopyButtons();
       wireIvePaid(o);
+      if (o.status !== "paid") {
+        stablecoins().then(function (sc) {
+          var host = $("#stablehost");
+          if (!host || !sc || !sc.coins || !sc.coins.length) return;
+          var email = (cat.store || {}).contact_email || "vedansh.desk@gmail.com";
+          var stableTool = { id: tool.id, name: o.tool.name, price_usd: o.price_usd, billing: o.tool.billing };
+          host.innerHTML = stablecoinFallbackHTML(sc, stableTool, email);
+          wireStablecoinFallback(sc, stableTool, function () { return o.order_id; }, email);
+        });
+      }
     }).catch(function (e) {
       root.innerHTML = "<p>Order <code>" + esc(orderId) + "</code> not found (" + e.message + ").</p>" +
         "<p class='hint'>If you just paid, the founder may not have ingested it yet. " +
         "Try again in a few minutes or use the self-serve checkout below.</p>" +
         "<p><a class='btn ghost' href='checkout.html'>Self-serve checkout</a></p>";
     });
+  }
+
+  function stablecoinFallbackHTML(data, tool, contactEmail) {
+    var coins = data.coins || [];
+    return "<details class='panel stablefallback' id='stablefallback'>" +
+      "<summary><strong>Prefer a stablecoin?</strong> <span class='muted'>Fallback only — BTC / ETH / SOL stay primary.</span></summary>" +
+      "<div class='stablebody'>" +
+      "<p class='hint'>Use this only if you cannot pay BTC, ETH or SOL. Send exactly the USD amount shown (1 stablecoin ≈ $1) with your order id as the memo. Stablecoins are swapped to BTC / ETH / SOL immediately on receipt.</p>" +
+      "<label class='field'>Stablecoin + network<select id='stablepick'>" +
+        coins.map(function (c, i) {
+          return "<option value='" + i + "'>" + esc(c.label) + "</option>";
+        }).join("") +
+      "</select></label>" +
+      "<div class='paybox'><div>" +
+        "<div class='kv'><span class='label'>Send exactly</span><code id='stableamt'></code>" +
+          "<button class='btn ghost small copy-btn' data-copy='stableamt' type='button'>copy</button></div>" +
+        "<div class='kv'><span class='label'>To</span><code id='stableaddr'></code>" +
+          "<button class='btn ghost small copy-btn' data-copy='stableaddr' type='button'>copy</button></div>" +
+        "<div class='kv'><span class='label'>Memo</span><code id='stablememo'></code>" +
+          "<button class='btn ghost small copy-btn' data-copy='stablememo' type='button'>copy</button></div>" +
+        "<div class='kv'><span class='label'>Network</span><span id='stablenet'></span></div>" +
+        "<details class='stablecontract'><summary>Token contract / mint (verify in your wallet)</summary>" +
+          "<div class='kv'><span class='label' id='stablecontractlabel'>Token contract</span><code id='stablecontract'></code>" +
+          "<button class='btn ghost small copy-btn' data-copy='stablecontract' type='button'>copy</button></div>" +
+        "</details>" +
+        "<p class='hint' id='stablenote'></p>" +
+        "<a class='btn' id='stablereport' href='mailto:" + esc(contactEmail) + "'>Report stablecoin payment</a>" +
+      "</div><div class='qrbox'><div class='qr' id='stableqr'></div>" +
+      "<p class='hint'>scan the address, then pick the token + network in your wallet</p></div></div>" +
+      "</div></details>";
+  }
+
+  function wireStablecoinFallback(data, tool, getOrderId, contactEmail) {
+    var host = $("#stablefallback");
+    var pick = $("#stablepick");
+    if (!host || !pick) return null;
+    var coins = data.coins || [];
+    function current() { return coins[Number(pick.value) || 0] || coins[0]; }
+    function refresh() {
+      var c = current();
+      if (!c) return;
+      var oid = getOrderId();
+      var amount = Number(tool.price_usd).toFixed(2) + " " + c.symbol +
+        (tool.billing === "monthly" ? " / month" : "");
+      $("#stableamt").textContent = amount;
+      $("#stableaddr").textContent = c.address;
+      $("#stablememo").textContent = oid;
+      $("#stablenet").textContent = c.label;
+      $("#stablecontractlabel").textContent = c.contract_label || "Token contract";
+      $("#stablecontract").textContent = c.contract || "";
+      $("#stablenote").textContent = c.note || "";
+      makeQR(c.address, $("#stableqr"));
+      var body = "STABLECOIN PAYMENT REPORT\n" +
+        "tool: " + tool.name + "\n" +
+        "order id: " + oid + "\n" +
+        "chain: " + c.label + "\n" +
+        "amount sent: " + amount + "\n" +
+        "txid: (paste here)\n" +
+        "memo used: " + oid + "\n";
+      $("#stablereport").href = "mailto:" + contactEmail +
+        "?subject=" + encodeURIComponent("Stablecoin payment — order " + oid) +
+        "&body=" + encodeURIComponent(body);
+    }
+    pick.addEventListener("change", refresh);
+    wireCopyButtons(host);
+    refresh();
+    return refresh;
   }
 
   function renderSelfServe(cat, tool) {
@@ -440,6 +529,7 @@
           esc(emailPromise(tool)) + "</p>"
         : "") +
       "</div><div class='qrbox'><div class='qr' id='qrhost'></div><p class='hint'>scan with your wallet</p></div></div>" +
+      "<div id='stablehost'></div>" +
       (tool.id === "citation-audit-once"
         ? "<div class='upsell'>🔁 <strong>Want this every week?</strong> The weekly Citation Monitor is $19/month — " +
           "same 36 questions, tracked week over week. " +
@@ -456,6 +546,7 @@
 
     var state = { chain: chains[0] };
     var refreshPaid = null;
+    var refreshStable = null;
     function refresh() {
       var c = $("#chainpick input:checked") ? $("#chainpick input:checked").value : chains[0];
       state.chain = c;
@@ -493,6 +584,7 @@
       makeQR(paymentUri(c, ch, amountCrypto || 0, rawUnits || 0, memo), $("#qrhost"));
       state.amountText = amtText;
       if (refreshPaid) refreshPaid();
+      if (refreshStable) refreshStable();
     }
     refresh();
     $("#chainpick").addEventListener("change", refresh);
@@ -502,6 +594,13 @@
     });
 
     wireCopyButtons();
+    stablecoins().then(function (sc) {
+      var host = $("#stablehost");
+      if (!host || !sc || !sc.coins || !sc.coins.length) return;
+      var email = (cat.store || {}).contact_email || "vedansh.desk@gmail.com";
+      host.innerHTML = stablecoinFallbackHTML(sc, tool, email);
+      refreshStable = wireStablecoinFallback(sc, tool, function () { return orderId; }, email);
+    });
     refreshPaid = wireIvePaid({
       order_id_text: function () { return orderId; },
       tool: tool, chain: state.chain,
@@ -596,8 +695,8 @@
     return refreshLinks;
   }
 
-  function wireCopyButtons() {
-    $$("[data-copy]").forEach(function (btn) {
+  function wireCopyButtons(scope) {
+    $$("[data-copy]", scope || document).forEach(function (btn) {
       var target = $("#" + btn.getAttribute("data-copy"));
       if (!target) return;
       btn.addEventListener("click", function () { copyText(target.textContent, btn); });
