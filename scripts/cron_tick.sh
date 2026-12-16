@@ -11,6 +11,11 @@ mkdir -p payments/data
   if [ -n "$(git status --porcelain site/data)" ]; then
     git add site/data
     git commit -qm "sync: order data $(date -u '+%Y-%m-%dT%H:%M:%SZ')"
+    # The hourly ops worker pushes to main too; rebase before pushing so this
+    # tick never leaves main behind or fails with a non-fast-forward.
+    if ! git pull --rebase --autostash -q origin main; then
+      git rebase --abort >/dev/null 2>&1 || true
+    fi
     git push -q origin main || true
     bash scripts/sync_ghpages.sh || true
   fi
