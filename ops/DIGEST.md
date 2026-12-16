@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-16T16:07:54Z
+# Ops digest — 2026-12-16T17:07:25Z
 
 ## Money status
 
@@ -42,31 +42,15 @@
 
 ## Outreach queue — MCP leads
 
-### 1. [mksglu/context-mode #1548: setup FAIL: opencode (8dc6281b0ebf)](https://github.com/mksglu/context-mode/issues/1548) — 9.5/10
-- mksglu/context-mode · 34,118 stars · our test stage: handshake
-- Why: Direct MCP setup failure with clear reproduction steps; high alignment with core operator capabilities.
-- Draft comment: I can debug your context-mode setup failure immediately. I specialize in MCP handshake and environment path issues. If you're open to it, I can perform a full audit of your MCP configuration to ensure all agents are correctly registered.
-- Open: https://github.com/mksglu/context-mode/issues/1548
-
-### 2. [ruvnet/ruflo #5415: `embeddings chunk -f` fails with "Required option missing: --text"](https://github.com/ruvnet/ruflo/issues/5415) — 6.3/10
-- ruvnet/ruflo · 81,754 stars · our test stage: handshake
-- Why: Recent setup issue in a repo we already tested
-- Draft comment: Our zero-config harness also failed on this server (our run: handshake stage). Public result: https://vedanshio.github.io/mcp-health/server/ruvnet-ruflo.html — I can share the run log or exact repro command if that helps narrow it down.
-- Open: https://github.com/ruvnet/ruflo/issues/5415
-
-### 3. [DeusData/codebase-memory-mcp #3408: Daemon keeps running after its .sock/.anc files disappear](https://github.com/DeusData/codebase-memory-mcp/issues/3408) — 6.3/10
-- DeusData/codebase-memory-mcp · 48,656 stars · our test stage: install
-- Why: Recent setup issue in a repo we already tested
-- Draft comment: Our zero-config harness also failed on this server (our run: install stage). Public result: https://vedanshio.github.io/mcp-health/server/deusdata-codebase-memory-mcp.html — I can share the run log or exact repro command if that helps narrow it down.
-- Open: https://github.com/DeusData/codebase-memory-mcp/issues/3408
+No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
 
 ## Scanned
 
 - Superteam: 6
 - CryptoJobs: 1
-- GitHub bounties: 10
+- GitHub bounties: error: invalid literal for int() with base 10: '2,000'
 - HN hiring: 0
-- MCP leads: 3
+- MCP leads: 1
 
 ## Human-only
 
