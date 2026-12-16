@@ -18,7 +18,7 @@
    "lamports": 0
   }
  },
- "last_run": "2026-12-15T21:52:23Z",
+ "last_run": "2026-12-16T09:07:21Z",
  "scores": {
   "cj:46755028a9ffaa0d": {
    "pitch": "N/A",
@@ -33,6 +33,51 @@
   "gh:6916373218": {
    "pitch": "Not suited for this deep hardware ML compiler task. We focus strictly on MCP, Python pipelines, and AI visibility audits.",
    "reason": "Web3 hardware tensor compiler task. Far outside solo MCP/Python/scraping scope.",
+   "score": 1.0
+  },
+  "gh:7040236114": {
+   "pitch": "I focus on reliable Python scrapers, data pipelines, and MCP server audits rather than speculative bounties.",
+   "reason": "Web3/tensor bounty task on aggregator platform. Unreliable payment structure.",
+   "score": 1.0
+  },
+  "gh:7040236664": {
+   "pitch": "Deep tensor core fixes are out of my core data pipeline and MCP auditing focus.",
+   "reason": "Specialized tensor operation bug fix via automated bounty bot. Low viability for solo operator.",
+   "score": 1.0
+  },
+  "gh:7040237109": {
+   "pitch": "This requires specialized hardware knowledge and an unverified bounty platform, outside my scope.",
+   "reason": "Complex hardware/tensor library fix (ttnn.linear) wrapped in a suspicious bounty repo.",
+   "score": 1.0
+  },
+  "gh:7044265644": {
+   "pitch": "Python scripting and automation available, but I skip unverified aggregator bounties.",
+   "reason": "Low-signal bounty plaza issue. High risk of wasted effort.",
+   "score": 1.0
+  },
+  "gh:7044266045": {
+   "pitch": "I handle Python data engineering and scripting directly, avoiding third-party bounty platforms.",
+   "reason": "Another automated bounty plaza task with unclear validity and broker fees.",
+   "score": 1.0
+  },
+  "gh:7044266466": {
+   "pitch": "Python pipelines are my specialty, but I prefer direct client engagements over broker-managed GitHub bounties.",
+   "reason": "Aggregated bounty task with broker commission structure. Unverified payout reliability.",
+   "score": 1.0
+  },
+  "gh:7044266905": {
+   "pitch": "Experienced with Python, but I avoid third-party bounty brokers with opaque payout terms.",
+   "reason": "Web3/bounty aggregator issue with broker fees. Not suitable for reliable direct billing.",
+   "score": 1.0
+  },
+  "gh:7044267350": {
+   "pitch": "Python task noted, but I focus on direct, verified client work rather than automated bounty plazas.",
+   "reason": "Suspicious automated bounty aggregator issue. Likely low conversion for independent developers.",
+   "score": 1.0
+  },
+  "gh:7044267773": {
+   "pitch": "I can assist with Python automation and script fixes, but this bounty platform appears high-risk for solo operators.",
+   "reason": "Suspicious automated bounty aggregator with high submission count and broker commission; unlikely to pay out cleanly.",
    "score": 1.0
   },
   "mcp:DeusData/codebase-memory-mcp:3408": {
@@ -262,16 +307,25 @@
   }
  },
  "seen": {
-  "cj:46755028a9ffaa0d": "2026-12-15T21:52:23Z",
+  "cj:46755028a9ffaa0d": "2026-12-16T09:07:21Z",
   "gh:6905893590": "2026-12-13T11:07:45Z",
   "gh:6916373218": "2026-12-14T21:07:22Z",
+  "gh:7040236114": "2026-12-16T09:07:21Z",
+  "gh:7040236664": "2026-12-16T09:07:21Z",
+  "gh:7040237109": "2026-12-16T09:07:21Z",
+  "gh:7044265644": "2026-12-16T09:07:21Z",
+  "gh:7044266045": "2026-12-16T09:07:21Z",
+  "gh:7044266466": "2026-12-16T09:07:21Z",
+  "gh:7044266905": "2026-12-16T09:07:21Z",
+  "gh:7044267350": "2026-12-16T09:07:21Z",
+  "gh:7044267773": "2026-12-16T09:07:21Z",
   "mcp:DeusData/codebase-memory-mcp:3408": "2026-12-15T21:52:23Z",
   "mcp:apify/apify-mcp-server:2023": "2026-12-11T10:07:16Z",
   "mcp:autonomous-ai/openharness:5184": "2026-12-11T12:07:24Z",
   "mcp:firecrawl/firecrawl-mcp-server:710": "2026-12-10T06:59:33Z",
   "mcp:firecrawl/firecrawl-mcp-server:815": "2026-12-15T21:52:23Z",
   "mcp:kajisho5/ffmpeg-skill:838": "2026-12-13T09:07:19Z",
-  "mcp:kajisho5/ffmpeg-skill:896": "2026-12-15T16:07:17Z",
+  "mcp:kajisho5/ffmpeg-skill:896": "2026-12-16T09:07:21Z",
   "mcp:koala73/worldmonitor:12469": "2026-12-13T18:07:18Z",
   "mcp:mcp-use/mcp-use:3170": "2026-12-10T06:59:33Z",
   "mcp:mcp-use/mcp-use:3271": "2026-12-14T18:07:20Z",
@@ -300,37 +354,37 @@
   "mcp:ruvnet/ruflo:5409": "2026-12-15T21:52:23Z",
   "mcp:ruvnet/ruflo:5415": "2026-12-15T21:52:23Z",
   "mcp:samuelgursky/davinci-resolve-mcp:432": "2026-12-15T17:07:21Z",
-  "st:2a2bcef7-ba20-4799-ae5a-6fb09d89cf5a": "2026-12-15T21:52:23Z",
-  "st:33b93316-956c-436d-ad73-856aa8986a32": "2026-12-15T21:52:23Z",
+  "st:2a2bcef7-ba20-4799-ae5a-6fb09d89cf5a": "2026-12-16T09:07:21Z",
+  "st:33b93316-956c-436d-ad73-856aa8986a32": "2026-12-16T09:07:21Z",
   "st:4a19829a-05ba-43ba-a55e-8f77ec989d6e": "2026-12-14T21:07:22Z",
-  "st:5457fede-a7b9-4a35-9f46-f46b7f870fce": "2026-12-15T21:52:23Z",
-  "st:591423c3-bb3e-4f91-8ff0-69f163038ede": "2026-12-15T21:52:23Z",
-  "st:6506004c-0442-4233-8af1-cf5e26919d71": "2026-12-15T21:52:23Z",
+  "st:5457fede-a7b9-4a35-9f46-f46b7f870fce": "2026-12-16T09:07:21Z",
+  "st:591423c3-bb3e-4f91-8ff0-69f163038ede": "2026-12-16T09:07:21Z",
+  "st:6506004c-0442-4233-8af1-cf5e26919d71": "2026-12-16T09:07:21Z",
   "st:b8818072-79a0-4dbf-9091-72d902907757": "2026-12-14T21:07:22Z",
   "st:b9bb7618-20a9-4df8-ac79-4f26be59709e": "2026-12-13T22:07:19Z",
-  "st:fccb1133-4eab-4a4a-bfc9-691316a8baaf": "2026-12-15T21:52:23Z"
+  "st:fccb1133-4eab-4a4a-bfc9-691316a8baaf": "2026-12-16T09:07:21Z"
  },
  "target_scans": {
-  "AgentDeskAI/browser-tools-mcp": "2026-12-15T16:07:07Z",
+  "AgentDeskAI/browser-tools-mcp": "2026-12-16T09:07:08Z",
   "DeusData/codebase-memory-mcp": "2026-12-15T21:52:16Z",
-  "IvanMurzak/Unity-MCP": "2026-12-15T16:07:12Z",
-  "KnockOutEZ/wigolo": "2026-12-15T16:07:10Z",
+  "IvanMurzak/Unity-MCP": "2026-12-16T09:07:14Z",
+  "KnockOutEZ/wigolo": "2026-12-16T09:07:11Z",
   "achromat-ai/achromat-mcp-server": "2026-12-15T17:07:10Z",
   "agent-bev/bev-door": "2026-12-15T17:07:11Z",
   "agenttrust/mcp-server": "2026-12-15T17:07:12Z",
-  "antvis/mcp-server-chart": "2026-12-15T16:07:14Z",
+  "antvis/mcp-server-chart": "2026-12-16T09:07:15Z",
   "apify/apify-mcp-server": "2026-12-15T21:52:18Z",
   "autonomous-ai/openharness": "2026-12-15T17:07:09Z",
-  "clidey/whodb": "2026-12-15T16:07:11Z",
+  "clidey/whodb": "2026-12-16T09:07:12Z",
   "czlonkowski/n8n-mcp": "2026-12-15T21:52:17Z",
   "firecrawl/firecrawl-mcp-server": "2026-12-15T21:52:19Z",
-  "getsentry/MobileBuildMCP": "2026-12-15T16:07:08Z",
-  "kajisho5/ffmpeg-skill": "2026-12-15T16:07:09Z",
+  "getsentry/MobileBuildMCP": "2026-12-16T09:07:09Z",
+  "kajisho5/ffmpeg-skill": "2026-12-16T09:07:10Z",
   "koala73/worldmonitor": "2026-12-15T21:52:14Z",
   "mcp-use/mcp-use": "2026-12-15T21:52:19Z",
   "menaker/adtest-mcp": "2026-12-15T17:07:11Z",
   "mksglu/context-mode": "2026-12-15T21:52:16Z",
-  "onehumanbeing/esp32-iphone-agent": "2026-12-15T16:07:12Z",
+  "onehumanbeing/esp32-iphone-agent": "2026-12-16T09:07:13Z",
   "rooz21/x402": "2026-12-15T17:07:13Z",
   "ruvnet/ruflo": "2026-12-15T21:52:15Z",
   "samuelgursky/davinci-resolve-mcp": "2026-12-15T17:07:07Z",
