@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-17T18:07:50Z
+# Ops digest — 2026-12-17T19:07:50Z
 
 ## Money status
 
@@ -10,7 +10,7 @@
 ## Top paid work
 
 ### 1. [A Deep Dive into How Non-Web3 Businesses Can Raise Funds on Solana](https://superteam.fun/earn/listing/a-deep-dive-into-how-non-web3-businesses-can-raise-funds-on-solana) — 10.0/10
-- Superteam · $800 USDG · due 2026-12-22 · 7 submissions/comments
+- Superteam · $800 USDG · due 2026-12-22 · 8 submissions/comments
 - Why: Fits existing MCP/AI/automation work
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/a-deep-dive-into-how-non-web3-businesses-can-raise-funds-on-solana
@@ -35,19 +35,14 @@
 - Open: https://github.com/saidanihocine063-lab/floky-board/issues/51
 
 ### 5. [[BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4500 — [Bounty] [BOUNTY $50] NoFxAiOS/nofx#1575 — [BOUNTY][Do](https://github.com/saidanihocine063-lab/floky-board/issues/56) — 6.0/10
-- GitHub bounty · $50 USD · 2 submissions/comments
+- GitHub bounty · $50 USD · 3 submissions/comments
 - Why: Small Python documentation task, but low reward and aggregator overhead.
 - Draft first line: I can help write this Python configuration guide quickly, but the reward is relatively low.
 - Open: https://github.com/saidanihocine063-lab/floky-board/issues/56
 
 ## Outreach queue — MCP leads
 
-### 1. [firecrawl/firecrawl-mcp-server #815: firecrawl_scrape: structuredContent fails outputSchema (additionalPropert](https://github.com/firecrawl/firecrawl-mcp-server/issues/815) — 8.0/10
-- firecrawl/firecrawl-mcp-server · 7,823 stars · our test stage: call
-- Captured error: `No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set — running in keyless mode. firecrawl_scrape and firecrawl_search are free (rate-limited per IP) against the Firecr`
-- Why: Output schema validation bug on hosted MCP server. Direct fit for MCP testing/auditing.
-- Draft comment: This outputSchema validation error with additionalProperties usually stems from strict JSON schema definitions in tool responses. We can audit and patch your MCP tool definitions quickly.
-- Open: https://github.com/firecrawl/firecrawl-mcp-server/issues/815
+No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
 
 ## Scanned
 
