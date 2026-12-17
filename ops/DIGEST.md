@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-17T16:07:38Z
+# Ops digest — 2026-12-17T17:07:18Z
 
 ## Money status
 
@@ -10,7 +10,7 @@
 ## Top paid work
 
 ### 1. [A Deep Dive into How Non-Web3 Businesses Can Raise Funds on Solana](https://superteam.fun/earn/listing/a-deep-dive-into-how-non-web3-businesses-can-raise-funds-on-solana) — 10.0/10
-- Superteam · $800 USDG · due 2026-12-22 · 6 submissions/comments
+- Superteam · $800 USDG · due 2026-12-22 · 7 submissions/comments
 - Why: Fits existing MCP/AI/automation work
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/a-deep-dive-into-how-non-web3-businesses-can-raise-funds-on-solana
@@ -42,7 +42,29 @@
 
 ## Outreach queue — MCP leads
 
-No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
+### 1. [mksglu/context-mode #1556: ctx_doctor gemini: D3 host config FAIL](https://github.com/mksglu/context-mode/issues/1556) — 9.5/10
+- mksglu/context-mode · 34,118 stars · our test stage: handshake
+- Why: Exact fit for MCP server testing and audit capability.
+- Draft comment: Hey! Spotted your Gemini host config FAIL on context-mode. I can run an automated MCP audit to fix your entry hooks instantly.
+- Open: https://github.com/mksglu/context-mode/issues/1556
+
+### 2. [mksglu/context-mode #1548: setup FAIL: opencode (8dc6281b0ebf)](https://github.com/mksglu/context-mode/issues/1548) — 9.5/10
+- mksglu/context-mode · 34,118 stars · our test stage: handshake
+- Why: Direct MCP setup failure with clear reproduction steps; high alignment with core operator capabilities.
+- Draft comment: I can debug your context-mode setup failure immediately. I specialize in MCP handshake and environment path issues. If you're open to it, I can perform a full audit of your MCP configuration to ensure all agents are correctly registered.
+- Open: https://github.com/mksglu/context-mode/issues/1548
+
+### 3. [ruvnet/ruflo #5430: JsonMemoryBackend.stats() includes expired entries in counts and namespaces](https://github.com/ruvnet/ruflo/issues/5430) — 9.0/10
+- ruvnet/ruflo · 81,754 stars · our test stage: handshake
+- Why: Direct MCP memory stats bug fix, perfect match for Node/TypeScript skill set.
+- Draft comment: I can fix the JsonMemoryBackend stats counting logic to correctly filter expired entries. Let's audit your MCP server setup.
+- Open: https://github.com/ruvnet/ruflo/issues/5430
+
+### 4. [ruvnet/ruflo #5427: JsonMemoryBackend compositeKey collides when namespace or key contains '::'](https://github.com/ruvnet/ruflo/issues/5427) — 9.0/10
+- ruvnet/ruflo · 81,754 stars · our test stage: handshake
+- Why: Clear TypeScript MCP bug regarding compositeKey collisions in memory backend.
+- Draft comment: I can patch this compositeKey collision issue using proper JSON serialization like memory-key.ts. Want an MCP audit?
+- Open: https://github.com/ruvnet/ruflo/issues/5427
 
 ## Scanned
 
@@ -50,7 +72,7 @@ No lead scored 5+/10 this run. Automated setup reports are not buyers; do not ch
 - CryptoJobs: 1
 - GitHub bounties: 10
 - HN hiring: 0
-- MCP leads: 1
+- MCP leads: 6
 
 ## Human-only
 
