@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-17T17:07:18Z
+# Ops digest — 2026-12-17T18:07:50Z
 
 ## Money status
 
@@ -42,29 +42,12 @@
 
 ## Outreach queue — MCP leads
 
-### 1. [mksglu/context-mode #1556: ctx_doctor gemini: D3 host config FAIL](https://github.com/mksglu/context-mode/issues/1556) — 9.5/10
-- mksglu/context-mode · 34,118 stars · our test stage: handshake
-- Why: Exact fit for MCP server testing and audit capability.
-- Draft comment: Hey! Spotted your Gemini host config FAIL on context-mode. I can run an automated MCP audit to fix your entry hooks instantly.
-- Open: https://github.com/mksglu/context-mode/issues/1556
-
-### 2. [mksglu/context-mode #1548: setup FAIL: opencode (8dc6281b0ebf)](https://github.com/mksglu/context-mode/issues/1548) — 9.5/10
-- mksglu/context-mode · 34,118 stars · our test stage: handshake
-- Why: Direct MCP setup failure with clear reproduction steps; high alignment with core operator capabilities.
-- Draft comment: I can debug your context-mode setup failure immediately. I specialize in MCP handshake and environment path issues. If you're open to it, I can perform a full audit of your MCP configuration to ensure all agents are correctly registered.
-- Open: https://github.com/mksglu/context-mode/issues/1548
-
-### 3. [ruvnet/ruflo #5430: JsonMemoryBackend.stats() includes expired entries in counts and namespaces](https://github.com/ruvnet/ruflo/issues/5430) — 9.0/10
-- ruvnet/ruflo · 81,754 stars · our test stage: handshake
-- Why: Direct MCP memory stats bug fix, perfect match for Node/TypeScript skill set.
-- Draft comment: I can fix the JsonMemoryBackend stats counting logic to correctly filter expired entries. Let's audit your MCP server setup.
-- Open: https://github.com/ruvnet/ruflo/issues/5430
-
-### 4. [ruvnet/ruflo #5427: JsonMemoryBackend compositeKey collides when namespace or key contains '::'](https://github.com/ruvnet/ruflo/issues/5427) — 9.0/10
-- ruvnet/ruflo · 81,754 stars · our test stage: handshake
-- Why: Clear TypeScript MCP bug regarding compositeKey collisions in memory backend.
-- Draft comment: I can patch this compositeKey collision issue using proper JSON serialization like memory-key.ts. Want an MCP audit?
-- Open: https://github.com/ruvnet/ruflo/issues/5427
+### 1. [firecrawl/firecrawl-mcp-server #815: firecrawl_scrape: structuredContent fails outputSchema (additionalPropert](https://github.com/firecrawl/firecrawl-mcp-server/issues/815) — 8.0/10
+- firecrawl/firecrawl-mcp-server · 7,823 stars · our test stage: call
+- Captured error: `No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set — running in keyless mode. firecrawl_scrape and firecrawl_search are free (rate-limited per IP) against the Firecr`
+- Why: Output schema validation bug on hosted MCP server. Direct fit for MCP testing/auditing.
+- Draft comment: This outputSchema validation error with additionalProperties usually stems from strict JSON schema definitions in tool responses. We can audit and patch your MCP tool definitions quickly.
+- Open: https://github.com/firecrawl/firecrawl-mcp-server/issues/815
 
 ## Scanned
 
@@ -72,7 +55,7 @@
 - CryptoJobs: 1
 - GitHub bounties: 10
 - HN hiring: 0
-- MCP leads: 6
+- MCP leads: 1
 
 ## Human-only
 
