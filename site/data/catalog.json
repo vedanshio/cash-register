@@ -7,6 +7,14 @@
   },
   "chains": {
     "eth": {
+      "label": "ETH (Ethereum)",
+      "address": "0x45DF2a94A66B948CFd167EE60d3cA682ba61d575",
+      "chain_id": 1,
+      "chain_name": "Ethereum",
+      "decimals": 18,
+      "asset_policy": "native ETH only \u2014 no tokens"
+    },
+    "eth_base": {
       "label": "ETH (Base)",
       "address": "0x45DF2a94A66B948CFd167EE60d3cA682ba61d575",
       "chain_id": 8453,
@@ -26,11 +34,11 @@
     }
   },
   "fx": {
-    "usd_btc": 2.1972709894311265e-05,
-    "usd_eth": 0.0006930199035316294,
-    "usd_sol": 0.01751927119831815,
+    "usd_btc": 2.2011401906187404e-05,
+    "usd_eth": 0.0006950526154829921,
+    "usd_sol": 0.0175561797752809,
     "source": "live",
-    "updated_at": "2026-12-17T13:20:03Z"
+    "updated_at": "2026-12-17T13:30:05Z"
   },
   "tools": {
     "crypto-invoice-generator": {
@@ -39,6 +47,7 @@
       "price_usd": 19,
       "chains": [
         "eth",
+        "eth_base",
         "sol",
         "btc"
       ],
@@ -54,6 +63,7 @@
       "price_usd": 9,
       "chains": [
         "eth",
+        "eth_base",
         "sol",
         "btc"
       ],
@@ -69,6 +79,7 @@
       "price_usd": 15,
       "chains": [
         "eth",
+        "eth_base",
         "sol",
         "btc"
       ],
@@ -84,6 +95,7 @@
       "price_usd": 19,
       "chains": [
         "eth",
+        "eth_base",
         "sol",
         "btc"
       ],
@@ -99,6 +111,7 @@
       "price_usd": 39,
       "chains": [
         "eth",
+        "eth_base",
         "sol",
         "btc"
       ],
@@ -114,6 +127,7 @@
       "price_usd": 19,
       "chains": [
         "eth",
+        "eth_base",
         "sol",
         "btc"
       ],
@@ -129,6 +143,7 @@
       "price_usd": 49,
       "chains": [
         "eth",
+        "eth_base",
         "sol",
         "btc"
       ],
@@ -144,6 +159,7 @@
       "price_usd": 149,
       "chains": [
         "eth",
+        "eth_base",
         "sol",
         "btc"
       ],
@@ -159,6 +175,7 @@
       "price_usd": 249,
       "chains": [
         "eth",
+        "eth_base",
         "sol",
         "btc"
       ],
@@ -176,5 +193,5 @@
     "release_file": "cash-register-bundle-v1.1.1.zip"
   },
   "manual_confirm_note": "Payments are confirmed by the founder (manual CSV, assisted by on-chain watchers). Allow a few minutes after paying.",
-  "generated_at": "2026-12-17T13:20:03Z"
+  "generated_at": "2026-12-17T13:30:05Z"
 }
