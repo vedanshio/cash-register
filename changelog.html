@@ -19,7 +19,7 @@
   <meta name="twitter:description" content="Every update to every tool, dated and public. Buying once gets you every minor version for life — re-download any time with your order id.">
   <meta name="twitter:image" content="https://vedanshio.github.io/cash-register/og/home.png">
   <meta name="description" content="Every update to every tool, dated and public. Buying once gets you every minor version for life — re-download any time with your order id.">
-  <link rel="stylesheet" href="css/style.css?v=13">
+  <link rel="stylesheet" href="css/style.css?v=14">
   <script>(function(){try{var t=localStorage.getItem("cr.theme");if(!t)t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t);if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.setAttribute("data-reduced","1");}else{document.documentElement.classList.add("js");setTimeout(function(){document.documentElement.classList.add("reveal-fallback")},1200);}}catch(e){}})();</script>
   <link rel="preload" href="fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -69,12 +69,36 @@
       <p class="eyebrow">Release notes</p>
       <div class="changelog">
         <div class="release">
+          <p class="rel-date">2026-12-17</p>
+          <div class="release-card">
+            <h3>Native ETH on Ethereum mainnet + step-by-step instructions for every payment option</h3>
+            <p><strong>ETH on Ethereum mainnet is now a first-class checkout option</strong> and the
+               default ETH network (chain ID 1, label <code>ETH (Ethereum)</code>). ETH on Base stays
+               available as a low-fee option (chain ID 8453, label <code>ETH (Base)</code>). Both use
+               the same receiving address — the checkout now states the network and chain ID next to
+               the amount so nobody sends on the wrong chain.</p>
+            <p><strong>Every payment option now has numbered step-by-step instructions right on the
+               checkout page</strong> — ETH on Ethereum mainnet, ETH on Base, SOL, BTC and stablecoin
+               fallback. Steps cover which wallet to open, which network/chain ID to select, the exact
+               amount and QR, memo/order id, and how to report the txid. The instructions update
+               automatically when you switch options.</p>
+            <p><strong>The stablecoin fallback is no longer collapsed.</strong> USDC / USDT / USDG now
+               appear in a clearly visible section on every checkout, with all eight network options
+               shown as selectable chips, a visible token contract/mint, token-specific steps, and a
+               prefilled email report. Stablecoins remain a manually confirmed fallback and are swapped
+               to BTC / ETH / SOL immediately on receipt; the automated watchers stay native-only
+               (now watching both Ethereum mainnet and Base).</p>
+            <p>The crypto payment guide and FAQ were updated to match. New orders default to
+               ETH (Ethereum); existing links and order JSONs continue to work.</p>
+          </div>
+        </div>
+        <div class="release">
           <p class="rel-date">2026-12-16</p>
           <div class="release-card">
             <h3>Stablecoin fallback added — USDC / USDT / USDG</h3>
             <p><strong>BTC, ETH and SOL remain the primary rails and the first options at
-               checkout.</strong> Some buyers only hold stablecoins, so the checkout now has a
-               collapsed fallback panel with eight verified network options: USDC on Arc,
+               checkout.</strong> Some buyers only hold stablecoins, so the checkout added a
+               fallback panel (expanded and made more prominent in the 2026-12-17 release) with eight verified network options: USDC on Arc,
                Ethereum and Solana; USDT on Ethereum and Solana; and USDG on Robinhood Chain,
                Ethereum and Solana.</p>
             <p>The fallback shows the exact USD amount, the receiving address, the same order
@@ -194,7 +218,7 @@
   </footer>
   </div>
   <script src="js/qr.js"></script>
-  <script src="js/store.js?v=18"></script>
+  <script src="js/store.js?v=19"></script>
   <script src="js/motion.js"></script>
   <!-- ANALYTICS-BEACON (optional Cloudflare Web Analytics — replace this comment with the JS beacon) -->
 <script data-goatcounter="https://xionmicrotools.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>

@@ -19,7 +19,7 @@
   <meta name="twitter:description" content="Paying with crypto takes about 2 minutes: pick a chain, send the exact amount, wait for confirmation, download. No card, no account, works worldwide.">
   <meta name="twitter:image" content="https://vedanshio.github.io/cash-register/og/home.png">
   <meta name="description" content="Paying with crypto takes about 2 minutes: pick a chain, send the exact amount, wait for confirmation, download. No card, no account, works worldwide.">
-  <link rel="stylesheet" href="css/style.css?v=13">
+  <link rel="stylesheet" href="css/style.css?v=14">
   <script>(function(){try{var t=localStorage.getItem("cr.theme");if(!t)t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t);if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.setAttribute("data-reduced","1");}else{document.documentElement.classList.add("js");setTimeout(function(){document.documentElement.classList.add("reveal-fallback")},1200);}}catch(e){}})();</script>
   <link rel="preload" href="fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -68,36 +68,108 @@
       <p class="eyebrow">Payment guide</p>
       <ol class="steps">
         <li>
-          <strong>Pick a chain at checkout.</strong>
-          <p>We accept <strong>ETH (Base)</strong>, <strong>SOL</strong> and <strong>BTC</strong>.
-             Any of them works — pick the one your wallet already holds. ETH on Base and SOL
-             have sub-cent network fees; BTC fees depend on network load.</p>
+          <strong>Pick a payment option at checkout.</strong>
+          <p>We accept <strong>ETH on Ethereum mainnet</strong> (chain ID 1), <strong>ETH on Base</strong>
+             (chain ID 8453), <strong>SOL</strong> and <strong>BTC</strong>. Any of them works — pick the one
+             your wallet already holds. Base and SOL usually have sub-cent fees; Ethereum mainnet and
+             BTC fees depend on network load. If you only hold stablecoins, the checkout also shows a
+             visible <strong>USDC / USDT / USDG fallback</strong> (8 network options, confirmed manually).</p>
         </li>
         <li>
-          <strong>Send the EXACT amount shown.</strong>
-          <p>The checkout shows an exact amount like <code>0.01064 ETH</code> and a QR code your
-             wallet can scan. The tiny unique tail on the amount (and the memo — which is just
-             your order id, like <code>CR-K3M2XQ9F</code>) is how the payment is matched to your
-             order automatically. Scan the QR with your wallet, confirm, done — no memo typing
-             needed when you scan.</p>
-          <p class="hint" style="font-family:var(--mono)">Screenshot (text): wallet app → Scan QR →
-             shows "Send 0.01064 ETH to 0x45DF…d575 (Base)" → Confirm → ✓ sent</p>
+          <strong>Send the EXACT amount shown on the correct network.</strong>
+          <p>The checkout shows an exact amount like <code>0.01064 ETH</code>, the network name and
+             chain ID, and a QR code your wallet can scan. The tiny unique tail on the amount (plus the
+             memo — your order id, like <code>CR-K3M2XQ9F</code>) is how the payment is matched to your
+             order. ETH on Ethereum and ETH on Base share the same <code>0x</code> address, so double-check
+             the network in your wallet before confirming — the network selected at checkout is the
+             network you must send on.</p>
+          <p class="hint" style="font-family:var(--mono)">Example: wallet app → Scan QR →
+             shows "Send 0.01064 ETH to 0x45DF…d575 on Ethereum" (or Base) → Confirm → ✓ sent</p>
         </li>
         <li>
-          <strong>Wait ≤ 10 minutes for auto-confirm.</strong>
-          <p>On-chain watchers (mempool.space / Solana RPC / Base explorers) match your
-             transaction automatically — usually within minutes, worst case ~10 minutes
-             after the network confirms it. You can also email
-             <a href="mailto:vedansh.desk@gmail.com">vedansh.desk@gmail.com</a> with your order id and
-             the txid to speed things up; the founder confirms manually as backup.</p>
+          <strong>Report your payment / wait for confirmation.</strong>
+          <p>On-chain watchers (Blockscout / Etherscan for Ethereum + Base, Solana RPC, mempool.space for
+             BTC) match native-coin transactions automatically — usually within minutes, worst case ~10
+             minutes after the network confirms it. Clicking <strong>Email payment details</strong> in the
+             “Already paid?” panel (or emailing <a href="mailto:vedansh.desk@gmail.com">vedansh.desk@gmail.com</a>
+             with your order id and txid) speeds it up; the founder confirms manually as backup. Stablecoin
+             fallback payments are always confirmed manually — usually within a few hours.</p>
         </li>
         <li>
-          <strong>Download unlocks.</strong>
-          <p>Refresh <a href="status.html">status.html?order=YOUR-ORDER-ID</a> — when the status
-             turns <strong>paid</strong>, the download link unlocks on the same page. Save your
-             order id; it's your receipt and your re-download key.</p>
+          <strong>Get your files or delivery details.</strong>
+          <p>Refresh <a href="status.html">status.html?order=YOUR-ORDER-ID</a> — when the status turns
+             <strong>paid</strong>, downloads unlock on the same page. Email-delivered products (audits,
+             reports, weekly digests) tell you exactly what to send reply with. Save your order id; it's
+             your receipt and your re-download key.</p>
         </li>
       </ol>
+    </section>
+
+    <section class="section reveal prose">
+      <p class="eyebrow">Step by step</p>
+      <h2>How to pay with each option</h2>
+      <p>The checkout shows these same steps for whichever option you select. Here they are in full:</p>
+
+      <div class="instructions">
+        <h4>ETH on Ethereum mainnet — step by step</h4>
+        <ol class="paysteps">
+          <li>Open a wallet that holds <strong>ETH on Ethereum mainnet</strong> — MetaMask, Coinbase Wallet, Rabby, Trust Wallet, or a hardware wallet.</li>
+          <li>Switch the wallet's network to <strong>Ethereum mainnet (chain ID 1)</strong>. Do not send on Base or another L2 for this option.</li>
+          <li>Send <strong>exactly the ETH amount shown at checkout</strong> to the receiving address (copy it or scan the QR — the QR encodes Ethereum mainnet, the address and the exact wei amount).</li>
+          <li>If your wallet has a memo/note field, enter your order id. Don't round the amount: the exact unique amount matches your payment.</li>
+          <li>Confirm and wait for the transaction to be included in a block, then click <strong>Email payment details</strong> with your txid.</li>
+        </ol>
+      </div>
+
+      <div class="instructions">
+        <h4>ETH on Base — step by step</h4>
+        <ol class="paysteps">
+          <li>Open a wallet that supports <strong>Base</strong> — MetaMask, Coinbase Wallet, Rabby, Trust Wallet, or a hardware wallet.</li>
+          <li>Switch the network to <strong>Base (chain ID 8453)</strong>. Base and Ethereum mainnet share the same 0x address — this order must arrive on Base to match.</li>
+          <li>Send <strong>exactly the ETH amount shown at checkout</strong> to the receiving address (copy it or scan the QR — the QR encodes Base chain ID 8453, the address and the exact wei amount). Base fees are usually sub-cent.</li>
+          <li>If your wallet has a memo/note field, enter your order id. Don't round the amount.</li>
+          <li>Confirm the Base transaction, then click <strong>Email payment details</strong> with your txid.</li>
+        </ol>
+      </div>
+
+      <div class="instructions">
+        <h4>SOL on Solana — step by step</h4>
+        <ol class="paysteps">
+          <li>Open a Solana wallet (Phantom, Solflare, or Backpack) holding <strong>SOL on Solana mainnet</strong>.</li>
+          <li>Send <strong>exactly the SOL amount shown at checkout</strong> to the receiving address — copy it or scan the QR. The QR is a Solana Pay link with the amount and your order id as memo.</li>
+          <li>If you send manually, paste your order id into the wallet's Memo/Note field when available. Don't round the amount: the exact lamports match your order.</li>
+          <li>Confirm the transaction and copy its signature (txid) from your wallet's activity.</li>
+          <li>Click <strong>Email payment details</strong>, paste the signature, and send.</li>
+        </ol>
+      </div>
+
+      <div class="instructions">
+        <h4>BTC on Bitcoin — step by step</h4>
+        <ol class="paysteps">
+          <li>Open an on-chain Bitcoin wallet (Bitcoin Core, Electrum, BlueWallet, Sparrow, or a hardware wallet). Use Bitcoin on-chain only — not Lightning, and not an exchange internal transfer.</li>
+          <li>Send <strong>exactly the BTC amount shown at checkout</strong> to the receiving address — copy it or scan the QR (BIP-21 includes the amount and your order id as label/message).</li>
+          <li>If sending manually, add your order id in the wallet's note field when supported. Don't round the 8-decimal BTC amount; exact sats matter.</li>
+          <li>Confirm the transaction and copy its txid.</li>
+          <li>Click <strong>Email payment details</strong>, paste the txid, and send. Allow for block confirmation plus the manual/watcher check.</li>
+        </ol>
+      </div>
+
+      <div class="instructions">
+        <h4>Stablecoin fallback (USDC / USDT / USDG) — step by step</h4>
+        <p>The checkout lists all eight stablecoin + network options in a visible fallback panel:
+           USDC on Arc, Ethereum and Solana; USDT on Ethereum and Solana; and USDG on Robinhood Chain,
+           Ethereum and Solana.</p>
+        <ol class="paysteps">
+          <li>Open a wallet that supports the stablecoin's network: MetaMask/Rabby/Coinbase Wallet for Ethereum, Phantom/Solflare/Backpack for Solana, or a wallet that supports Arc / Robinhood Chain (add the network from its official docs first if it isn't listed).</li>
+          <li>Select the matching network and token (USDC, USDT or USDG). Verify the token contract/mint shown at checkout matches before sending — send only that token on that network.</li>
+          <li>Send <strong>exactly the USD amount shown</strong> (1 stablecoin ≈ $1) to the receiving address — copy it or scan the address QR, then pick the token + network in your wallet.</li>
+          <li>Add your order id as the memo/note if your wallet supports it; otherwise the exact amount + txid is enough. Do not round the amount or send a different token/network.</li>
+          <li>Copy the txid, click <strong>Report stablecoin payment</strong> (the email opens prefilled), and send. The founder confirms manually — usually within a few hours — and swaps the stablecoin to BTC / ETH / SOL immediately on receipt.</li>
+        </ol>
+      </div>
+
+      <p class="hint">Stablecoins are a fallback only: native BTC, ETH and SOL stay primary and are the only rails
+         the automated watchers handle. Full checkout instructions are shown inline for every option.</p>
     </section>
 
     <section class="section reveal prose">
@@ -134,7 +206,7 @@
   </footer>
   </div>
   <script src="js/qr.js"></script>
-  <script src="js/store.js?v=18"></script>
+  <script src="js/store.js?v=19"></script>
   <script src="js/motion.js"></script>
   <!-- ANALYTICS-BEACON (optional Cloudflare Web Analytics — replace this comment with the JS beacon) -->
 <script data-goatcounter="https://xionmicrotools.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>

@@ -1,0 +1,27 @@
+{
+  "order_id": "CR-YPCWPM3P",
+  "tool": {
+    "id": "citation-audit-once",
+    "name": "AI Visibility Audit \u2014 One-Time (36 questions)",
+    "delivery": "email",
+    "billing": "one-off",
+    "delivery_note": "One-time audit delivered by email within 3 business days of payment. Send your brand URL, one line on what you sell, your 3 main buyer use cases, 3\u20135 competitors, and the receiving inbox after checkout."
+  },
+  "chain": "eth_base",
+  "chain_name": "Base",
+  "address": "0x45DF2a94A66B948CFd167EE60d3cA682ba61d575",
+  "currency": "ETH",
+  "amount": 0.03409,
+  "raw_amount": 34090000000000000,
+  "payment_uri": "ethereum:0x45DF2a94A66B948CFd167EE60d3cA682ba61d575@8453?value=34090000000000000",
+  "memo": "CR-YPCWPM3P",
+  "price_usd": 49.0,
+  "status": "awaiting_payment",
+  "created_at": "2026-12-17T13:28:30Z",
+  "paid_at": null,
+  "checkout_url": "/tools/citation-audit-once/checkout.html?order=CR-YPCWPM3P",
+  "status_url": "/status.html?order=CR-YPCWPM3P",
+  "qr": "/data/qr/CR-YPCWPM3P.svg",
+  "download": null,
+  "watch_note": null
+}
