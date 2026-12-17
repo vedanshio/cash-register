@@ -1,10 +1,9 @@
-# Ops digest — 2026-12-17T15:07:29Z
+# Ops digest — 2026-12-17T15:53:59Z
 
 ## Money status
 
 - BTC: 0 sats · 0 tx
 - SOL: 0.000000000 SOL
-- ETH (Ethereum): 0.000000000 ETH
 - ETH (Base): 0.000000000 ETH
 
 ## Top paid work
@@ -42,30 +41,11 @@
 
 ## Outreach queue — MCP leads
 
-### 1. [mksglu/context-mode #1548: setup FAIL: opencode (8dc6281b0ebf)](https://github.com/mksglu/context-mode/issues/1548) — 9.5/10
-- mksglu/context-mode · 34,118 stars · our test stage: handshake
-- Why: Direct MCP setup failure with clear reproduction steps; high alignment with core operator capabilities.
-- Draft comment: I can debug your context-mode setup failure immediately. I specialize in MCP handshake and environment path issues. If you're open to it, I can perform a full audit of your MCP configuration to ensure all agents are correctly registered.
-- Open: https://github.com/mksglu/context-mode/issues/1548
-
-### 2. [ruvnet/ruflo #5430: JsonMemoryBackend.stats() includes expired entries in counts and namespaces](https://github.com/ruvnet/ruflo/issues/5430) — 9.0/10
-- ruvnet/ruflo · 81,754 stars · our test stage: handshake
-- Why: Direct MCP memory stats bug fix, perfect match for Node/TypeScript skill set.
-- Draft comment: I can fix the JsonMemoryBackend stats counting logic to correctly filter expired entries. Let's audit your MCP server setup.
-- Open: https://github.com/ruvnet/ruflo/issues/5430
-
-### 3. [ruvnet/ruflo #5427: JsonMemoryBackend compositeKey collides when namespace or key contains '::'](https://github.com/ruvnet/ruflo/issues/5427) — 9.0/10
-- ruvnet/ruflo · 81,754 stars · our test stage: handshake
-- Why: Clear TypeScript MCP bug regarding compositeKey collisions in memory backend.
-- Draft comment: I can patch this compositeKey collision issue using proper JSON serialization like memory-key.ts. Want an MCP audit?
-- Open: https://github.com/ruvnet/ruflo/issues/5427
-
-### 4. [mcp-use/mcp-use #3303: cli: dev's reload-failed message flattens the parser's code frame onto one line](https://github.com/mcp-use/mcp-use/issues/3303) — 8.5/10
-- mcp-use/mcp-use · 10,966 stars · our test stage: handshake
-- Captured error: `ytics domains Manage server domains github Manage GitHub App access alerts Manage alert rules checklist Run publishing checks Account: login Sign in to Manufact`
-- Why: Clear CLI error formatting bug in Node toolchain, quick fix for an MCP expert.
-- Draft comment: I can fix the whitespace flattening in `mcp-use dev` so code frames preserve their formatting. Let's connect.
-- Open: https://github.com/mcp-use/mcp-use/issues/3303
+### 1. [kajisho5/ffmpeg-skill #838: Plan: what 5.0 carries (Python 3.11 floor, fewer tools, one shape for "not measure](https://github.com/kajisho5/ffmpeg-skill/issues/838) — 8.0/10
+- kajisho5/ffmpeg-skill · 5,565 stars · our test stage: handshake
+- Why: Directly touches Python and MCP tool design planning, perfectly aligning with operator audit skills.
+- Draft comment: Hey! Planning 5.0's breaking changes and tool contracts in FFmpeg-skill is tricky. Want an automated audit script to validate your new tool schemas and Python 3.11 compatibility before release?
+- Open: https://github.com/kajisho5/ffmpeg-skill/issues/838
 
 ## Scanned
 
@@ -73,7 +53,7 @@
 - CryptoJobs: 1
 - GitHub bounties: 10
 - HN hiring: 0
-- MCP leads: 6
+- MCP leads: 1
 
 ## Human-only
 
