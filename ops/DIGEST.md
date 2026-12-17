@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-17T01:28:22Z
+# Ops digest — 2026-12-17T08:37:57Z
 
 ## Money status
 
@@ -9,36 +9,34 @@
 ## Top paid work
 
 ### 1. [A Deep Dive into How Non-Web3 Businesses Can Raise Funds on Solana](https://superteam.fun/earn/listing/a-deep-dive-into-how-non-web3-businesses-can-raise-funds-on-solana) — 10.0/10
-- Superteam · $800 USDG · due 2026-12-22 · 4 submissions/comments
+- Superteam · $800 USDG · due 2026-12-22 · 5 submissions/comments
 - Why: Fits existing MCP/AI/automation work
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/a-deep-dive-into-how-non-web3-businesses-can-raise-funds-on-solana
 
-### 2. [Build an Autonomous Capital Agent on Solana & Compete for $500 in Rewards](https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards) — 6.5/10
-- Superteam · $500 USDC · due 2026-12-24 · 48 submissions/comments
-- Why: Technical task involving agent deployment; fits Python/automation skills well.
-- Draft first line: I can help configure your autonomous agent's risk controls and Python-based automation scripts. Let's ensure your capital agent is robustly deployed on Solana.
-- Application questions: Share your agent wallet adress + any transaction link on Solana explorer / solscan if rele
-- Open: https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards
+### 2. [[BOUNTY $5000] digitopia376-sketch/bounty-board#69 — [BOUNTY $5000] dev-kp-eloper/BountyScout#1853 — 🎯 Bounty ](https://github.com/saidanihocine063-lab/floky-board/issues/52) — 9.5/10
+- GitHub bounty · $5,000 USD · 0 submissions/comments
+- Why: Fits existing MCP/AI/automation work
+- Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
+- Open: https://github.com/saidanihocine063-lab/floky-board/issues/52
 
-### 3. [MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share](https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1) — 2.0/10
-- Superteam · $5,000 USDC · due 2027-01-11 · 107 submissions/comments
-- Why: Too broad, high competition, and requires long-term business development rather than technical delivery.
-- Draft first line: I can build the backend automation for your MultiHopper integration. Let's focus on the technical execution of your routing logic to ensure reliable onchain transaction flow.
-- Open: https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1
+### 3. [[BOUNTY $5000] dev-kp-eloper/BountyScout#1853 — 🎯 Bounty Alert: 11 New Opportunityies found](https://github.com/digitopia376-sketch/bounty-board/issues/69) — 9.5/10
+- GitHub bounty · $5,000 USD · 0 submissions/comments
+- Why: Fits existing MCP/AI/automation work
+- Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
+- Open: https://github.com/digitopia376-sketch/bounty-board/issues/69
 
-### 4. [Superteam UK Internships with Startups](https://superteam.fun/earn/listing/superteam-uk-internships-with-startups) — 1.0/10
-- Superteam · $1,000 USDG · due 2027-02-13 · 0 submissions/comments
-- Why: Vague internship program, mostly unpaid, requires emailing a startup matchmaker instead of a direct paid task.
-- Draft first line: Not suitable for an independent solo operator seeking direct paid technical deliverables within 3 days.
-- Application questions: Have you ensured that your submission link is publicly accessible?
-- Open: https://superteam.fun/earn/listing/superteam-uk-internships-with-startups
+### 4. [[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2075](https://github.com/saidanihocine063-lab/floky-board/issues/50) — 7.5/10
+- GitHub bounty · $300 USD · 0 submissions/comments
+- Why: Fits existing MCP/AI/automation work
+- Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
+- Open: https://github.com/saidanihocine063-lab/floky-board/issues/50
 
-### 5. [Build Station: Winter Challenge | Race Updates](https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates) — 1.0/10
-- Superteam · $1,000 USDC · due 2027-01-19 · 104 submissions/comments
-- Why: Requires video content creation and community engagement, not technical development.
-- Draft first line: N/A
-- Open: https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates
+### 5. [[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2089](https://github.com/saidanihocine063-lab/floky-board/issues/48) — 7.5/10
+- GitHub bounty · $300 USD · 0 submissions/comments
+- Why: Fits existing MCP/AI/automation work
+- Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
+- Open: https://github.com/saidanihocine063-lab/floky-board/issues/48
 
 ## Outreach queue — MCP leads
 
@@ -46,15 +44,15 @@ No lead scored 5+/10 this run. Automated setup reports are not buyers; do not ch
 
 ## Scanned
 
-- Superteam: 6
+- Superteam: 7
 - CryptoJobs: 1
-- GitHub bounties: error: invalid literal for int() with base 10: '2,000'
+- GitHub bounties: 10
 - HN hiring: 0
 - MCP leads: 1
 
 ## Human-only
 
-- Superteam requires a logged-in submission for: A Deep Dive into How Non-Web3 Businesses Can Raise, Build an Autonomous Capital Agent on Solana & Comp, MultiHopper Build & Route Challenge | Up to $50,00, Superteam UK Internships with Startups, Build Station: Winter Challenge | Race Updates
+- Superteam requires a logged-in submission for: A Deep Dive into How Non-Web3 Businesses Can Raise
 
 ## Next action
 

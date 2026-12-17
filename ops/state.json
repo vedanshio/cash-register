@@ -5,7 +5,8 @@
   "mcp:apify/apify-mcp-server:2023",
   "mcp:firecrawl/firecrawl-mcp-server:815",
   "st:fccb1133-4eab-4a4a-bfc9-691316a8baaf",
-  "mcp:mksglu/context-mode:1548"
+  "mcp:mksglu/context-mode:1548",
+  "gh:7071782153"
  ],
  "balances": {
   "btc": {
@@ -19,7 +20,7 @@
    "lamports": 0
   }
  },
- "last_run": "2026-12-17T01:28:23Z",
+ "last_run": "2026-12-17T08:37:59Z",
  "scores": {
   "cj:46755028a9ffaa0d": {
    "pitch": "N/A",
@@ -85,6 +86,56 @@
    "pitch": "I can help you audit the technical requirements for this bounty. If you have a specific Python module or MCP integration you are struggling with, I can provide a professional audit and implementation plan to ensure your submission meets the criteria.",
    "reason": "Vague bounty aggregator with no clear technical requirements or project scope.",
    "score": 1.0
+  },
+  "gh:7064828946": {
+   "pitch": "I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/",
+   "reason": "Fits existing MCP/AI/automation work",
+   "score": 7.5
+  },
+  "gh:7064829518": {
+   "pitch": "I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/",
+   "reason": "Fits existing MCP/AI/automation work",
+   "score": 7.5
+  },
+  "gh:7068369977": {
+   "pitch": "I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/",
+   "reason": "Fits existing MCP/AI/automation work",
+   "score": 7.5
+  },
+  "gh:7068370514": {
+   "pitch": "I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/",
+   "reason": "Fits existing MCP/AI/automation work",
+   "score": 6.8
+  },
+  "gh:7068370977": {
+   "pitch": "I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/",
+   "reason": "Fits existing MCP/AI/automation work",
+   "score": 7.5
+  },
+  "gh:7068371441": {
+   "pitch": "I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/",
+   "reason": "Fits existing MCP/AI/automation work",
+   "score": 6.5
+  },
+  "gh:7071700014": {
+   "pitch": "I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/",
+   "reason": "Fits existing MCP/AI/automation work",
+   "score": 9.5
+  },
+  "gh:7071782153": {
+   "pitch": "I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/",
+   "reason": "Fits existing MCP/AI/automation work",
+   "score": 9.5
+  },
+  "gh:7072768161": {
+   "pitch": "I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/",
+   "reason": "Weak fit or low expected value",
+   "score": 4.3
+  },
+  "gh:7072859830": {
+   "pitch": "I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/",
+   "reason": "Weak fit or low expected value",
+   "score": 5.8
   },
   "mcp:DeusData/codebase-memory-mcp:3408": {
    "pitch": "Our zero-config harness also failed on this server (our run: install stage). Public result: https://vedanshio.github.io/mcp-health/server/deusdata-codebase-memory-mcp.html \u2014 I can share the run log or exact repro command if that helps narrow it down.",
@@ -301,6 +352,11 @@
    "reason": "Technical task involving agent deployment; fits Python/automation skills well.",
    "score": 6.5
   },
+  "st:6140795e-615e-4398-a7dd-32cd19f54860": {
+   "pitch": "I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/",
+   "reason": "Weak fit or low expected value",
+   "score": 5.0
+  },
   "st:6506004c-0442-4233-8af1-cf5e26919d71": {
    "pitch": "I can build the backend automation for your MultiHopper integration. Let's focus on the technical execution of your routing logic to ensure reliable onchain transaction flow.",
    "reason": "Too broad, high competition, and requires long-term business development rather than technical delivery.",
@@ -323,7 +379,7 @@
   }
  },
  "seen": {
-  "cj:46755028a9ffaa0d": "2026-12-17T01:28:23Z",
+  "cj:46755028a9ffaa0d": "2026-12-17T08:37:59Z",
   "gh:6905893590": "2026-12-13T11:07:45Z",
   "gh:6916373218": "2026-12-14T21:07:22Z",
   "gh:7040236114": "2026-12-16T16:07:55Z",
@@ -336,6 +392,16 @@
   "gh:7044267350": "2026-12-16T16:07:55Z",
   "gh:7044267773": "2026-12-16T16:07:55Z",
   "gh:7056193780": "2026-12-16T16:07:55Z",
+  "gh:7064828946": "2026-12-17T08:37:59Z",
+  "gh:7064829518": "2026-12-17T08:37:59Z",
+  "gh:7068369977": "2026-12-17T08:37:59Z",
+  "gh:7068370514": "2026-12-17T08:37:59Z",
+  "gh:7068370977": "2026-12-17T08:37:59Z",
+  "gh:7068371441": "2026-12-17T08:37:59Z",
+  "gh:7071700014": "2026-12-17T08:37:59Z",
+  "gh:7071782153": "2026-12-17T08:37:59Z",
+  "gh:7072768161": "2026-12-17T08:37:59Z",
+  "gh:7072859830": "2026-12-17T08:37:59Z",
   "mcp:DeusData/codebase-memory-mcp:3408": "2026-12-16T19:58:22Z",
   "mcp:apify/apify-mcp-server:2023": "2026-12-11T10:07:16Z",
   "mcp:autonomous-ai/openharness:5184": "2026-12-11T12:07:24Z",
@@ -372,28 +438,29 @@
   "mcp:ruvnet/ruflo:5375": "2026-12-12T20:07:15Z",
   "mcp:ruvnet/ruflo:5409": "2026-12-16T19:58:22Z",
   "mcp:ruvnet/ruflo:5415": "2026-12-16T19:58:22Z",
-  "mcp:samuelgursky/davinci-resolve-mcp:432": "2026-12-16T18:07:23Z",
-  "st:2a2bcef7-ba20-4799-ae5a-6fb09d89cf5a": "2026-12-17T01:28:23Z",
-  "st:33b93316-956c-436d-ad73-856aa8986a32": "2026-12-17T01:28:23Z",
+  "mcp:samuelgursky/davinci-resolve-mcp:432": "2026-12-17T08:37:59Z",
+  "st:2a2bcef7-ba20-4799-ae5a-6fb09d89cf5a": "2026-12-17T08:37:59Z",
+  "st:33b93316-956c-436d-ad73-856aa8986a32": "2026-12-17T08:37:59Z",
   "st:4a19829a-05ba-43ba-a55e-8f77ec989d6e": "2026-12-14T21:07:22Z",
-  "st:5457fede-a7b9-4a35-9f46-f46b7f870fce": "2026-12-17T01:28:23Z",
-  "st:591423c3-bb3e-4f91-8ff0-69f163038ede": "2026-12-17T01:28:23Z",
-  "st:6506004c-0442-4233-8af1-cf5e26919d71": "2026-12-17T01:28:23Z",
+  "st:5457fede-a7b9-4a35-9f46-f46b7f870fce": "2026-12-17T08:37:59Z",
+  "st:591423c3-bb3e-4f91-8ff0-69f163038ede": "2026-12-17T08:37:59Z",
+  "st:6140795e-615e-4398-a7dd-32cd19f54860": "2026-12-17T08:37:59Z",
+  "st:6506004c-0442-4233-8af1-cf5e26919d71": "2026-12-17T08:37:59Z",
   "st:b8818072-79a0-4dbf-9091-72d902907757": "2026-12-14T21:07:22Z",
   "st:b9bb7618-20a9-4df8-ac79-4f26be59709e": "2026-12-13T22:07:19Z",
-  "st:fccb1133-4eab-4a4a-bfc9-691316a8baaf": "2026-12-17T01:28:23Z"
+  "st:fccb1133-4eab-4a4a-bfc9-691316a8baaf": "2026-12-17T08:37:59Z"
  },
  "target_scans": {
   "AgentDeskAI/browser-tools-mcp": "2026-12-17T01:28:18Z",
   "DeusData/codebase-memory-mcp": "2026-12-16T19:58:16Z",
   "IvanMurzak/Unity-MCP": "2026-12-17T01:28:21Z",
   "KnockOutEZ/wigolo": "2026-12-17T01:28:19Z",
-  "achromat-ai/achromat-mcp-server": "2026-12-16T18:07:11Z",
-  "agent-bev/bev-door": "2026-12-16T18:07:13Z",
-  "agenttrust/mcp-server": "2026-12-16T18:07:14Z",
+  "achromat-ai/achromat-mcp-server": "2026-12-17T08:37:49Z",
+  "agent-bev/bev-door": "2026-12-17T08:37:50Z",
+  "agenttrust/mcp-server": "2026-12-17T08:37:50Z",
   "antvis/mcp-server-chart": "2026-12-17T01:28:21Z",
   "apify/apify-mcp-server": "2026-12-16T19:58:17Z",
-  "autonomous-ai/openharness": "2026-12-16T18:07:10Z",
+  "autonomous-ai/openharness": "2026-12-17T08:37:48Z",
   "clidey/whodb": "2026-12-17T01:28:20Z",
   "czlonkowski/n8n-mcp": "2026-12-16T19:58:17Z",
   "firecrawl/firecrawl-mcp-server": "2026-12-16T19:58:18Z",
@@ -401,12 +468,12 @@
   "kajisho5/ffmpeg-skill": "2026-12-17T01:28:19Z",
   "koala73/worldmonitor": "2026-12-16T19:58:14Z",
   "mcp-use/mcp-use": "2026-12-16T19:58:18Z",
-  "menaker/adtest-mcp": "2026-12-16T18:07:12Z",
+  "menaker/adtest-mcp": "2026-12-17T08:37:49Z",
   "mksglu/context-mode": "2026-12-16T19:58:16Z",
   "onehumanbeing/esp32-iphone-agent": "2026-12-17T01:28:20Z",
-  "rooz21/x402": "2026-12-16T18:07:15Z",
+  "rooz21/x402": "2026-12-17T08:37:51Z",
   "ruvnet/ruflo": "2026-12-16T19:58:15Z",
-  "samuelgursky/davinci-resolve-mcp": "2026-12-16T18:07:07Z",
-  "thetahealth/mirobody": "2026-12-16T18:07:08Z"
+  "samuelgursky/davinci-resolve-mcp": "2026-12-17T08:37:47Z",
+  "thetahealth/mirobody": "2026-12-17T08:37:48Z"
  }
 }
