@@ -1,9 +1,10 @@
-# Ops digest — 2026-12-17T15:53:59Z
+# Ops digest — 2026-12-17T16:07:38Z
 
 ## Money status
 
 - BTC: 0 sats · 0 tx
 - SOL: 0.000000000 SOL
+- ETH (Ethereum): 0.000000000 ETH
 - ETH (Base): 0.000000000 ETH
 
 ## Top paid work
@@ -20,32 +21,28 @@
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://github.com/saidanihocine063-lab/floky-board/issues/50
 
-### 3. [[BOUNTY $200] zhangjiayang6835-cyber/bounty-plaza#4488 — [Bounty] [BOUNTY $200] bad-antics/lateralus-lang#2074](https://github.com/saidanihocine063-lab/floky-board/issues/49) — 6.8/10
-- GitHub bounty · $200 USD · 0 submissions/comments
-- Why: Fits existing MCP/AI/automation work
-- Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
-- Open: https://github.com/saidanihocine063-lab/floky-board/issues/49
-
-### 4. [Build an Autonomous Capital Agent on Solana & Compete for $500 in Rewards](https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards) — 6.5/10
+### 3. [Build an Autonomous Capital Agent on Solana & Compete for $500 in Rewards](https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards) — 6.5/10
 - Superteam · $500 USDC · due 2026-12-24 · 48 submissions/comments
 - Why: Technical task involving agent deployment; fits Python/automation skills well.
 - Draft first line: I can help configure your autonomous agent's risk controls and Python-based automation scripts. Let's ensure your capital agent is robustly deployed on Solana.
 - Application questions: Share your agent wallet adress + any transaction link on Solana explorer / solscan if rele
 - Open: https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards
 
-### 5. [[BOUNTY $150] zhangjiayang6835-cyber/bounty-plaza#4487 — [Bounty] [BOUNTY $150] bad-antics/lateralus-lang#2073](https://github.com/saidanihocine063-lab/floky-board/issues/51) — 6.5/10
+### 4. [[BOUNTY $150] zhangjiayang6835-cyber/bounty-plaza#4487 — [Bounty] [BOUNTY $150] bad-antics/lateralus-lang#2073](https://github.com/saidanihocine063-lab/floky-board/issues/51) — 6.5/10
 - GitHub bounty · $150 USD · 0 submissions/comments
 - Why: Fits existing MCP/AI/automation work
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://github.com/saidanihocine063-lab/floky-board/issues/51
 
+### 5. [[BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4500 — [Bounty] [BOUNTY $50] NoFxAiOS/nofx#1575 — [BOUNTY][Do](https://github.com/saidanihocine063-lab/floky-board/issues/56) — 6.0/10
+- GitHub bounty · $50 USD · 2 submissions/comments
+- Why: Small Python documentation task, but low reward and aggregator overhead.
+- Draft first line: I can help write this Python configuration guide quickly, but the reward is relatively low.
+- Open: https://github.com/saidanihocine063-lab/floky-board/issues/56
+
 ## Outreach queue — MCP leads
 
-### 1. [kajisho5/ffmpeg-skill #838: Plan: what 5.0 carries (Python 3.11 floor, fewer tools, one shape for "not measure](https://github.com/kajisho5/ffmpeg-skill/issues/838) — 8.0/10
-- kajisho5/ffmpeg-skill · 5,565 stars · our test stage: handshake
-- Why: Directly touches Python and MCP tool design planning, perfectly aligning with operator audit skills.
-- Draft comment: Hey! Planning 5.0's breaking changes and tool contracts in FFmpeg-skill is tricky. Want an automated audit script to validate your new tool schemas and Python 3.11 compatibility before release?
-- Open: https://github.com/kajisho5/ffmpeg-skill/issues/838
+No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
 
 ## Scanned
 
