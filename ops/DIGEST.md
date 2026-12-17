@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-16T19:58:20Z
+# Ops digest — 2026-12-17T01:28:22Z
 
 ## Money status
 
@@ -9,7 +9,7 @@
 ## Top paid work
 
 ### 1. [A Deep Dive into How Non-Web3 Businesses Can Raise Funds on Solana](https://superteam.fun/earn/listing/a-deep-dive-into-how-non-web3-businesses-can-raise-funds-on-solana) — 10.0/10
-- Superteam · $800 USDG · due 2026-12-22 · 3 submissions/comments
+- Superteam · $800 USDG · due 2026-12-22 · 4 submissions/comments
 - Why: Fits existing MCP/AI/automation work
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/a-deep-dive-into-how-non-web3-businesses-can-raise-funds-on-solana
@@ -42,30 +42,7 @@
 
 ## Outreach queue — MCP leads
 
-### 1. [mksglu/context-mode #1548: setup FAIL: opencode (8dc6281b0ebf)](https://github.com/mksglu/context-mode/issues/1548) — 9.5/10
-- mksglu/context-mode · 34,118 stars · our test stage: handshake
-- Why: Direct MCP setup failure with clear reproduction steps; high alignment with core operator capabilities.
-- Draft comment: I can debug your context-mode setup failure immediately. I specialize in MCP handshake and environment path issues. If you're open to it, I can perform a full audit of your MCP configuration to ensure all agents are correctly registered.
-- Open: https://github.com/mksglu/context-mode/issues/1548
-
-### 2. [ruvnet/ruflo #5409: Sanitize untrusted inputs and require confirmation before mutating actions across GitHub a](https://github.com/ruvnet/ruflo/issues/5409) — 8.0/10
-- ruvnet/ruflo · 81,754 stars · our test stage: handshake
-- Why: Clear security vulnerability in MCP agent workflow; direct technical entry point for audit.
-- Draft comment: Hey @ruvnet, noticed your auto-mutation handling passes untrusted inputs directly to `ruv-swarm`. I can run a quick security audit on your MCP tool definitions and handlers to lock down input sanitization.
-- Open: https://github.com/ruvnet/ruflo/issues/5409
-
-### 3. [firecrawl/firecrawl-mcp-server #815: firecrawl_scrape: structuredContent fails outputSchema (additionalPropert](https://github.com/firecrawl/firecrawl-mcp-server/issues/815) — 8.0/10
-- firecrawl/firecrawl-mcp-server · 7,823 stars · our test stage: call
-- Captured error: `No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set — running in keyless mode. firecrawl_scrape and firecrawl_search are free (rate-limited per IP) against the Firecr`
-- Why: Output schema validation bug on hosted MCP server. Direct fit for MCP testing/auditing.
-- Draft comment: This outputSchema validation error with additionalProperties usually stems from strict JSON schema definitions in tool responses. We can audit and patch your MCP tool definitions quickly.
-- Open: https://github.com/firecrawl/firecrawl-mcp-server/issues/815
-
-### 4. [ruvnet/ruflo #5415: `embeddings chunk -f` fails with "Required option missing: --text"](https://github.com/ruvnet/ruflo/issues/5415) — 6.3/10
-- ruvnet/ruflo · 81,754 stars · our test stage: handshake
-- Why: Recent setup issue in a repo we already tested
-- Draft comment: Our zero-config harness also failed on this server (our run: handshake stage). Public result: https://vedanshio.github.io/mcp-health/server/ruvnet-ruflo.html — I can share the run log or exact repro command if that helps narrow it down.
-- Open: https://github.com/ruvnet/ruflo/issues/5415
+No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
 
 ## Scanned
 
@@ -73,7 +50,7 @@
 - CryptoJobs: 1
 - GitHub bounties: error: invalid literal for int() with base 10: '2,000'
 - HN hiring: 0
-- MCP leads: 5
+- MCP leads: 1
 
 ## Human-only
 
