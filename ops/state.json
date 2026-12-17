@@ -20,7 +20,7 @@
    "lamports": 0
   }
  },
- "last_run": "2026-12-17T08:37:59Z",
+ "last_run": "2026-12-17T12:07:25Z",
  "scores": {
   "cj:46755028a9ffaa0d": {
    "pitch": "N/A",
@@ -137,6 +137,31 @@
    "reason": "Weak fit or low expected value",
    "score": 5.8
   },
+  "gh:7073528919": {
+   "pitch": "Python task listed through an aggregator platform.",
+   "reason": "Duplicate aggregator bounty task with broker fees.",
+   "score": 3.0
+  },
+  "gh:7073546604": {
+   "pitch": "Python task listed through an aggregator platform.",
+   "reason": "Duplicate aggregator bounty task with broker fees.",
+   "score": 3.0
+  },
+  "gh:7074110900": {
+   "pitch": "Too broad and speculative for a solo operator.",
+   "reason": "Massive aggregator placeholder bounty, highly likely spam or extremely complex.",
+   "score": 1.0
+  },
+  "gh:7074111565": {
+   "pitch": "I can help write this Python configuration guide quickly, but the reward is relatively low.",
+   "reason": "Small Python documentation task, but low reward and aggregator overhead.",
+   "score": 6.0
+  },
+  "gh:7074112171": {
+   "pitch": "Python task, but lacks specific context and requires working through a third-party bounty plaza.",
+   "reason": "Aggregator bounty task with vague details and potential broker fees.",
+   "score": 3.0
+  },
   "mcp:DeusData/codebase-memory-mcp:3408": {
    "pitch": "Our zero-config harness also failed on this server (our run: install stage). Public result: https://vedanshio.github.io/mcp-health/server/deusdata-codebase-memory-mcp.html \u2014 I can share the run log or exact repro command if that helps narrow it down.",
    "reason": "Recent setup issue in a repo we already tested",
@@ -196,6 +221,11 @@
    "pitch": "Hey! We hit this exact Cloudflare Access OAuth proxy bug during our MCP server audits. The `resource_metadata` mismatch can be patched by manually overriding the auth endpoint mapping in the client header handler. Want us to run a full diagnostic on your streamable HTTP setup?",
    "reason": "Directly relates to MCP handshake and OAuth proxy issues easily testable by solo node developer.",
    "score": 8.0
+  },
+  "mcp:mcp-use/mcp-use:3303": {
+   "pitch": "I can fix the whitespace flattening in `mcp-use dev` so code frames preserve their formatting. Let's connect.",
+   "reason": "Clear CLI error formatting bug in Node toolchain, quick fix for an MCP expert.",
+   "score": 8.5
   },
   "mcp:mksglu/context-mode:1475": {
    "pitch": "The Codex MCP registration failure is typically caused by path resolution discrepancies in Windows npm globals. We specialize in fast MCP audits and fixes for this exact issue.",
@@ -297,6 +327,11 @@
    "reason": "Direct MCP setup failure with clear reproduction steps; high alignment with core operator capabilities.",
    "score": 9.5
   },
+  "mcp:mksglu/context-mode:1551": {
+   "pitch": "I can help debug why the codex setup fails to load the bootstrap configuration. Let's review your MCP integration.",
+   "reason": "Node setup and configuration failure involving model provider keys.",
+   "score": 8.0
+  },
   "mcp:ruvnet/ruflo:5270": {
    "pitch": "Our zero-config harness also failed on this server (our run: handshake stage). Public result: https://vedanshio.github.io/mcp-health/server/ruvnet-ruflo.html \u2014 I can share the run log or exact repro command if that helps narrow it down.",
    "reason": "Recent setup issue in a repo we already tested",
@@ -321,6 +356,16 @@
    "pitch": "Our zero-config harness also failed on this server (our run: handshake stage). Public result: https://vedanshio.github.io/mcp-health/server/ruvnet-ruflo.html \u2014 I can share the run log or exact repro command if that helps narrow it down.",
    "reason": "Recent setup issue in a repo we already tested",
    "score": 6.3
+  },
+  "mcp:ruvnet/ruflo:5427": {
+   "pitch": "I can patch this compositeKey collision issue using proper JSON serialization like memory-key.ts. Want an MCP audit?",
+   "reason": "Clear TypeScript MCP bug regarding compositeKey collisions in memory backend.",
+   "score": 9.0
+  },
+  "mcp:ruvnet/ruflo:5430": {
+   "pitch": "I can fix the JsonMemoryBackend stats counting logic to correctly filter expired entries. Let's audit your MCP server setup.",
+   "reason": "Direct MCP memory stats bug fix, perfect match for Node/TypeScript skill set.",
+   "score": 9.0
   },
   "mcp:samuelgursky/davinci-resolve-mcp:432": {
    "pitch": "Hey Samuel. This looks like a stale IPC socket state in Resolve's scripting engine when the parent MCP process drops. We can audit your server's cleanup routine to force-release lingering ports on shutdown.",
@@ -352,6 +397,11 @@
    "reason": "Technical task involving agent deployment; fits Python/automation skills well.",
    "score": 6.5
   },
+  "st:6112b83b-2073-4065-90be-1c4498cee702": {
+   "pitch": "Not suitable for this operator.",
+   "reason": "Requires posting on X/Twitter and Telegram, violating operator constraints.",
+   "score": 0.0
+  },
   "st:6140795e-615e-4398-a7dd-32cd19f54860": {
    "pitch": "I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/",
    "reason": "Weak fit or low expected value",
@@ -379,7 +429,7 @@
   }
  },
  "seen": {
-  "cj:46755028a9ffaa0d": "2026-12-17T08:37:59Z",
+  "cj:46755028a9ffaa0d": "2026-12-17T12:07:25Z",
   "gh:6905893590": "2026-12-13T11:07:45Z",
   "gh:6916373218": "2026-12-14T21:07:22Z",
   "gh:7040236114": "2026-12-16T16:07:55Z",
@@ -397,22 +447,28 @@
   "gh:7068369977": "2026-12-17T08:37:59Z",
   "gh:7068370514": "2026-12-17T08:37:59Z",
   "gh:7068370977": "2026-12-17T08:37:59Z",
-  "gh:7068371441": "2026-12-17T08:37:59Z",
-  "gh:7071700014": "2026-12-17T08:37:59Z",
-  "gh:7071782153": "2026-12-17T08:37:59Z",
-  "gh:7072768161": "2026-12-17T08:37:59Z",
-  "gh:7072859830": "2026-12-17T08:37:59Z",
+  "gh:7068371441": "2026-12-17T12:07:25Z",
+  "gh:7071700014": "2026-12-17T12:07:25Z",
+  "gh:7071782153": "2026-12-17T12:07:25Z",
+  "gh:7072768161": "2026-12-17T12:07:25Z",
+  "gh:7072859830": "2026-12-17T12:07:25Z",
+  "gh:7073528919": "2026-12-17T12:07:25Z",
+  "gh:7073546604": "2026-12-17T12:07:25Z",
+  "gh:7074110900": "2026-12-17T12:07:25Z",
+  "gh:7074111565": "2026-12-17T12:07:25Z",
+  "gh:7074112171": "2026-12-17T12:07:25Z",
   "mcp:DeusData/codebase-memory-mcp:3408": "2026-12-16T19:58:22Z",
   "mcp:apify/apify-mcp-server:2023": "2026-12-11T10:07:16Z",
   "mcp:autonomous-ai/openharness:5184": "2026-12-11T12:07:24Z",
   "mcp:autonomous-ai/openharness:5467": "2026-12-16T18:07:23Z",
   "mcp:firecrawl/firecrawl-mcp-server:710": "2026-12-10T06:59:33Z",
-  "mcp:firecrawl/firecrawl-mcp-server:815": "2026-12-16T19:58:22Z",
+  "mcp:firecrawl/firecrawl-mcp-server:815": "2026-12-17T12:07:25Z",
   "mcp:kajisho5/ffmpeg-skill:838": "2026-12-13T09:07:19Z",
   "mcp:kajisho5/ffmpeg-skill:896": "2026-12-17T01:28:23Z",
   "mcp:koala73/worldmonitor:12469": "2026-12-13T18:07:18Z",
   "mcp:mcp-use/mcp-use:3170": "2026-12-10T06:59:33Z",
   "mcp:mcp-use/mcp-use:3271": "2026-12-14T18:07:20Z",
+  "mcp:mcp-use/mcp-use:3303": "2026-12-17T12:07:25Z",
   "mcp:mksglu/context-mode:1475": "2026-12-10T10:07:23Z",
   "mcp:mksglu/context-mode:1476": "2026-12-10T10:07:23Z",
   "mcp:mksglu/context-mode:1478": "2026-12-11T13:07:17Z",
@@ -432,47 +488,51 @@
   "mcp:mksglu/context-mode:1522": "2026-12-14T21:07:22Z",
   "mcp:mksglu/context-mode:1535": "2026-12-15T15:07:38Z",
   "mcp:mksglu/context-mode:1537": "2026-12-15T21:52:23Z",
-  "mcp:mksglu/context-mode:1548": "2026-12-16T19:58:22Z",
+  "mcp:mksglu/context-mode:1548": "2026-12-17T12:07:25Z",
+  "mcp:mksglu/context-mode:1551": "2026-12-17T12:07:25Z",
   "mcp:ruvnet/ruflo:5270": "2026-12-10T06:59:33Z",
   "mcp:ruvnet/ruflo:5315": "2026-12-10T06:59:33Z",
   "mcp:ruvnet/ruflo:5375": "2026-12-12T20:07:15Z",
   "mcp:ruvnet/ruflo:5409": "2026-12-16T19:58:22Z",
   "mcp:ruvnet/ruflo:5415": "2026-12-16T19:58:22Z",
+  "mcp:ruvnet/ruflo:5427": "2026-12-17T12:07:25Z",
+  "mcp:ruvnet/ruflo:5430": "2026-12-17T12:07:25Z",
   "mcp:samuelgursky/davinci-resolve-mcp:432": "2026-12-17T08:37:59Z",
-  "st:2a2bcef7-ba20-4799-ae5a-6fb09d89cf5a": "2026-12-17T08:37:59Z",
-  "st:33b93316-956c-436d-ad73-856aa8986a32": "2026-12-17T08:37:59Z",
+  "st:2a2bcef7-ba20-4799-ae5a-6fb09d89cf5a": "2026-12-17T12:07:25Z",
+  "st:33b93316-956c-436d-ad73-856aa8986a32": "2026-12-17T12:07:25Z",
   "st:4a19829a-05ba-43ba-a55e-8f77ec989d6e": "2026-12-14T21:07:22Z",
-  "st:5457fede-a7b9-4a35-9f46-f46b7f870fce": "2026-12-17T08:37:59Z",
-  "st:591423c3-bb3e-4f91-8ff0-69f163038ede": "2026-12-17T08:37:59Z",
-  "st:6140795e-615e-4398-a7dd-32cd19f54860": "2026-12-17T08:37:59Z",
-  "st:6506004c-0442-4233-8af1-cf5e26919d71": "2026-12-17T08:37:59Z",
+  "st:5457fede-a7b9-4a35-9f46-f46b7f870fce": "2026-12-17T12:07:25Z",
+  "st:591423c3-bb3e-4f91-8ff0-69f163038ede": "2026-12-17T12:07:25Z",
+  "st:6112b83b-2073-4065-90be-1c4498cee702": "2026-12-17T12:07:25Z",
+  "st:6140795e-615e-4398-a7dd-32cd19f54860": "2026-12-17T12:07:25Z",
+  "st:6506004c-0442-4233-8af1-cf5e26919d71": "2026-12-17T12:07:25Z",
   "st:b8818072-79a0-4dbf-9091-72d902907757": "2026-12-14T21:07:22Z",
   "st:b9bb7618-20a9-4df8-ac79-4f26be59709e": "2026-12-13T22:07:19Z",
-  "st:fccb1133-4eab-4a4a-bfc9-691316a8baaf": "2026-12-17T08:37:59Z"
+  "st:fccb1133-4eab-4a4a-bfc9-691316a8baaf": "2026-12-17T12:07:25Z"
  },
  "target_scans": {
   "AgentDeskAI/browser-tools-mcp": "2026-12-17T01:28:18Z",
-  "DeusData/codebase-memory-mcp": "2026-12-16T19:58:16Z",
+  "DeusData/codebase-memory-mcp": "2026-12-17T12:07:11Z",
   "IvanMurzak/Unity-MCP": "2026-12-17T01:28:21Z",
   "KnockOutEZ/wigolo": "2026-12-17T01:28:19Z",
   "achromat-ai/achromat-mcp-server": "2026-12-17T08:37:49Z",
   "agent-bev/bev-door": "2026-12-17T08:37:50Z",
   "agenttrust/mcp-server": "2026-12-17T08:37:50Z",
   "antvis/mcp-server-chart": "2026-12-17T01:28:21Z",
-  "apify/apify-mcp-server": "2026-12-16T19:58:17Z",
+  "apify/apify-mcp-server": "2026-12-17T12:07:15Z",
   "autonomous-ai/openharness": "2026-12-17T08:37:48Z",
   "clidey/whodb": "2026-12-17T01:28:20Z",
-  "czlonkowski/n8n-mcp": "2026-12-16T19:58:17Z",
-  "firecrawl/firecrawl-mcp-server": "2026-12-16T19:58:18Z",
+  "czlonkowski/n8n-mcp": "2026-12-17T12:07:14Z",
+  "firecrawl/firecrawl-mcp-server": "2026-12-17T12:07:17Z",
   "getsentry/MobileBuildMCP": "2026-12-17T01:28:18Z",
   "kajisho5/ffmpeg-skill": "2026-12-17T01:28:19Z",
-  "koala73/worldmonitor": "2026-12-16T19:58:14Z",
-  "mcp-use/mcp-use": "2026-12-16T19:58:18Z",
+  "koala73/worldmonitor": "2026-12-17T12:07:09Z",
+  "mcp-use/mcp-use": "2026-12-17T12:07:16Z",
   "menaker/adtest-mcp": "2026-12-17T08:37:49Z",
-  "mksglu/context-mode": "2026-12-16T19:58:16Z",
+  "mksglu/context-mode": "2026-12-17T12:07:13Z",
   "onehumanbeing/esp32-iphone-agent": "2026-12-17T01:28:20Z",
   "rooz21/x402": "2026-12-17T08:37:51Z",
-  "ruvnet/ruflo": "2026-12-16T19:58:15Z",
+  "ruvnet/ruflo": "2026-12-17T12:07:10Z",
   "samuelgursky/davinci-resolve-mcp": "2026-12-17T08:37:47Z",
   "thetahealth/mirobody": "2026-12-17T08:37:48Z"
  }
