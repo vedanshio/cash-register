@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-18T19:07:48Z
+# Ops digest — 2026-12-18T20:07:21Z
 
 ## Money status
 
@@ -23,7 +23,7 @@
 - Open: https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards
 
 ### 3. [TokenPocket Holiday Creator Challenge 🎁](https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge) — 5.0/10
-- Superteam · $1,000 USDC · due 2027-01-04 · 131 submissions/comments
+- Superteam · $1,000 USDC · due 2027-01-04 · 132 submissions/comments
 - Why: Weak fit or low expected value
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge
@@ -43,12 +43,7 @@
 
 ## Outreach queue — MCP leads
 
-### 1. [mcp-use/mcp-use #3303: cli: dev's reload-failed message flattens the parser's code frame onto one line](https://github.com/mcp-use/mcp-use/issues/3303) — 8.5/10
-- mcp-use/mcp-use · 10,966 stars · our test stage: handshake
-- Captured error: `ytics domains Manage server domains github Manage GitHub App access alerts Manage alert rules checklist Run publishing checks Account: login Sign in to Manufact`
-- Why: Clear CLI error formatting bug in Node toolchain, quick fix for an MCP expert.
-- Draft comment: I can fix the whitespace flattening in `mcp-use dev` so code frames preserve their formatting. Let's connect.
-- Open: https://github.com/mcp-use/mcp-use/issues/3303
+No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
 
 ## Scanned
 
@@ -56,7 +51,7 @@
 - CryptoJobs: 1
 - GitHub bounties: error: invalid literal for int() with base 10: '2,000'
 - HN hiring: 0
-- MCP leads: 2
+- MCP leads: 1
 
 ## Human-only
 
