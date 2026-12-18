@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-18T07:07:20Z
+# Ops digest — 2026-12-18T08:07:41Z
 
 ## Money status
 
@@ -50,7 +50,7 @@ No lead scored 5+/10 this run. Automated setup reports are not buyers; do not ch
 - CryptoJobs: 1
 - GitHub bounties: 10
 - HN hiring: 0
-- MCP leads: 1
+- MCP leads: 0
 
 ## Human-only
 
