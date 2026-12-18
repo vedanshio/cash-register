@@ -526,7 +526,10 @@ input::placeholder, textarea::placeholder {
 .panel h2, .panel h3 { margin-top: 0; }
 .paybox { display: grid; grid-template-columns: minmax(220px, 1fr) 200px; gap: 22px; align-items: start; }
 @media (max-width: 640px) { .paybox { grid-template-columns: 1fr; } .qrbox { justify-self: center; } }
-.kv { display: grid; grid-template-columns: 110px 1fr; gap: 8px 12px; font-size: 0.95rem; align-items: center; }
+.kv { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 8px 12px; font-size: 0.95rem; align-items: center; }
+/* copy-button rows: put the copy button beside the value, not under the label */
+.kv:has(> .copy-btn) { grid-template-columns: 110px minmax(0, 1fr) auto; }
+.kv:has(> .copy-btn) > .copy-btn { margin-top: 0; }
 .kv .label { color: var(--muted); }
 .kv code {
   font-family: var(--mono); font-size: 0.85rem; background: var(--bg);
@@ -601,7 +604,8 @@ input::placeholder, textarea::placeholder {
   .instructions { padding: 14px 14px 12px; }
   .paysteps li { padding-left: 32px; font-size: 0.9rem; }
   .stablepick label { padding: 6px 10px; font-size: 0.82rem; }
-  .kv { grid-template-columns: 1fr; gap: 4px; }
+  .kv, .kv:has(> .copy-btn) { grid-template-columns: 1fr; gap: 4px; }
+  .kv:has(> .copy-btn) > .copy-btn { margin-top: 2px; }
   .kv .label { margin-top: 6px; }
 }
 .qrbox { text-align: center; }
