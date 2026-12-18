@@ -91,8 +91,13 @@
                BTC / ETH / SOL work. Footers across the site now read "stablecoin payments accepted".</p>
             <p>Every instruction block ends with a real support path: email
                <a href="mailto:vedansh.desk@gmail.com">vedansh.desk@gmail.com</a> with your order id and
-               we'll walk you through the step you're on. Automated copy checks in the test suite now
-               guard every checkout page against jargon and forgotten wallet / support mentions.</p>
+               we'll walk you through the step you're on.</p>
+            <p><strong>So page updates don't drift apart again, the tests now act as a deploy gate.</strong>
+               The suite checks every page for jargon, wallet mentions, support paths, footer wording,
+               cache-buster versions and the README; <code>scripts/sync_ghpages.sh</code> runs the
+               whole suite automatically before every GitHub Pages push and refuses to deploy if any
+               check fails. Copy buttons on payboxes also now sit inline beside the values on desktop
+               (full-width on mobile), and the "Official token ID" label fits on one line.</p>
           </div>
         </div>
         <div class="release">
