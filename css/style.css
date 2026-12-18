@@ -542,7 +542,7 @@ input::placeholder, textarea::placeholder {
 .chainpick input { margin-right: 6px; }
 .chainpick label:has(input:checked) { border-color: var(--accent); background: var(--accent-soft); }
 
-/* payment option intro + visible stablecoin fallback */
+/* payment option intro + visible stablecoin payments */
 .payintro { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 12px 0 4px; font-size: 0.92rem; color: var(--muted); }
 .payintro strong { color: var(--ink); }
 .payopt {
@@ -559,7 +559,16 @@ input::placeholder, textarea::placeholder {
   margin: 18px 0 6px; padding: 16px 18px; border: 1px solid var(--line);
   border-radius: 14px; background: color-mix(in srgb, var(--accent) 5%, var(--surface));
 }
-.instructions h4 { margin: 0 0 10px; font-size: 1rem; }
+.instructions h4 { margin: 0 0 6px; font-size: 1rem; letter-spacing: -0.01em; }
+.paylead { margin: 0 0 12px; font-size: 0.9rem; color: var(--muted); }
+.payhelp {
+  margin: 14px 0 0; padding-top: 12px; border-top: 1px dashed var(--line);
+  font-size: 0.86rem; color: var(--muted);
+}
+.payhelp a { color: var(--accent); font-weight: 600; }
+.glossary { display: grid; gap: 14px; margin: 20px 0; }
+.glossary dt { font-weight: 700; color: var(--ink); }
+.glossary dd { margin: 4px 0 0; color: var(--muted); font-size: 0.95rem; line-height: 1.55; }
 .paysteps { list-style: none; counter-reset: pstep; padding: 0; margin: 0; display: grid; gap: 10px; }
 .paysteps li { counter-increment: pstep; position: relative; padding-left: 36px; font-size: 0.93rem; line-height: 1.5; }
 .paysteps li::before {
