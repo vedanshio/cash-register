@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-18T13:07:44Z
+# Ops digest — 2026-12-18T14:07:17Z
 
 ## Money status
 
@@ -10,7 +10,7 @@
 ## Top paid work
 
 ### 1. [A Deep Dive into How Non-Web3 Businesses Can Raise Funds on Solana](https://superteam.fun/earn/listing/a-deep-dive-into-how-non-web3-businesses-can-raise-funds-on-solana) — 10.0/10
-- Superteam · $800 USDG · due 2026-12-22 · 11 submissions/comments
+- Superteam · $800 USDG · due 2026-12-22 · 12 submissions/comments
 - Why: Fits existing MCP/AI/automation work
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/a-deep-dive-into-how-non-web3-businesses-can-raise-funds-on-solana
@@ -23,38 +23,55 @@
 - Open: https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards
 
 ### 3. [TokenPocket Holiday Creator Challenge 🎁](https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge) — 5.0/10
-- Superteam · $1,000 USDC · due 2027-01-04 · 110 submissions/comments
+- Superteam · $1,000 USDC · due 2027-01-04 · 114 submissions/comments
 - Why: Weak fit or low expected value
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge
 
-### 4. [[BOUNTY $50] NoFxAiOS/nofx#1575 — [BOUNTY][Docs] Configuration Guide (EN + zh-CN) + https.md zh-CN translation](https://github.com/digitopia376-sketch/bounty-board/issues/70) — 4.3/10
-- GitHub bounty · $50 USD · 3 submissions/comments
-- Why: Weak fit or low expected value
-- Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
-- Open: https://github.com/digitopia376-sketch/bounty-board/issues/70
-
-### 5. [MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share](https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1) — 2.0/10
+### 4. [MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share](https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1) — 2.0/10
 - Superteam · $5,000 USDC · due 2027-01-11 · 108 submissions/comments
 - Why: Too broad, high competition, and requires long-term business development rather than technical delivery.
 - Draft first line: I can build the backend automation for your MultiHopper integration. Let's focus on the technical execution of your routing logic to ensure reliable onchain transaction flow.
 - Open: https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1
 
+### 5. [Superteam UK Internships with Startups](https://superteam.fun/earn/listing/superteam-uk-internships-with-startups) — 1.0/10
+- Superteam · $1,000 USDG · due 2027-02-13 · 0 submissions/comments
+- Why: Vague internship program, mostly unpaid, requires emailing a startup matchmaker instead of a direct paid task.
+- Draft first line: Not suitable for an independent solo operator seeking direct paid technical deliverables within 3 days.
+- Application questions: Have you ensured that your submission link is publicly accessible?
+- Open: https://superteam.fun/earn/listing/superteam-uk-internships-with-startups
+
 ## Outreach queue — MCP leads
 
-No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
+### 1. [mksglu/context-mode #1556: ctx_doctor gemini: D3 host config FAIL](https://github.com/mksglu/context-mode/issues/1556) — 9.5/10
+- mksglu/context-mode · 34,118 stars · our test stage: handshake
+- Why: Exact fit for MCP server testing and audit capability.
+- Draft comment: Hey! Spotted your Gemini host config FAIL on context-mode. I can run an automated MCP audit to fix your entry hooks instantly.
+- Open: https://github.com/mksglu/context-mode/issues/1556
+
+### 2. [mksglu/context-mode #1551: setup FAIL: codex (f8de2c65a44f)](https://github.com/mksglu/context-mode/issues/1551) — 8.0/10
+- mksglu/context-mode · 34,118 stars · our test stage: handshake
+- Why: Node setup and configuration failure involving model provider keys.
+- Draft comment: I can help debug why the codex setup fails to load the bootstrap configuration. Let's review your MCP integration.
+- Open: https://github.com/mksglu/context-mode/issues/1551
+
+### 3. [mksglu/context-mode #1557: setup FAIL: opencode (5d828cb4d20a)](https://github.com/mksglu/context-mode/issues/1557) — 7.6/10
+- mksglu/context-mode · 34,118 stars · our test stage: handshake
+- Why: Recent setup issue in a repo we already tested
+- Draft comment: Our zero-config harness also failed on this server (our run: handshake stage). Public result: https://vedanshio.github.io/mcp-health/server/mksglu-context-mode.html — I can share the run log or exact repro command if that helps narrow it down.
+- Open: https://github.com/mksglu/context-mode/issues/1557
 
 ## Scanned
 
 - Superteam: 8
 - CryptoJobs: 1
-- GitHub bounties: 2
+- GitHub bounties: error: invalid literal for int() with base 10: '2,000'
 - HN hiring: 0
-- MCP leads: 0
+- MCP leads: 6
 
 ## Human-only
 
-- Superteam requires a logged-in submission for: A Deep Dive into How Non-Web3 Businesses Can Raise, Build an Autonomous Capital Agent on Solana & Comp, TokenPocket Holiday Creator Challenge 🎁, MultiHopper Build & Route Challenge | Up to $50,00
+- Superteam requires a logged-in submission for: A Deep Dive into How Non-Web3 Businesses Can Raise, Build an Autonomous Capital Agent on Solana & Comp, TokenPocket Holiday Creator Challenge 🎁, MultiHopper Build & Route Challenge | Up to $50,00, Superteam UK Internships with Startups
 
 ## Next action
 
