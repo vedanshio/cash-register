@@ -382,6 +382,9 @@ def main() -> None:
         css_vers.update(re.findall(r"style\.css\?v=(\d+)", txt))
     check("all pages share one store.js cache-buster version", len(js_vers) == 1, str(js_vers))
     check("all pages share one style.css cache-buster version", len(css_vers) == 1, str(css_vers))
+    sync_sh = (REPO / "scripts" / "sync_ghpages.sh").read_text(encoding="utf-8")
+    check("gh-pages deploy runs the test suite first (copy-guard gate)",
+          "tests/smoke_test.py" in sync_sh and "not syncing gh-pages" in sync_sh)
     readme = (REPO / "README.md").read_text(encoding="utf-8")
     check("README reflects dual ETH networks + visible stablecoin alternative",
           "Ethereum mainnet or Base" in readme and "always-visible stablecoin section" in readme

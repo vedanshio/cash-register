@@ -15,6 +15,10 @@ posts). No paid services anywhere.
       stablecoin section stays visible with a plain "stablecoin payments" label.
 - [ ] Run `python3 -m payments sync` after any config/price/address change, then
       commit `site/data/` with the code — don't deploy one without the other.
+- [ ] Note: `bash scripts/sync_ghpages.sh` now runs the full test suite **before**
+      every gh-pages push and refuses to deploy on failure (log:
+      `payments/data/predeploy-test.log`). Don't set `SKIP_TESTS=1` unless it is a
+      genuine emergency — fix the failing check instead.
 - [ ] Spot-check on the local server (`cd site && python3 -m http.server 8765`)
       at desktop + mobile width and in both light and dark mode:
       `/checkout.html?item=bundle`, one tool checkout page, `/crypto-guide.html`,
