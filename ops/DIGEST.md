@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-18T12:07:17Z
+# Ops digest — 2026-12-18T13:07:44Z
 
 ## Money status
 
@@ -23,7 +23,7 @@
 - Open: https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards
 
 ### 3. [TokenPocket Holiday Creator Challenge 🎁](https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge) — 5.0/10
-- Superteam · $1,000 USDC · due 2027-01-04 · 107 submissions/comments
+- Superteam · $1,000 USDC · due 2027-01-04 · 110 submissions/comments
 - Why: Weak fit or low expected value
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge
@@ -50,7 +50,7 @@ No lead scored 5+/10 this run. Automated setup reports are not buyers; do not ch
 - CryptoJobs: 1
 - GitHub bounties: 2
 - HN hiring: 0
-- MCP leads: 1
+- MCP leads: 0
 
 ## Human-only
 
