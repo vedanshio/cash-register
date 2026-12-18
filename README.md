@@ -73,7 +73,7 @@ made locally, never routed through this store.
 │   ├── cron_ping/             # tool #2: cron pinger + static status page
 │   └── tg_broadcast/          # tool #3: telegram broadcast/scheduler (raw API)
 ├── scripts/build_releases.sh  # builds the 3 release zips into releases/
-├── tests/smoke_test.py        # 139+ offline checks of the pipeline + policy/copy guards
+├── tests/smoke_test.py        # 140+ offline checks of the pipeline + policy/copy guards
 └── vendor/                    # segno (BSD-3), qrcode.js (MIT) — no pip needed
 ```
 
@@ -195,7 +195,7 @@ Raise prices, never lower: micro-tools sell on time saved, not cents.
 ## Local development
 
 ```bash
-python3 tests/smoke_test.py          # 139+ checks, offline, uses temp dirs (also run by scripts/sync_ghpages.sh before deploy)
+python3 tests/smoke_test.py          # 140+ checks, offline, uses temp dirs (also run by scripts/sync_ghpages.sh before deploy)
 cd site && python3 -m http.server    # the storefront demo
 python3 -m payments demo             # regenerate demo fixtures
 python3 -m payments doctor           # probe chain APIs (ETH needs ETHERSCAN_API_KEY)

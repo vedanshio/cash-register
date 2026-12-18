@@ -19,7 +19,7 @@
   <meta name="twitter:description" content="Every update to every tool, dated and public. Buying once gets you every minor version for life — re-download any time with your order id.">
   <meta name="twitter:image" content="https://vedanshio.github.io/cash-register/og/home.png">
   <meta name="description" content="Every update to every tool, dated and public. Buying once gets you every minor version for life — re-download any time with your order id.">
-  <link rel="stylesheet" href="css/style.css?v=17">
+  <link rel="stylesheet" href="css/style.css?v=18">
   <script>(function(){try{var t=localStorage.getItem("cr.theme");if(!t)t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t);if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.setAttribute("data-reduced","1");}else{document.documentElement.classList.add("js");setTimeout(function(){document.documentElement.classList.add("reveal-fallback")},1200);}}catch(e){}})();</script>
   <link rel="preload" href="fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -98,6 +98,12 @@
                whole suite automatically before every GitHub Pages push and refuses to deploy if any
                check fails. Copy buttons on payboxes also now sit inline beside the values on desktop
                (full-width on mobile), and the "Official token ID" label fits on one line.</p>
+            <p><strong>Tap targets and payment boxes no longer touch.</strong> The stacked payment rows
+               on checkout and order pages were separate grids with no sibling margin, so the boxed
+               values (Send exactly / To / Memo / Official token ID) sat flush against each other.
+               Each row now gets an explicit 8px gap on desktop and 14px on mobile; chain and stablecoin
+               chips use 10px gaps so every option reads as its own button. Checked at 1920, 1280, 700,
+               390 and 360px wide in light and dark mode.</p>
           </div>
         </div>
         <div class="release">

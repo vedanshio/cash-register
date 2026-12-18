@@ -382,6 +382,11 @@ def main() -> None:
         css_vers.update(re.findall(r"style\.css\?v=(\d+)", txt))
     check("all pages share one store.js cache-buster version", len(js_vers) == 1, str(js_vers))
     check("all pages share one style.css cache-buster version", len(css_vers) == 1, str(css_vers))
+    _css_now = (site / "css" / "style.css").read_text(encoding="utf-8")
+    check("stacked .kv field rows get explicit vertical spacing (8px desktop / 14px mobile)",
+          ".kv + .kv { margin-top: 8px; }" in _css_now
+          and ".kv + .kv { margin-top: 14px; }" in _css_now
+          and ".stablepick { display: flex; gap: 10px;" in _css_now)
     sync_sh = (REPO / "scripts" / "sync_ghpages.sh").read_text(encoding="utf-8")
     check("gh-pages deploy runs the test suite first (copy-guard gate)",
           "tests/smoke_test.py" in sync_sh and "not syncing gh-pages" in sync_sh)

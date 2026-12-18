@@ -22,7 +22,9 @@ posts). No paid services anywhere.
 - [ ] Spot-check on the local server (`cd site && python3 -m http.server 8765`)
       at desktop + mobile width and in both light and dark mode:
       `/checkout.html?item=bundle`, one tool checkout page, `/crypto-guide.html`,
-      `/status.html`, `/changelog.html`.
+      `/status.html`, `/changelog.html`. Confirm the stacked payment-detail boxes
+      (Send exactly / To / Memo / Official token ID) have a visible gap between them
+      on desktop and mobile — regression guard is the `.kv + .kv` check in the suite.
 - [ ] If a new tool page or checkout was added, confirm its nav, footer,
       cache-busters (`style.css?v=N`, `store.js?v=N`), payment-option wording and
       chat/contact path match the other pages. The copy-quality test scans
