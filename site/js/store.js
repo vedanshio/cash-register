@@ -33,7 +33,7 @@
     return catalogPromise;
   }
 
-  /* Stablecoin fallback config is site-only and deliberately NOT part of the
+  /* Stablecoin payment config is site-only and deliberately NOT part of the
    * payments module: BTC/ETH/SOL stay the only automated watcher rails.
    * These payments are confirmed manually and swapped immediately. */
   var stablecoinsPromise = null;
@@ -284,10 +284,13 @@
   }
 
   /* ---- payment URI builders (mirror payments/uris.py) ----------------
-   * Asset policy: native ETH (EIP-681 value), native SOL, native BTC only.
+   * Asset policy: native ETH on Ethereum mainnet or Base (EIP-681 value),
+   * native SOL, native BTC only.
    * ------------------------------------------------------------------ */
+  function isEthChain(chain) { return chain === "eth" || chain === "eth_base"; }
+
   function paymentUri(chain, ch, amount, rawUnits, memo) {
-    if (chain === "eth") {
+    if (isEthChain(chain)) {
       // rawUnits = exact wei; always a clean 0.00001 ETH step => float64-exact
       return "ethereum:" + ch.address + "@" + ch.chain_id + "?value=" + rawUnits;
     }
@@ -330,6 +333,125 @@
     }
   }
 
+  /* ---- payment instructions (rendered for every option) -------------- */
+  var SUPPORT_EMAIL = "vedansh.desk@gmail.com";
+
+  function payHelpHTML(contactEmail) {
+    var email = contactEmail || SUPPORT_EMAIL;
+    return "<p class='payhelp'>Not sure about a step? Email <a href='mailto:" + esc(email) + "'>" +
+      esc(email) + "</a> with your order id and what you're seeing — a real person will walk you through it.</p>";
+  }
+
+  function networkDisplay(chain, ch) {
+    ch = ch || {};
+    if (chain === "eth") return "Ethereum mainnet (chain ID " + (ch.chain_id || 1) + ")";
+    if (chain === "eth_base") return "Base (chain ID " + (ch.chain_id || 8453) + ")";
+    if (chain === "sol") return "Solana mainnet";
+    if (chain === "btc") return "Bitcoin (on-chain)";
+    return ch.chain_name || ch.label || chain;
+  }
+
+  function networkRule(chain) {
+    if (chain === "eth") {
+      return "Send on Ethereum mainnet. The same 0x address also exists on Base, but this order only counts if your ETH arrives on Ethereum.";
+    }
+    if (chain === "eth_base") {
+      return "Send on Base. The same 0x address also exists on Ethereum mainnet, but this order only counts if your ETH arrives on Base.";
+    }
+    if (chain === "sol") return "Send on Solana only.";
+    if (chain === "btc") return "Send Bitcoin on-chain only — not Lightning, and not an internal exchange transfer.";
+    return "";
+  }
+
+  function nativeStepsHTML(chain, ch, opts) {
+    opts = opts || {};
+    var amt = "<code>" + esc(opts.amountText || "the exact amount shown above") + "</code>";
+    var oid = "<code>" + esc(opts.orderId || "your order id") + "</code>";
+    var addr = "<code>" + esc((ch || {}).address || "the address shown above") + "</code>";
+    var heading, lead, steps;
+    if (chain === "eth") {
+      heading = "ETH on Ethereum mainnet";
+      lead = "New to crypto? You only need the app where your ETH already is. These five steps cover the rest.";
+      steps = [
+        "Open the app where your ETH is stored — a wallet such as <strong>MetaMask, Trust Wallet, Coinbase Wallet, Rabby</strong>, or a hardware wallet like <strong>Ledger or Trezor</strong>. Using an exchange (Coinbase, Binance, Kraken…)? Choose <strong>Withdraw / Send</strong>, pick <strong>ETH on Ethereum</strong>, and paste the address below.",
+        "Choose the <strong>Ethereum mainnet</strong> network (chain ID 1 — the network's number; some wallets just call it “Ethereum”). Don't use Base or another network, even if your wallet shows the same 0x address there.",
+        "Send <strong>exactly " + amt + "</strong> to " + addr + ". Tap <strong>copy</strong> or scan the QR with your phone wallet — it fills in the network, address and exact amount. Keep a little extra ETH for the network fee; the fee is paid on top, not taken from the amount.",
+        "If your wallet shows a <strong>memo / note</strong> field, paste your order id " + oid + ". No memo field? That's fine — the exact amount is enough. Please don't round the amount: the extra decimal digits are what identify your order.",
+        "After sending, open your wallet's activity and copy the <strong>transaction ID</strong> (txid — your payment receipt). Then click <strong>Email payment details</strong> in the “Already paid?” panel below, paste it and send. We confirm automatically and by hand, usually within minutes."
+      ];
+    } else if (chain === "eth_base") {
+      heading = "ETH on Base";
+      lead = "Base is a low-fee Ethereum network. You only need the app where your ETH already is — these five steps cover the rest.";
+      steps = [
+        "Open the app where your ETH is stored — a wallet such as <strong>MetaMask, Trust Wallet, Coinbase Wallet, Rabby</strong>, or a hardware wallet like <strong>Ledger or Trezor</strong>. Using an exchange? Choose <strong>Withdraw / Send</strong>, pick <strong>ETH on Base</strong> (sometimes called just “Base”), and paste the address below. If your exchange doesn't list Base, email us first.",
+        "Choose the <strong>Base</strong> network (chain ID 8453 — Base's network number). Don't use Ethereum mainnet or another network, even though the same 0x address can appear there.",
+        "Send <strong>exactly " + amt + "</strong> to " + addr + ". Tap <strong>copy</strong> or scan the QR with your phone wallet — it fills in the network, address and exact amount. Keep a little ETH for the fee; Base fees are usually a few cents.",
+        "If your wallet shows a <strong>memo / note</strong> field, paste your order id " + oid + ". No memo field? That's fine — the exact amount is enough. Please don't round the amount: the extra decimal digits identify your order.",
+        "After sending, open your wallet's activity and copy the <strong>transaction ID</strong> (txid). Then click <strong>Email payment details</strong> in the “Already paid?” panel below, paste it and send. We confirm automatically and by hand, usually within minutes."
+      ];
+    } else if (chain === "sol") {
+      heading = "SOL on Solana";
+      lead = "New to crypto? You only need the app where your SOL already is. These five steps cover the rest.";
+      steps = [
+        "Open the app where your SOL is stored — a wallet such as <strong>Phantom, Solflare, Backpack, Trust Wallet</strong>, or a hardware wallet. Using an exchange (Coinbase, Binance, Kraken…)? Choose <strong>Withdraw / Send</strong>, pick <strong>SOL on Solana</strong>, and paste the address below.",
+        "Send <strong>exactly " + amt + "</strong> to " + addr + ". Tap <strong>copy</strong> or scan the QR with your phone wallet (Phantom and Solflare both scan) — it fills in the address, amount and your order id. Keep a little SOL for the network fee; it's usually a fraction of a cent.",
+        "If your wallet shows a <strong>memo / note</strong> field, paste your order id " + oid + ". If it doesn't, the exact amount is enough. Please don't round the amount — the exact number identifies your order.",
+        "After sending, copy the <strong>transaction signature</strong> (txid) from your wallet's activity — it's your payment receipt.",
+        "Click <strong>Email payment details</strong> in the “Already paid?” panel below, paste it and send. We confirm automatically and by hand, usually within minutes."
+      ];
+    } else if (chain === "btc") {
+      heading = "BTC on Bitcoin";
+      lead = "New to crypto? You only need the app where your BTC already is. These five steps cover the rest.";
+      steps = [
+        "Open the app where your BTC is stored — a wallet such as <strong>Trust Wallet, BlueWallet, Coinbase Wallet, Electrum, Sparrow</strong>, Bitcoin Core, or a hardware wallet like <strong>Ledger or Trezor</strong>. Using an exchange? Choose <strong>Withdraw / Send</strong>, pick <strong>Bitcoin (on-chain)</strong>, and paste the address below. Use on-chain Bitcoin only — not Lightning, and not an exchange internal transfer.",
+        "Send <strong>exactly " + amt + "</strong> to " + addr + ". Tap <strong>copy</strong> or scan the QR — it fills in the address and exact amount. Keep a little extra BTC for the network fee; Bitcoin fees move with network traffic.",
+        "If your wallet has a <strong>note</strong> field, add your order id " + oid + ". Keep all 8 decimal places — don't round the amount, because the exact number identifies your order.",
+        "After sending, copy the <strong>transaction ID</strong> (txid) from your wallet — it's your payment receipt.",
+        "Click <strong>Email payment details</strong> in the “Already paid?” panel below, paste it and send. Bitcoin confirmations can take a few minutes to an hour depending on traffic; we check automatically and by hand after that."
+      ];
+    } else {
+      heading = "your selected network";
+      lead = "These five steps match the network you selected above.";
+      steps = [
+        "Open the app where your crypto is stored — a wallet such as <strong>MetaMask, Trust Wallet, Coinbase Wallet, Phantom or Solflare</strong>, or a hardware wallet. Using an exchange? Choose <strong>Withdraw / Send</strong> and pick the network shown above.",
+        "Make sure the wallet is on <strong>" + esc(networkDisplay(chain, ch)) + "</strong>.",
+        "Send <strong>exactly " + amt + "</strong> to " + addr + " — tap copy or scan the QR.",
+        "Add your order id " + oid + " as a memo / note if your wallet offers one. Don't round the amount.",
+        "Copy the <strong>transaction ID</strong> (txid) from your wallet, then click <strong>Email payment details</strong> below and send it to us."
+      ];
+    }
+    return "<div class='instructions'><h4>How to pay with " + esc(heading) + " — step by step</h4>" +
+      "<p class='paylead'>" + lead + "</p>" +
+      "<ol class='paysteps'>" + steps.map(function (s) { return "<li>" + s + "</li>"; }).join("") +
+      "</ol>" + payHelpHTML(opts.contactEmail) + "</div>";
+  }
+
+  function stableWalletHint(c) {
+    var net = String(c.network || "");
+    if (net === "Ethereum") return "MetaMask, Trust Wallet, Coinbase Wallet, Rabby, or an EVM hardware wallet";
+    if (net === "Solana") return "Phantom, Solflare, Backpack, Trust Wallet, or another Solana wallet";
+    if (net === "Arc") return "MetaMask, Trust Wallet, Coinbase Wallet, Rabby, or the wallet recommended by Arc";
+    if (net === "Robinhood Chain") return "MetaMask, Trust Wallet, Coinbase Wallet, Rabby, or the wallet recommended by Robinhood Chain";
+    return "MetaMask, Trust Wallet, Coinbase Wallet, Phantom, Solflare, or a wallet that supports " + (net || "the network");
+  }
+
+  function stableStepsHTML(c, tool, oid, amount, contactEmail) {
+    var sym = esc(c.symbol || "stablecoin");
+    var net = esc(c.network || c.label || "");
+    var addr = "<code>" + esc(c.address || "") + "</code>";
+    var steps = [
+      "Open the app where your " + sym + " is stored. Popular choices: " + esc(stableWalletHint(c)) + ". If your wallet doesn't list <strong>" + net + "</strong> yet, add it from the network's official instructions — or email us and we'll help. Using an exchange (Coinbase, Binance, Kraken…)? Choose <strong>Withdraw / Send</strong>, pick the network shown above and paste the address. If your exchange doesn't list this network, email us first.",
+      "Choose the network <strong>" + net + "</strong> and the token <strong>" + sym + "</strong> in your wallet. The long code shown above under <strong>Official token ID</strong> is the token's official ID — it's how you know you're sending the real " + sym + ", not a look-alike coin. If your wallet shows a token ID, compare it before you confirm.",
+      "Send <strong>exactly <code>" + esc(amount) + "</code></strong> to " + addr + ". Tap <strong>copy</strong> or scan the QR — it fills in the receiving address; then pick " + sym + " on " + net + " in your wallet. Keep a little of the network's fee coin if your wallet asks for one; the fee is extra, not taken from the amount.",
+      "Send only " + sym + " on " + net + " — a different network or token can be hard to recover. If your wallet has a <strong>memo / note</strong> field, paste your order id <code>" + esc(oid) + "</code>; if it doesn't, the exact amount plus the transaction ID is enough. Please don't round the amount.",
+      "After sending, copy the <strong>transaction ID</strong> (txid / hash) from your wallet, click <strong>Email stablecoin payment details</strong> — the email opens with your order id, network, token and amount already filled in — paste the ID and send. We confirm stablecoin payments by hand (usually within a few hours), unlock your order, and swap the stablecoins to BTC / ETH / SOL right away."
+    ];
+    return "<div class='instructions'><h4>How to pay with " + sym + " on " + esc(c.network || "") + " — step by step</h4>" +
+      "<p class='paylead'>A stablecoin is a digital dollar — 1 " + sym + " is about $1. These five steps match the option you picked above.</p>" +
+      "<ol class='paysteps'>" + steps.map(function (s) { return "<li>" + s + "</li>"; }).join("") +
+      "</ol>" + payHelpHTML(contactEmail) + "</div>";
+  }
+
   /* ------------------------------------------------------------------ */
   /* checkout page                                                       */
   /* ------------------------------------------------------------------ */
@@ -370,7 +492,12 @@
     var root = $("[data-checkout]");
     fetchJSON("/data/orders/" + encodeURIComponent(orderId) + ".json").then(function (o) {
       var ch = cat.chains[o.chain] || {};
+      var netText = networkDisplay(o.chain, {
+        chain_id: ch.chain_id, chain_name: o.chain_name, label: ch.label
+      });
+      var stepCh = { address: o.address, chain_id: ch.chain_id };
       var badge = "<span class='badge " + esc(o.status) + "'>" + esc(o.status.replace("_", " ")) + "</span>";
+      o.chain_text = netText;
       root.innerHTML =
         "<h3 class='mt0'>Order " + esc(o.order_id) + " " + badge + "</h3>" +
         "<p class='muted'>" + esc(o.tool.name) + " — " + money(o.price_usd) + "</p>" +
@@ -392,15 +519,20 @@
             "<button class='btn ghost small copy-btn' data-copy='amt'>copy</button></div>" +
             "<div class='kv'><span class='label'>To</span><code id='addr'>" + esc(o.address) + "</code>" +
             "<button class='btn ghost small copy-btn' data-copy='addr'>copy</button></div>" +
-            "<div class='kv'><span class='label'>Memo</span><code id='memo'>" + esc(o.memo) + "</code>" +
+            "<div class='kv'><span class='label'>Memo / note</span><code id='memo'>" + esc(o.memo) + "</code>" +
             "<button class='btn ghost small copy-btn' data-copy='memo'>copy</button></div>" +
-            "<div class='kv'><span class='label'>Network</span><span>" + esc(o.chain_name) + "</span></div>" +
+            "<div class='kv'><span class='label'>Network</span><span>" + esc(netText) + "</span></div>" +
             (tool.delivery_note
               ? "<div class='kv'><span class='label'>Delivery</span>" + esc(tool.delivery_note) + "</div>"
               : "") +
-            "<p class='hint'>Pay with any wallet that supports " + esc(o.chain_name) + ". The memo/unique amount is how the payment is matched to this order.</p>" +
+            "<p class='hint'>Use the app where your crypto is stored — the exact amount (and the memo, if your wallet has one) is how we match your payment to this order.</p>" +
             "</div><div class='qrbox'><div class='qr' id='qrhost'></div>" +
-            "<p class='hint'>scan with your wallet</p></div></div>" +
+            "<p class='hint'>On a phone, scan this with your wallet. On a computer, use the copy buttons.</p></div></div>" +
+            nativeStepsHTML(o.chain, stepCh, {
+              amountText: o.amount + " " + o.currency,
+              orderId: o.order_id,
+              contactEmail: (cat.store || {}).contact_email
+            }) +
             "<div id='stablehost'></div>" +
             ivePaidBox(o)) +
         "<p><a href='" + esc(abs(o.status_url)) + "'>Check order status →</a></p>";
@@ -427,40 +559,46 @@
 
   function stablecoinFallbackHTML(data, tool, contactEmail) {
     var coins = data.coins || [];
-    return "<details class='panel stablefallback' id='stablefallback'>" +
-      "<summary><strong>Prefer a stablecoin?</strong> <span class='muted'>Fallback only — BTC / ETH / SOL stay primary.</span></summary>" +
-      "<div class='stablebody'>" +
-      "<p class='hint'>Use this only if you cannot pay BTC, ETH or SOL. Send exactly the USD amount shown (1 stablecoin ≈ $1) with your order id as the memo. Stablecoins are swapped to BTC / ETH / SOL immediately on receipt.</p>" +
-      "<label class='field'>Stablecoin + network<select id='stablepick'>" +
+    return "<section class='panel stablesection' id='stablefallback' aria-labelledby='stableheading'>" +
+      "<p class='eyebrow' style='margin:0 0 8px'>Another way to pay</p>" +
+      "<h3 id='stableheading'>Prefer a digital dollar? Pay with USDC, USDT or USDG</h3>" +
+      "<p class='hint'>A stablecoin is a digital dollar — 1 USDC, USDT or USDG is about $1. If you don't hold BTC, ETH or SOL, " +
+      "pick your stablecoin and network below, send exactly the USD amount, and email us the transaction ID. " +
+      "We confirm these payments by hand, usually within a few hours, and swap them to BTC / ETH / SOL right away.</p>" +
+      "<div class='picks-label'>Choose your stablecoin and network:</div>" +
+      "<div class='stablepick' id='stablepick' role='radiogroup' aria-label='Stablecoin and network'>" +
         coins.map(function (c, i) {
-          return "<option value='" + i + "'>" + esc(c.label) + "</option>";
+          return "<label><input type='radio' name='stablepick' value='" + i + "'" + (i === 0 ? " checked" : "") + ">" +
+            esc(c.label) + "</label>";
         }).join("") +
-      "</select></label>" +
+      "</div>" +
       "<div class='paybox'><div>" +
         "<div class='kv'><span class='label'>Send exactly</span><code id='stableamt'></code>" +
           "<button class='btn ghost small copy-btn' data-copy='stableamt' type='button'>copy</button></div>" +
         "<div class='kv'><span class='label'>To</span><code id='stableaddr'></code>" +
           "<button class='btn ghost small copy-btn' data-copy='stableaddr' type='button'>copy</button></div>" +
-        "<div class='kv'><span class='label'>Memo</span><code id='stablememo'></code>" +
+        "<div class='kv'><span class='label'>Memo / note</span><code id='stablememo'></code>" +
           "<button class='btn ghost small copy-btn' data-copy='stablememo' type='button'>copy</button></div>" +
         "<div class='kv'><span class='label'>Network</span><span id='stablenet'></span></div>" +
-        "<details class='stablecontract'><summary>Token contract / mint (verify in your wallet)</summary>" +
-          "<div class='kv'><span class='label' id='stablecontractlabel'>Token contract</span><code id='stablecontract'></code>" +
+        "<div class='kv'><span class='label' id='stablecontractlabel'>Official token ID</span><code id='stablecontract'></code>" +
           "<button class='btn ghost small copy-btn' data-copy='stablecontract' type='button'>copy</button></div>" +
-        "</details>" +
         "<p class='hint' id='stablenote'></p>" +
-        "<a class='btn' id='stablereport' href='mailto:" + esc(contactEmail) + "'>Report stablecoin payment</a>" +
+        "<a class='btn' id='stablereport' href='mailto:" + esc(contactEmail) + "'>Email stablecoin payment details</a>" +
       "</div><div class='qrbox'><div class='qr' id='stableqr'></div>" +
-      "<p class='hint'>scan the address, then pick the token + network in your wallet</p></div></div>" +
-      "</div></details>";
+      "<p class='hint'>Scan this with your wallet to fill in the receiving address. Then choose the matching network and token.</p></div></div>" +
+      "<div id='stableinstructions'></div>" +
+      "</section>";
   }
 
   function wireStablecoinFallback(data, tool, getOrderId, contactEmail) {
     var host = $("#stablefallback");
-    var pick = $("#stablepick");
-    if (!host || !pick) return null;
+    var picks = host ? $$("input[name='stablepick']", host) : [];
+    if (!host || !picks.length) return null;
     var coins = data.coins || [];
-    function current() { return coins[Number(pick.value) || 0] || coins[0]; }
+    function current() {
+      var sel = host.querySelector("input[name='stablepick']:checked");
+      return coins[Number(sel ? sel.value : 0) || 0] || coins[0];
+    }
     function refresh() {
       var c = current();
       if (!c) return;
@@ -471,14 +609,16 @@
       $("#stableaddr").textContent = c.address;
       $("#stablememo").textContent = oid;
       $("#stablenet").textContent = c.label;
-      $("#stablecontractlabel").textContent = c.contract_label || "Token contract";
+      $("#stablecontractlabel").textContent = c.contract_label || "Official token ID";
       $("#stablecontract").textContent = c.contract || "";
       $("#stablenote").textContent = c.note || "";
+      $("#stableinstructions").innerHTML = stableStepsHTML(c, tool, oid, amount, contactEmail);
       makeQR(c.address, $("#stableqr"));
       var body = "STABLECOIN PAYMENT REPORT\n" +
         "tool: " + tool.name + "\n" +
         "order id: " + oid + "\n" +
         "chain: " + c.label + "\n" +
+        "official token ID: " + (c.contract || "") + "\n" +
         "amount sent: " + amount + "\n" +
         "txid: (paste here)\n" +
         "memo used: " + oid + "\n";
@@ -486,7 +626,7 @@
         "?subject=" + encodeURIComponent("Stablecoin payment — order " + oid) +
         "&body=" + encodeURIComponent(body);
     }
-    pick.addEventListener("change", refresh);
+    picks.forEach(function (el) { el.addEventListener("change", refresh); });
     wireCopyButtons(host);
     refresh();
     return refresh;
@@ -502,13 +642,21 @@
     root.innerHTML =
       "<h3 class='mt0'>Checkout — <span data-tool-name>" + esc(tool.name) + "</span></h3>" +
       (function () { try { document.title = "Checkout — " + tool.name; } catch (e) {} return ""; })() +
+      "<div class='payintro'><strong>Payment options:</strong> " +
+        chains.map(function (c) {
+          return "<span class='payopt'>" + esc((cat.chains[c] || {}).label || c) + "</span>";
+        }).join("") +
+        "<span class='payopt fallback'>USDC / USDT / USDG also accepted</span>" +
+        "<span class='payintro-note'>Every option has plain-English, step-by-step instructions below. Prefer a digital dollar? <a href='#stablefallback'>Stablecoin payments (USDC, USDT or USDG) are accepted too</a> — all options are shown further down.</span></div>" +
       "<div class='chainpick' id='chainpick'>" + chains.map(function (c, i) {
-        return "<label><input type='radio' name='chain' value='" + esc(c) + "'" + (i === 0 ? " checked" : "") + ">" +
+        return "<label title='" + esc(networkDisplay(c, cat.chains[c])) + "'><input type='radio' name='chain' value='" + esc(c) + "'" + (i === 0 ? " checked" : "") + ">" +
           esc((cat.chains[c] || {}).label || c) + "</label>";
       }).join("") + "</div>" +
-      "<div class='paybox'><div>" +
+      "<p class='hint netrule' id='netrule'></p>" +
+      "<div class='panel paypanel'><div class='paybox'><div>" +
       "<div class='kv'><span class='label'>Price</span><code id='usd'>" + money(tool.price_usd) +
         (tool.billing === "monthly" ? " / month" : "") + "</code></div>" +
+      "<div class='kv'><span class='label'>Network</span><span id='netname'></span></div>" +
       (tool.delivery_note
         ? "<div class='kv'><span class='label'>Delivery</span>" + esc(tool.delivery_note) + "</div>"
         : "") +
@@ -516,11 +664,11 @@
       "<button class='btn ghost small copy-btn' data-copy='amt'>copy</button></div>" +
       "<div class='kv'><span class='label'>To</span><code id='addr'></code>" +
       "<button class='btn ghost small copy-btn' data-copy='addr'>copy</button></div>" +
-      "<div class='kv'><span class='label'>Memo</span><code id='memo'></code>" +
+      "<div class='kv'><span class='label'>Memo / note</span><code id='memo'></code>" +
       "<button class='btn ghost small copy-btn' data-copy='memo'>copy</button></div>" +
       "<p class='hint' id='fxhint'></p>" +
-      "<p class='hint'>This store confirms payments manually (founder checks the wallet, assisted by on-chain watchers). " +
-      "Include the memo / use the exact amount so your payment can be matched.</p>" +
+      "<p class='hint'>The memo is just your order id — paste it if your wallet has a note field. " +
+      "If it doesn't, the exact amount is enough to match your payment. Payments are checked automatically and confirmed by hand.</p>" +
       (tool.delivery === "email"
         ? "<p class='hint'><strong>After payment:</strong> use the “Email payment details” button in the “Already paid?” panel below, or email " +
           "<a href='mailto:" + esc((cat.store || {}).contact_email || "vedansh.desk@gmail.com") + "'>" +
@@ -528,7 +676,8 @@
           esc(emailBriefPhrase(tool)) + ". " +
           esc(emailPromise(tool)) + "</p>"
         : "") +
-      "</div><div class='qrbox'><div class='qr' id='qrhost'></div><p class='hint'>scan with your wallet</p></div></div>" +
+      "</div><div class='qrbox'><div class='qr' id='qrhost'></div><p class='hint'>On a phone, scan this with your wallet. On a computer, use the copy buttons.</p></div></div>" +
+      "<div id='paysteps'></div></div>" +
       "<div id='stablehost'></div>" +
       (tool.id === "citation-audit-once"
         ? "<div class='upsell'>🔁 <strong>Want this every week?</strong> The weekly Citation Monitor is $19/month — " +
@@ -538,7 +687,7 @@
         ? "<div class='upsell'>💎 <strong>Get all 3 tools for $39</strong> — one payment, lifetime updates. " +
           "<a href='" + abs("/checkout.html?item=bundle") + "'>See the bundle →</a></div>"
         : "") +
-      "<p class='hint'>New to paying with crypto? Read the <a href='" + abs("/crypto-guide.html") + "'>4-step payment guide</a> (1 min). " +
+      "<p class='hint'>New to crypto? Read the <a href='" + abs("/crypto-guide.html") + "'>plain-English payment guide</a> (1 min) — it explains wallets, networks, fees and memos. " +
       "Refunds within 7 days — email vedansh.desk@gmail.com.</p>" +
       ivePaidBox(null) +
       "<p class='hint'>Order id: <code id='oid'>" + esc(orderId) + "</code> <button class='btn ghost small' id='reid'>new id</button> " +
@@ -550,10 +699,10 @@
     function refresh() {
       var c = $("#chainpick input:checked") ? $("#chainpick input:checked").value : chains[0];
       state.chain = c;
-      var ch = cat.chains[c];
+      var ch = cat.chains[c] || {};
       var memo = orderId;
       var amtText, rawUnits, amountCrypto;
-      if (c === "eth" && fx.usd_eth) {
+      if (isEthChain(c) && fx.usd_eth) {
         // integer math in clean 0.00001 ETH steps (10^13 wei) — float64-exact
         var steps = Math.round(Number(tool.price_usd) * fx.usd_eth * 1e5); // units of 0.00001 ETH
         amountCrypto = steps / 1e5;
@@ -571,13 +720,22 @@
         amountCrypto = null; rawUnits = null;
         amtText = "equivalent of " + money(tool.price_usd);
       }
+      var netText = networkDisplay(c, ch);
+      state.chainName = netText;
+      $("#netname").textContent = netText;
+      $("#netrule").textContent = networkRule(c);
       $("#amt").textContent = amtText;
       $("#addr").textContent = ch.address;
       $("#memo").textContent = memo;
+      $("#paysteps").innerHTML = nativeStepsHTML(c, ch, {
+        amountText: amtText,
+        orderId: memo,
+        contactEmail: (cat.store || {}).contact_email
+      });
       $("#fxhint").textContent = (fx && fx.source)
         ? "Rate snapshot: 1 USD ≈ " +
           (c === "btc" ? fx.usd_btc.toFixed(8) + " BTC"
-            : c === "eth" ? fx.usd_eth.toFixed(6) + " ETH"
+            : isEthChain(c) ? fx.usd_eth.toFixed(6) + " ETH"
             : fx.usd_sol.toFixed(9) + " SOL") +
           " (" + fx.source + ", " + (fx.updated_at || "") + "). Founder verifies the received value."
         : "";
@@ -604,7 +762,7 @@
     refreshPaid = wireIvePaid({
       order_id_text: function () { return orderId; },
       tool: tool, chain: state.chain,
-      chain_text: function () { return state.chain; },
+      chain_text: function () { return state.chainName || state.chain; },
       amount_text: function () { return state.amountText; },
       self_serve: true,
       on_report: function () { clearPendingId(tool); }
@@ -616,15 +774,16 @@
       "<div class='row'>" +
       "<label class='field' style='flex:1;min-width:220px'>Amount you sent" +
       "<input type='text' id='paidamt' placeholder='e.g. 0.01078 ETH'></label>" +
-      "<label class='field' style='flex:1;min-width:220px'>Txid / link (optional)" +
+      "<label class='field' style='flex:1;min-width:220px'>Transaction ID (txid) — optional" +
       "<input type='text' id='paidtx' placeholder='0x… / signature…'></label>" +
       "</div>" +
       "<div class='row'>" +
       "<a class='btn' id='mailto'>Email payment details</a>" +
       "<button class='btn ghost' id='copyreport'>Copy report</button>" +
       "</div>" +
-      "<p class='hint'>The button opens your mail app with everything prefilled. After you send it, " +
-      "the founder confirms (CSV + on-chain watchers) and your order unlocks on the " +
+      "<p class='hint'>The button opens your email app with everything prefilled. Your transaction ID is in your wallet's activity — " +
+      "it looks like a long code starting with 0x for ETH or a shorter signature for SOL. After you send the email, " +
+      "we check it automatically and by hand, and your order unlocks on the " +
       "<a href='" + abs("/status.html") + "'>status page</a>. Allow a few minutes.</p></div>";
   }
 

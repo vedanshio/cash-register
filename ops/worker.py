@@ -8,7 +8,7 @@ What it does each run:
   1. Pulls open paid work from Superteam, GitHub bounty labels, the
      Cryptocurrency Jobs RSS feed, and the current HN "Who is hiring" thread.
   2. Scores the new items with Gemini's free tier (heuristic fallback).
-  3. Checks the BTC / SOL / ETH (Base) receiving addresses.
+  3. Checks the BTC / SOL / ETH (Ethereum mainnet + Base) receiving addresses.
   4. Writes ops/DIGEST.md and ops/state.json, commits them, and updates a
      single "Ops digest" GitHub issue. New 8+/10 opportunities get a comment,
      which triggers a GitHub email notification.
@@ -503,13 +503,22 @@ def check_balances() -> dict:
         out["sol"] = {"lamports": int((sol.get("result") or {}).get("value") or 0)}
     except Exception as exc:  # noqa: BLE001
         out["sol"] = {"error": str(exc)[:80]}
-    try:
-        eth = http_post_json("https://mainnet.base.org", {
-            "jsonrpc": "2.0", "id": 1, "method": "eth_getBalance",
-            "params": [ETH_ADDRESS, "latest"]})
-        out["eth_base"] = {"wei": int(str(eth.get("result") or "0x0"), 16)}
-    except Exception as exc:  # noqa: BLE001
-        out["eth_base"] = {"error": str(exc)[:80]}
+    for key, endpoints in (
+        ("eth_mainnet", ("https://ethereum-rpc.publicnode.com", "https://cloudflare-eth.com")),
+        ("eth_base", ("https://mainnet.base.org",)),
+    ):
+        last_exc = None
+        for url in endpoints:
+            try:
+                eth = http_post_json(url, {
+                    "jsonrpc": "2.0", "id": 1, "method": "eth_getBalance",
+                    "params": [ETH_ADDRESS, "latest"]})
+                out[key] = {"wei": int(str(eth.get("result") or "0x0"), 16)}
+                break
+            except Exception as exc:  # noqa: BLE001
+                last_exc = exc
+        if key not in out:
+            out[key] = {"error": str(last_exc)[:80]}
     return out
 
 
@@ -525,17 +534,19 @@ def balance_lines(bal: dict, prev: dict) -> list[str]:
         lines.append(f"- SOL: check failed ({s['error']})")
     else:
         lines.append(f"- SOL: {s.get('lamports', 0) / 1e9:.9f} SOL")
-    e = bal.get("eth_base", {})
-    if "error" in e:
-        lines.append(f"- ETH (Base): check failed ({e['error']})")
-    else:
-        lines.append(f"- ETH (Base): {e.get('wei', 0) / 1e18:.9f} ETH")
+    for key, label in (("eth_mainnet", "ETH (Ethereum)"), ("eth_base", "ETH (Base)")):
+        e = bal.get(key, {})
+        if "error" in e:
+            lines.append(f"- {label}: check failed ({e['error']})")
+        else:
+            lines.append(f"- {label}: {e.get('wei', 0) / 1e18:.9f} ETH")
     # delta
     def total(d):
-        return (d.get("btc", {}).get("sats", 0), d.get("sol", {}).get("lamports", 0), d.get("eth_base", {}).get("wei", 0))
+        return (d.get("btc", {}).get("sats", 0), d.get("sol", {}).get("lamports", 0),
+                d.get("eth_mainnet", {}).get("wei", 0), d.get("eth_base", {}).get("wei", 0))
     if prev and total(prev) != total(bal):
         lines.append("- **Balance changed since the last run.**")
-    if total(bal) != (0, 0, 0):
+    if total(bal) != (0, 0, 0, 0):
         lines.append("- **MONEY RECEIVED — check the store order log and reply within 1 hour.**")
     return lines
 

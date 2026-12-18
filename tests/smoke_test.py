@@ -70,7 +70,16 @@ def main() -> None:
         p.read_text(encoding="utf-8") for p in (REPO / "payments").glob("*.py")
     )
     check("payments module code free of stablecoin assets (policy)", not banned_hits(module_text))
-    check("chains are eth/sol/btc only", set(cfg["chains"] if False else cr.VALID_CHAINS) == {"eth", "sol", "btc"})
+    check("chains are eth/eth_base/sol/btc only",
+          set(cr.VALID_CHAINS) == {"eth", "eth_base", "sol", "btc"})
+    check("config ETH default is Ethereum mainnet (chain 1)",
+          cfg["addresses"]["eth_chain_id"] == 1
+          and cfg["addresses"]["eth_chain_name"] == "Ethereum")
+    check("config ETH Base option is chain 8453 on the same EVM address",
+          cfg["addresses"]["eth_base_chain_id"] == 8453
+          and cfg["addresses"]["eth_base_chain_name"] == "Base"
+          and cfg["addresses"]["eth_base"].lower() == cfg["addresses"]["eth"].lower()
+          and cfg["addresses"]["eth"] == "0x45DF2a94A66B948CFd167EE60d3cA682ba61d575")
     check("no token/mint config left",
           all(k not in cfg["addresses"] for k in ("usdt_contract", "usdt_contract_arbitrum"))
           and all(k not in cfg["watchers"] for k in ("sol_usdt_mint",)))
@@ -79,10 +88,16 @@ def main() -> None:
     order = cr.create_order("crypto-invoice-generator", 19.00)
     check("create_order returns unique id", order["order_id"].startswith("CR-"))
     check("default chain is eth", order["chain"] == "eth")
+    check("default ETH order is on Ethereum mainnet", order["chain_name"] == "Ethereum")
     check("memo == order id", order["memo"] == order["order_id"])
+    step = 10 ** 13  # 0.00001 ETH
+    base_order = cr.create_order("crypto-invoice-generator", 19.00, chain="eth_base")
+    check("eth_base order is native ETH on Base",
+          base_order["chain"] == "eth_base" and base_order["chain_name"] == "Base"
+          and base_order["currency"] == "ETH" and base_order["address"] == order["address"]
+          and base_order["raw_amount"] % step == 0)
 
     wei = order["raw_amount"]
-    step = 10 ** 13  # 0.00001 ETH
     check("ETH raw_amount is integer wei", isinstance(wei, int))
     check("ETH amount in clean 0.00001 ETH steps", wei % step == 0)
     check("ETH wei float64-exact (13 trailing zeros)", ((wei // step) * 5 ** 13) < 2 ** 53)
@@ -109,8 +124,13 @@ def main() -> None:
 
     # 4. payment URIs ------------------------------------------------------------
     uri_eth = cr.build_payment_uri(order, cfg)
-    check("EIP-681 NATIVE eth uri (no ERC-20 transfer)",
-          uri_eth.startswith("ethereum:") and f"@8453?value={wei}" in uri_eth and "transfer" not in uri_eth)
+    check("EIP-681 NATIVE eth uri on Ethereum mainnet (no ERC-20 transfer)",
+          uri_eth.startswith("ethereum:") and f"@1?value={wei}" in uri_eth and "transfer" not in uri_eth)
+    uri_eth_base = cr.build_payment_uri(base_order, cfg)
+    check("EIP-681 NATIVE eth uri on Base (chain 8453)",
+          uri_eth_base.startswith("ethereum:")
+          and f"@8453?value={base_order['raw_amount']}" in uri_eth_base
+          and "transfer" not in uri_eth_base)
     check("BIP-21 uri for BTC", cr.build_payment_uri(btc_order, cfg).startswith("bitcoin:"))
     check("solana pay uri (native SOL)", cr.build_payment_uri(sol_order, cfg).startswith("solana:"))
 
@@ -124,9 +144,19 @@ def main() -> None:
     cat_path = cr.write_catalog(cfg=cfg, site_dir=TMP / "site")
     catalog = json.loads(cat_path.read_text())
     check("catalog mirrors all config products", len(catalog["tools"]) == len(cfg["tools"]))
-    check("catalog chains are eth/sol/btc", set(catalog["chains"]) == {"eth", "sol", "btc"})
-    check("catalog ETH label", catalog["chains"]["eth"]["label"] == "ETH (Base)")
+    check("catalog chains are eth/eth_base/sol/btc",
+          set(catalog["chains"]) == {"eth", "eth_base", "sol", "btc"})
+    check("catalog ETH label is Ethereum mainnet",
+          catalog["chains"]["eth"]["label"] == "ETH (Ethereum)"
+          and catalog["chains"]["eth"]["chain_id"] == 1
+          and catalog["chains"]["eth"]["chain_name"] == "Ethereum")
+    check("catalog ETH Base option is labeled + chain 8453",
+          catalog["chains"]["eth_base"]["label"] == "ETH (Base)"
+          and catalog["chains"]["eth_base"]["chain_id"] == 8453
+          and catalog["chains"]["eth_base"]["address"] == catalog["chains"]["eth"]["address"])
     check("catalog eth decimals 18", catalog["chains"]["eth"]["decimals"] == 18)
+    check("tool checkout chains include both Ethereum and Base ETH",
+          catalog["tools"]["citation-audit-once"]["chains"] == ["eth", "eth_base", "sol", "btc"])
     check("catalog chains have addresses", all(c.get("address") for c in catalog["chains"].values()))
 
     # 7. v0 manual CSV confirmation ----------------------------------------------
@@ -160,6 +190,27 @@ def main() -> None:
     check("unreachable BTC api skipped without crash",
           res["status"] == "awaiting_payment" and "unreachable" in (res["meta"].get("watch", {}).get("note") or ""))
 
+    # 9b. ETH watcher network routing (mainnet vs Base) -----------------------------
+    import payments.watchers as watchers_mod
+    captured = []
+    orig_get = watchers_mod.http_get_json
+    def fake_get(url, *, headers=None, timeout=10):
+        captured.append(url)
+        return True, {"items": []}
+    try:
+        watchers_mod.http_get_json = fake_get
+        fake_order = {"chain": "eth", "address": "0xabc", "raw_amount": 1, "created_at": ""}
+        watchers_mod.watch_eth(fake_order, cfg)
+        watchers_mod.watch_eth(dict(fake_order, chain="eth_base"), cfg)
+    finally:
+        watchers_mod.http_get_json = orig_get
+    check("eth watcher routes mainnet to eth.blockscout.com",
+          len(captured) == 2 and "eth.blockscout.com" in captured[0])
+    check("eth_base watcher routes Base to base.blockscout.com",
+          "base.blockscout.com" in captured[1])
+    check("watchers include eth + eth_base + sol + btc",
+          set(watchers_mod.WATCHERS) == {"eth", "eth_base", "sol", "btc"})
+
     # 10. download token rotation ---------------------------------------------------
     rot = cr.rotate_download_token(order["order_id"], cfg=cfg)
     check("rotate produces new token", rot["download_token"] != order["download_token"])
@@ -189,8 +240,11 @@ def main() -> None:
     check("stablecoins.json exists", sc_path.is_file())
     sc = json.loads(sc_path.read_text(encoding="utf-8"))
     coins = sc.get("coins") or []
-    check("stablecoin fallback has 8 entries", len(coins) == 8)
-    check("stablecoin policy states fallback-only", "fallback" in sc.get("policy", "").lower())
+    check("stablecoin option has 8 entries", len(coins) == 8)
+    sc_policy = sc.get("policy", "").lower()
+    check("stablecoin policy states alternative, manual-swap",
+          "alternative" in sc_policy and "swapped" in sc_policy
+          and "fallback" not in sc_policy)
     evm_addr = "0x45df2a94a66b948cfd167ee60d3ca682ba61d575"
     sol_addr = "9kAAxiK2jc2DgZojDhkkQ7dQhTVbyyWQThMXLecaLtGt"
     pairs = [(c.get("symbol"), c.get("network")) for c in coins]
@@ -222,8 +276,117 @@ def main() -> None:
               (REPO / "config.yaml").read_text(encoding="utf-8"))).lower()
               for sym in ("usdc", "usdt", "usdg")))
     store_js = (site / "js" / "store.js").read_text(encoding="utf-8")
-    check("store renders the stablecoin fallback from site data",
+    check("store renders the stablecoin section from site data",
           "stablecoins.json" in store_js and "stablefallback" in store_js)
+    check("stablecoin section is visible on checkout, not collapsed in <details>",
+          "stablesection" in store_js and "stablepick" in store_js
+          and "<details class='panel stablefallback'" not in store_js
+          and 'name=\'stablepick\'' in store_js)
+    check("checkout renders step-by-step instructions for every payment option",
+          "nativeStepsHTML" in store_js and "stableStepsHTML" in store_js
+          and "paysteps" in store_js
+          and "ETH on Ethereum mainnet" in store_js
+          and "ETH on Base" in store_js
+          and "SOL on Solana" in store_js
+          and "BTC on Bitcoin" in store_js
+          and "How to pay with" in store_js)
+    check("native EVM chains both use ETH amount math + EIP-681 URI",
+          "function isEthChain(chain)" in store_js
+          and "isEthChain(c) && fx.usd_eth" in store_js
+          and "isEthChain(chain)" in store_js)
+    guide_text = (site / "crypto-guide.html").read_text(encoding="utf-8")
+    check("crypto guide documents step-by-step for all options incl stablecoins",
+          all(x in guide_text for x in
+              ("ETH on Ethereum mainnet — step by step", "ETH on Base — step by step",
+               "SOL on Solana — step by step", "BTC on Bitcoin — step by step",
+               "Stablecoin payments (USDC / USDT / USDG) — step by step")))
+
+    # 13c. copy quality guards — plain language for beginners, everywhere ---------------
+    steps_block = store_js[store_js.index("function nativeStepsHTML"):store_js.index("/* checkout page")]
+    jargon = ("lamports", "wei", "sats", "EIP-681", "BIP-21", "SPL", "ERC-20",
+              "Token mint", "Token contract", "Report stablecoin payment",
+              "stablecoin fallback", " BIP-", "EIP-")
+    def _has_term(text, term):
+        # whole-word/hyphen-boundary match so "SPL" doesn't match "display"
+        return re.search(r"(?<![A-Za-z0-9])" + re.escape(term) + r"(?![A-Za-z0-9])", text, re.I) is not None
+    hits = [w for w in jargon if _has_term(steps_block, w)]
+    check("checkout instructions free of unexplained jargon", not hits, str(hits))
+    wallets = ("MetaMask", "Trust Wallet", "Coinbase Wallet", "Rabby", "Phantom",
+               "Solflare", "BlueWallet", "Electrum", "Sparrow", "Ledger", "Trezor")
+    missing_wallets = [w for w in wallets if w not in store_js]
+    check("instructions name popular wallets people actually use", not missing_wallets, str(missing_wallets))
+    check("every native instruction explains the exchange Withdraw/Send path",
+          store_js.count("Withdraw / Send") >= 4
+          and "exchange" in steps_block.lower())
+    check("every instruction block includes a real human support path",
+          "payHelpHTML" in store_js and "Not sure about a step?" in store_js
+          and "a real person will walk you through it" in store_js
+          and store_js.count("payHelpHTML(") >= 3)
+    check("stablecoin copy is plain (digital dollar, Official token ID, email details)",
+          "digital dollar" in store_js and "Official token ID" in store_js
+          and "Email stablecoin payment details" in store_js
+          and "1 USDC, USDT or USDG is about $1" in store_js)
+    # internal names/ids (stablecoinFallbackHTML, #stablefallback, .fallback) stay for
+    # compatibility; user-facing copy must not call stablecoins a "fallback".
+    copy_scan = re.sub(r"/\*.*?\*/", " ", store_js, flags=re.S)
+    for internal in ("stablecoinFallbackHTML", "wireStablecoinFallback",
+                     "stablefallback", "payopt fallback"):
+        copy_scan = copy_scan.replace(internal, "")
+    check("stablecoin section copy avoids the word fallback",
+          "fallback" not in copy_scan.lower())
+    exact_jargon = ("token contract", "token mint", "contract / mint", "lamports",
+                    "BIP-21", "EIP-681", "ERC-20")
+    store_jargon = [w for w in exact_jargon
+                    if re.search(r"(?<![A-Za-z0-9])" + re.escape(w) + r"(?![A-Za-z0-9])",
+                                 re.sub(r"/\*.*?\*/", " ", store_js, flags=re.S), re.I)]
+    check("store.js user-facing copy free of exact jargon terms", not store_jargon, str(store_jargon))
+    sc_notes_plain = all(
+        not any(j in (c.get("contract_label", "") + " " + c.get("note", "")).upper()
+                for j in ("SPL", "ERC-20", "TOKEN MINT", "TOKEN CONTRACT"))
+        for c in coins)
+    check("stablecoin labels/notes are plain-language (no SPL/ERC-20/mint jargon)",
+          sc_notes_plain and all(c.get("contract_label") == "Official token ID" for c in coins))
+    check("crypto guide has a plain-English glossary",
+          all(x in guide_text for x in
+              ("Crypto words, explained", "<dt>Wallet</dt>", "<dt>Network (or chain)</dt>",
+               "<dt>Memo / note</dt>", "<dt>Transaction ID (txid)</dt>",
+               "<dt>Network fee</dt>", "<dt>Stablecoin</dt>", "Wei, lamports, sats"))
+          and "You never need to type them" in guide_text)
+    all_html = sorted(site.rglob("*.html"))
+    stale = [str(p.relative_to(site)) for p in all_html
+             if "stablecoin fallback" in p.read_text(encoding="utf-8").lower()
+             or "usdc / usdt / usdg fallback" in p.read_text(encoding="utf-8").lower()
+             or "manual fallback" in p.read_text(encoding="utf-8").lower()]
+    check("no HTML page still says 'stablecoin fallback' / 'manual fallback'", not stale, str(stale))
+    footers_ok = True
+    for p in all_html:
+        txt = p.read_text(encoding="utf-8")
+        if 'class="foot-cols"' in txt or "<footer" in txt:
+            if "stablecoin" in txt and not ("stablecoin payments accepted" in txt
+                                            or "stablecoins accepted" in txt):
+                footers_ok = False
+                stale.append(str(p.relative_to(site)))
+    check("every page footer uses 'stablecoin payments accepted' wording", footers_ok, str(stale))
+    checkouts = [site / "checkout.html"] + sorted((site / "tools").glob("*/checkout.html"))
+    checkout_copy_ok = all(
+        "Pick a payment option" in p.read_text(encoding="utf-8")
+        and "listed further down" in p.read_text(encoding="utf-8")
+        and "memo / note" in p.read_text(encoding="utf-8")
+        for p in checkouts)
+    check("every checkout page carries updated plain-language process copy", checkout_copy_ok)
+    js_vers = set()
+    css_vers = set()
+    for p in all_html:
+        txt = p.read_text(encoding="utf-8")
+        js_vers.update(re.findall(r"store\.js\?v=(\d+)", txt))
+        css_vers.update(re.findall(r"style\.css\?v=(\d+)", txt))
+    check("all pages share one store.js cache-buster version", len(js_vers) == 1, str(js_vers))
+    check("all pages share one style.css cache-buster version", len(css_vers) == 1, str(css_vers))
+    readme = (REPO / "README.md").read_text(encoding="utf-8")
+    check("README reflects dual ETH networks + visible stablecoin alternative",
+          "Ethereum mainnet or Base" in readme and "always-visible stablecoin section" in readme
+          and "Lifetime bundle (all 3 tools) | **$39**" in readme
+          and "collapsed fallback panel" not in readme)
     checkout_html = (site / "checkout.html").read_text(encoding="utf-8")
     check("checkout loads store.js", "store.js?v=" in checkout_html)
 
@@ -234,7 +397,7 @@ def main() -> None:
     check("bundle release file configured", bcfg["release_file"] == "cash-register-bundle-v1.1.1.zip")
     check("bundle checkout is root checkout with item param",
           bcfg["checkout"] == "/checkout.html?item=bundle")
-    check("bundle accepts all chains", set(bcfg["chains"]) == {"eth", "sol", "btc"})
+    check("bundle accepts all chains", set(bcfg["chains"]) == {"eth", "eth_base", "sol", "btc"})
     b_order = cr.create_order("bundle", chain="eth")
     check("bundle order charges 39 USD", b_order["price_usd"] == 39)
     b_pub = cr.public_order(b_order, cfg)
@@ -318,7 +481,7 @@ def main() -> None:
           (site / "crypto-guide.html").is_file()
           and 'abs("/crypto-guide.html")' in store_js)
     check("guide carries 4 steps + refund policy",
-          "Pick a chain" in (site / "crypto-guide.html").read_text(encoding="utf-8")
+          "Pick a payment option at checkout" in (site / "crypto-guide.html").read_text(encoding="utf-8")
           and "7-day refund" in (site / "crypto-guide.html").read_text(encoding="utf-8"))
     check("changelog page exists + in navs",
           (site / "changelog.html").is_file()

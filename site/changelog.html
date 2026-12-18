@@ -19,7 +19,7 @@
   <meta name="twitter:description" content="Every update to every tool, dated and public. Buying once gets you every minor version for life — re-download any time with your order id.">
   <meta name="twitter:image" content="https://vedanshio.github.io/cash-register/og/home.png">
   <meta name="description" content="Every update to every tool, dated and public. Buying once gets you every minor version for life — re-download any time with your order id.">
-  <link rel="stylesheet" href="css/style.css?v=13">
+  <link rel="stylesheet" href="css/style.css?v=15">
   <script>(function(){try{var t=localStorage.getItem("cr.theme");if(!t)t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t);if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.setAttribute("data-reduced","1");}else{document.documentElement.classList.add("js");setTimeout(function(){document.documentElement.classList.add("reveal-fallback")},1200);}}catch(e){}})();</script>
   <link rel="preload" href="fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -69,21 +69,72 @@
       <p class="eyebrow">Release notes</p>
       <div class="changelog">
         <div class="release">
+          <p class="rel-date">2026-12-18</p>
+          <div class="release-card">
+            <h3>Checkout instructions rewritten in plain English — wallet names, exchanges, and what every word means</h3>
+            <p><strong>Every payment option now explains itself to someone who has never paid with crypto.</strong>
+               Steps name the wallets people actually use (MetaMask, Trust Wallet, Coinbase Wallet, Rabby,
+               Phantom, Solflare, BlueWallet, Electrum, Sparrow, Ledger, Trezor) and explain how to pay from
+               an exchange account using Withdraw / Send. They cover phone (scan the QR) and desktop
+               (copy buttons), why the exact amount matters, that the network fee is paid on top, and
+               where to find the transaction ID in wallet activity.</p>
+            <p><strong>Jargon is gone from the instructions.</strong> No unexplained "wei", "lamports",
+               "sats", "memo", "SPL" or "EIP-681": each is replaced with plain words or explained inline
+               (chain ID = the network's number; memo = a short note, here just your order id; fee = an
+               extra amount paid to the network). The crypto guide now has a "Crypto words, explained"
+               glossary covering wallet, network, address, QR, exact amount, memo, transaction ID,
+               network fee, stablecoin, and the small units wei / lamports / sats.</p>
+            <p><strong>Stablecoin payments are described like a real option, not a "fallback".</strong>
+               Checkout now says "Prefer a digital dollar? Pay with USDC, USDT or USDG", shows all eight
+               choices with an "Official token ID" (instead of contract/mint jargon), explains that
+               1 stablecoin is about $1, and spells out how manual confirmation and the swap to
+               BTC / ETH / SOL work. Footers across the site now read "stablecoin payments accepted".</p>
+            <p>Every instruction block ends with a real support path: email
+               <a href="mailto:vedansh.desk@gmail.com">vedansh.desk@gmail.com</a> with your order id and
+               we'll walk you through the step you're on. Automated copy checks in the test suite now
+               guard every checkout page against jargon and forgotten wallet / support mentions.</p>
+          </div>
+        </div>
+        <div class="release">
+          <p class="rel-date">2026-12-17</p>
+          <div class="release-card">
+            <h3>Native ETH on Ethereum mainnet + step-by-step instructions for every payment option</h3>
+            <p><strong>ETH on Ethereum mainnet is now a first-class checkout option</strong> and the
+               default ETH network (chain ID 1, label <code>ETH (Ethereum)</code>). ETH on Base stays
+               available as a low-fee option (chain ID 8453, label <code>ETH (Base)</code>). Both use
+               the same receiving address — the checkout now states the network and chain ID next to
+               the amount so nobody sends on the wrong chain.</p>
+            <p><strong>Every payment option now has numbered step-by-step instructions right on the
+               checkout page</strong> — ETH on Ethereum mainnet, ETH on Base, SOL, BTC and stablecoin
+               payments. Steps cover which network/chain ID to select, the exact amount and QR,
+               memo/order id, and how to report the txid. The instructions update automatically when
+               you switch options. (Copy rewritten in plain English on 2026-12-18.)</p>
+            <p><strong>Stablecoin payments are no longer hidden in a collapsed panel.</strong>
+               USDC / USDT / USDG now appear in a clearly visible section on every checkout, with all
+               eight network options shown as selectable chips, a visible official token ID,
+               token-specific steps, and a prefilled email report. Stablecoin payments remain manually
+               confirmed and are swapped to BTC / ETH / SOL immediately on receipt; the automated
+               watchers stay native-only (now watching both Ethereum mainnet and Base).</p>
+            <p>The crypto payment guide and FAQ were updated to match. New orders default to
+               ETH (Ethereum); existing links and order JSONs continue to work.</p>
+          </div>
+        </div>
+        <div class="release">
           <p class="rel-date">2026-12-16</p>
           <div class="release-card">
-            <h3>Stablecoin fallback added — USDC / USDT / USDG</h3>
+            <h3>Stablecoin payments added — USDC / USDT / USDG</h3>
             <p><strong>BTC, ETH and SOL remain the primary rails and the first options at
-               checkout.</strong> Some buyers only hold stablecoins, so the checkout now has a
-               collapsed fallback panel with eight verified network options: USDC on Arc,
+               checkout.</strong> Some buyers only hold stablecoins, so the checkout added a
+               stablecoin payment panel (expanded and made more prominent in the 2026-12-17 release) with eight verified network options: USDC on Arc,
                Ethereum and Solana; USDT on Ethereum and Solana; and USDG on Robinhood Chain,
                Ethereum and Solana.</p>
-            <p>The fallback shows the exact USD amount, the receiving address, the same order
+            <p>The panel shows the exact USD amount, the receiving address, the same order
                id / memo as the main checkout, a copy button and a QR of the address. Stablecoin
                payments are confirmed manually (the automated watchers stay native-only) and
                swapped to BTC / ETH / SOL immediately on receipt. No card processors, no fiat
                rails, no KYC.</p>
             <p>Why the change: a buyer who only has USDC should not have to skip the audit.
-               Decentralized assets stay first; stablecoins are a fallback, not the default.</p>
+               Decentralized assets stay first; stablecoin payments are an alternative, not the default.</p>
           </div>
         </div>
         <div class="release">
@@ -162,7 +213,7 @@
             <h3>Payments stack: asset policy</h3>
             <p>The store accepts native BTC / ETH / SOL only — decentralized assets no company can
                freeze. Centralized stablecoins are banned from our payment flow, enforced by tests.</p>
-            <p class="muted"><em>Superseded 2026-12-16: stablecoin fallback added above. Native
+            <p class="muted"><em>Superseded 2026-12-16: stablecoin payments added above. Native
                BTC / ETH / SOL remain the primary rails; the automated watchers are still
                native-only.</em></p>
           </div>
@@ -183,18 +234,18 @@
     <div class="foot-cols">
       <div>
         <span class="brand">CiteSignal</span>
-        <p class="muted">AI visibility audits for agencies, plus crypto-native tools for solo operators. BTC / ETH / SOL first · stablecoin fallback · no card processors.</p>
+        <p class="muted">AI visibility audits for agencies, plus crypto-native tools for solo operators. BTC / ETH / SOL first · stablecoin payments accepted · no card processors.</p>
       </div>
       <nav class="footnav" aria-label="Site"><a href="index.html#tools">Tools</a><a href="crypto-guide.html">Crypto guide</a><a href="changelog.html">Changelog</a><a href="status.html">Order status</a></nav>
       <div>
         <span class="muted">Support: <a href="mailto:vedansh.desk@gmail.com">vedansh.desk@gmail.com</a></span><br>
-        <span class="muted">crypto-only: BTC / ETH / SOL first · stablecoin fallback · built by CiteSignal</span>
+        <span class="muted">crypto-only: BTC / ETH / SOL first · stablecoins accepted · built by CiteSignal</span>
       </div>
     </div>
   </footer>
   </div>
   <script src="js/qr.js"></script>
-  <script src="js/store.js?v=18"></script>
+  <script src="js/store.js?v=20"></script>
   <script src="js/motion.js"></script>
   <!-- ANALYTICS-BEACON (optional Cloudflare Web Analytics — replace this comment with the JS beacon) -->
 <script data-goatcounter="https://xionmicrotools.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>

@@ -34,7 +34,7 @@ from .uris import build_payment_uri
 # Asset policy: decentralized, non-freezable assets only (native BTC/ETH/SOL).
 # No centralized stablecoins (USDT/USDC/...) — issuer-controlled tokens can be
 # frozen by a handful of keys and are deliberately unsupported here.
-VALID_CHAINS = ("eth", "sol", "btc")
+VALID_CHAINS = ("eth", "eth_base", "sol", "btc")
 
 
 def _default_site_dir() -> Path:
@@ -405,7 +405,8 @@ def write_catalog(*, cfg: dict | None = None, site_dir: str | Path | None = None
             "delivery_note": tool.get("delivery_note", ""),
         }
 
-    chain_id = get_path(cfg, "addresses.eth_chain_id", 8453)
+    eth_name = get_path(cfg, "addresses.eth_chain_name", "Ethereum")
+    eth_base_name = get_path(cfg, "addresses.eth_base_chain_name", "Base")
     catalog = {
         "store": {
             "name": get_path(cfg, "store.name", "CiteSignal"),
@@ -415,10 +416,18 @@ def write_catalog(*, cfg: dict | None = None, site_dir: str | Path | None = None
         },
         "chains": {
             "eth": {
-                "label": f"ETH ({get_path(cfg, 'addresses.eth_chain_name', 'Base')})",
+                "label": f"ETH ({eth_name})",
                 "address": get_path(cfg, "addresses.eth"),
-                "chain_id": chain_id,
-                "chain_name": get_path(cfg, "addresses.eth_chain_name", "Base"),
+                "chain_id": get_path(cfg, "addresses.eth_chain_id", 1),
+                "chain_name": eth_name,
+                "decimals": 18,
+                "asset_policy": "native ETH only — no tokens",
+            },
+            "eth_base": {
+                "label": f"ETH ({eth_base_name})",
+                "address": get_path(cfg, "addresses.eth_base") or get_path(cfg, "addresses.eth"),
+                "chain_id": get_path(cfg, "addresses.eth_base_chain_id", 8453),
+                "chain_name": eth_base_name,
                 "decimals": 18,
                 "asset_policy": "native ETH only — no tokens",
             },

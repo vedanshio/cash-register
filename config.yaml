@@ -1,13 +1,15 @@
 # ============================================================================
 # CiteSignal — configuration
 # ----------------------------------------------------------------------------
-# Receiving addresses are configured (BTC / SOL / native-ETH-on-Base).
+# Receiving addresses are configured (BTC / SOL / native ETH on Ethereum mainnet + Base).
 # Remaining human steps: see LAUNCH_CHECKLIST.md.
 #
-# ASSET POLICY: this store accepts ONLY decentralized, non-freezable assets —
-# native BTC, native ETH (on an L2), native SOL. Centralized stablecoins
-# (USDT, USDC, and any issuer-controlled token) are banned from OUR payment
-# flow: a handful of issuer/multisig keys can freeze them.
+# ASSET POLICY: native BTC, native ETH (Ethereum mainnet + Base L2) and native
+# SOL are the primary rails and the only assets our automated payment watchers
+# handle. Centralized stablecoins (USDT, USDC, USDG) are accepted ONLY as a
+# manual, site-level fallback (site/data/stablecoins.json) for buyers who
+# cannot pay native assets; they are confirmed by hand and swapped to
+# BTC / ETH / SOL immediately on receipt. No stablecoin path exists here.
 #
 # The file is parsed by payments/config.py, a tiny YAML-subset parser.
 # Keep the format exactly as shown: `key: value`, 2-space indents for
@@ -26,9 +28,12 @@ store:
 addresses:
   btc: "bc1qrqsg3jfedsljtnuhp5vw4cpgmxj6myvfd7ryhp"
   sol: "9kAAxiK2jc2DgZojDhkkQ7dQhTVbyyWQThMXLecaLtGt"
-  eth: "0x45DF2a94A66B948CFd167EE60d3cA682ba61d575"   # native ETH, Base L2
-  eth_chain_id: 8453                   # 8453 = Base (native ETH transfers)
-  eth_chain_name: "Base"
+  eth: "0x45DF2a94A66B948CFd167EE60d3cA682ba61d575"   # native ETH, Ethereum mainnet
+  eth_chain_id: 1                      # 1 = Ethereum mainnet (native ETH transfers)
+  eth_chain_name: "Ethereum"
+  eth_base: "0x45DF2a94A66B948CFd167EE60d3cA682ba61d575"   # same EVM address, Base L2
+  eth_base_chain_id: 8453              # 8453 = Base (native ETH transfers)
+  eth_base_chain_name: "Base"
   eth_decimals: 18
 
 # ---------------------------------------------------------------------------
@@ -56,7 +61,9 @@ watchers:
   lookback_hours: 72          # how far back to scan for the payment
   btc_api: "https://mempool.space"
   sol_rpc: "https://api.mainnet-beta.solana.com"
-  eth_api: "https://api.etherscan.io/v2/api"   # multichain Etherscan v2 (Base via chainid)
+  eth_api: "https://api.etherscan.io/v2/api"   # multichain Etherscan v2 (Ethereum chainid 1 / Base 8453)
+  eth_blockscout: "https://eth.blockscout.com"        # keyless mainnet fallback
+  eth_base_blockscout: "https://base.blockscout.com"  # keyless Base fallback
 
 # ---------------------------------------------------------------------------
 # Delivery. One-time download links point at YOUR GitHub Releases (free).
@@ -73,7 +80,7 @@ tools:
     name: "Crypto Invoice Generator"
     blurb: "Professional printable invoices with a BTC/ETH/SOL address + QR for the payer. 100% client-side."
     price_usd: 19
-    chains: [eth, sol, btc]
+    chains: [eth, eth_base, sol, btc]
     default_chain: eth
     release_file: "crypto-invoice-generator-v1.1.1.zip"
     landing: "/tools/crypto-invoice-generator/"
@@ -82,7 +89,7 @@ tools:
     name: "Cron Ping Monitor"
     blurb: "A tiny cron-friendly uptime pinger with a static status page you can host anywhere for $0."
     price_usd: 9
-    chains: [eth, sol, btc]
+    chains: [eth, eth_base, sol, btc]
     default_chain: eth
     release_file: "cron-ping-monitor-v1.0.1.zip"
     landing: "/tools/cron-ping-monitor/"
@@ -91,7 +98,7 @@ tools:
     name: "Telegram Broadcast & Scheduler Bot"
     blurb: "Broadcast to your Telegram list and schedule posts with the raw Bot API — no framework, one file."
     price_usd: 15
-    chains: [eth, sol, btc]
+    chains: [eth, eth_base, sol, btc]
     default_chain: eth
     release_file: "telegram-broadcaster-v1.0.1.zip"
     landing: "/tools/telegram-broadcaster/"
@@ -100,7 +107,7 @@ tools:
     name: "Citation Monitor — Weekly Digest"
     blurb: "Every week an agent asks AI engines 36 real buyer questions about your category and emails you: where you're cited, where competitors win, and the 3 changes that flip it."
     price_usd: 19
-    chains: [eth, sol, btc]
+    chains: [eth, eth_base, sol, btc]
     default_chain: eth
     delivery: email
     billing: monthly
@@ -112,7 +119,7 @@ tools:
     name: "Citation Monitor — Agency (3 brands)"
     blurb: "The weekly AI-visibility digest for a whole client roster: 3 brands tracked in parallel, per-brand sections in one Monday report."
     price_usd: 39
-    chains: [eth, sol, btc]
+    chains: [eth, eth_base, sol, btc]
     default_chain: eth
     delivery: email
     billing: monthly
@@ -124,7 +131,7 @@ tools:
     name: "MCP Private Report — Config-Aware"
     blurb: "A private, config-aware run of your MCP server: install → handshake → tools/list → one read-only call, with timings, the exact captured error, the tool list, stderr tail, and three ranked fixes — emailed in 2 business days."
     price_usd: 19
-    chains: [eth, sol, btc]
+    chains: [eth, eth_base, sol, btc]
     default_chain: eth
     delivery: email
     billing: one-off
@@ -136,7 +143,7 @@ tools:
     name: "AI Visibility Audit — One-Time (36 questions)"
     blurb: "A one-time 36-question AI visibility audit across two engines: exact answers, competitor gaps, quoted answers, and three ranked fixes — emailed as a self-contained HTML report in 3 business days."
     price_usd: 49
-    chains: [eth, sol, btc]
+    chains: [eth, eth_base, sol, btc]
     default_chain: eth
     delivery: email
     billing: one-off
@@ -148,7 +155,7 @@ tools:
     name: "White-Label AI Visibility Audit — One Brand"
     blurb: "Agency-branded 36-question audit: real buyer questions, share of voice against competitors, the exact answers AI gives, and three ranked fixes — a client-ready report emailed in 48 hours with your logo."
     price_usd: 149
-    chains: [eth, sol, btc]
+    chains: [eth, eth_base, sol, btc]
     default_chain: eth
     delivery: email
     billing: one-off
@@ -160,7 +167,7 @@ tools:
     name: "White-Label AI Visibility Audit — 3 Brands"
     blurb: "Three white-label audits for one agency at $83 per brand: the same 36-question method and client-ready report for each brand, delivered by email within 5 business days."
     price_usd: 249
-    chains: [eth, sol, btc]
+    chains: [eth, eth_base, sol, btc]
     default_chain: eth
     delivery: email
     billing: one-off

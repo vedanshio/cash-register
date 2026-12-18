@@ -16,7 +16,8 @@ from decimal import Decimal, ROUND_HALF_UP
 from . import fx
 from .config import get_path
 
-DECIMALS = {"eth": 18, "btc": 8, "sol": 9}
+ETH_CHAINS = ("eth", "eth_base")
+DECIMALS = {"eth": 18, "eth_base": 18, "btc": 8, "sol": 9}
 
 # 0.00001 ETH — the clean step for base amounts AND per-order noise.
 ETH_STEP_WEI = 10 ** 13
@@ -28,7 +29,7 @@ def compute_amount(cfg: dict, chain: str, price_usd: float, seq: int) -> dict:
     if price <= 0:
         raise ValueError("price_usd must be positive")
 
-    if chain == "eth":
+    if chain in ETH_CHAINS:
         rate = Decimal(str(fx.rates(cfg)["usd_eth"]))
         step = Decimal(ETH_STEP_WEI)
         wei_total = Decimal(10) ** 18
@@ -57,7 +58,7 @@ def compute_amount(cfg: dict, chain: str, price_usd: float, seq: int) -> dict:
 
 def display_for(cfg: dict, chain: str, raw: int) -> float:
     """Exact display amount for a given raw unit amount (post-bump)."""
-    if chain == "eth":
+    if chain in ETH_CHAINS:
         d = (Decimal(raw) / (Decimal(10) ** 18)).quantize(
             Decimal("0.00001"), rounding=ROUND_HALF_UP)
         return float(d)
@@ -70,24 +71,29 @@ def display_for(cfg: dict, chain: str, raw: int) -> float:
 
 def bump_step(cfg: dict, chain: str) -> int:
     """Smallest raw-unit increment that keeps the amount pay-exact."""
-    if chain == "eth":
+    if chain in ETH_CHAINS:
         return ETH_STEP_WEI
     return 1  # BTC sats / SOL lamports
 
 
 def chain_name(cfg: dict, chain: str) -> str:
     if chain == "eth":
-        return str(get_path(cfg, "addresses.eth_chain_name", "Base"))
+        return str(get_path(cfg, "addresses.eth_chain_name", "Ethereum"))
+    if chain == "eth_base":
+        return str(get_path(cfg, "addresses.eth_base_chain_name", "Base"))
     return {"btc": "Bitcoin", "sol": "Solana"}.get(chain, chain)
 
 
 def currency_for(chain: str) -> str:
-    return {"eth": "ETH", "btc": "BTC", "sol": "SOL"}[chain]
+    return {"eth": "ETH", "eth_base": "ETH", "btc": "BTC", "sol": "SOL"}[chain]
 
 
 def address_for(cfg: dict, chain: str) -> str:
-    key = {"eth": "addresses.eth", "btc": "addresses.btc", "sol": "addresses.sol"}[chain]
+    key = {"eth": "addresses.eth", "eth_base": "addresses.eth_base",
+           "btc": "addresses.btc", "sol": "addresses.sol"}[chain]
     addr = get_path(cfg, key)
+    if chain == "eth_base" and not addr:
+        addr = get_path(cfg, "addresses.eth")
     if not addr or "PLACEHOLDER" in str(addr).upper():
         # Still returns the placeholder: the module must work in demo mode.
         pass

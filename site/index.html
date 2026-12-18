@@ -19,7 +19,7 @@
   <meta name="twitter:description" content="White-label AI-visibility audits for agencies: 36 buyer questions, a competitor table, and three ranked fixes in 48 hours. Plus crypto-paid tools. BTC, ETH, SOL.">
   <meta name="twitter:image" content="https://vedanshio.github.io/cash-register/og/home.png">
   <meta name="description" content="White-label AI-visibility audits for agencies: 36 buyer questions, a competitor table, and three ranked fixes in 48 hours. Plus crypto-paid tools. BTC, ETH, SOL.">
-  <link rel="stylesheet" href="css/style.css?v=13">
+  <link rel="stylesheet" href="css/style.css?v=15">
   <style>
     /* Coin float inlined deliberately: guarantees the motion ships with the
        HTML and can never be outrun by a stale cached stylesheet. Self-contained
@@ -180,8 +180,8 @@
       <p class="eyebrow">Checkout</p>
       <h2>How buying works</h2>
       <ol class="steps">
-        <li><strong>Pick a tool and a network</strong> — ETH on Base or SOL (sub-cent fees), or BTC.</li>
-        <li><strong>Send the exact amount</strong> shown at checkout. Your order id doubles as the memo.</li>
+        <li><strong>Pick a tool and a payment option</strong> — ETH on Ethereum mainnet, ETH on Base, SOL, or BTC. Step-by-step instructions appear for every option at checkout.</li>
+        <li><strong>Send the exact amount</strong> shown at checkout, on the network shown — don't round it; the extra decimal digits match your order. Paste your order id in the memo / note field if your wallet has one.</li>
         <li><strong>Report your payment</strong> (one click — email with everything prefilled).</li>
         <li><strong>Get your files or delivery details</strong> on the order-status page once the payment is confirmed.</li>
       </ol>
@@ -195,12 +195,14 @@
       <p class="eyebrow">Support</p>
       <h2>FAQ</h2>
       <details>
-        <summary>Why crypto-only — and why no stablecoins?</summary>
+        <summary>Why crypto-first — and what about stablecoins?</summary>
         <p>The tools here are built for people who already live on-chain — crypto-native indie hackers
-           and freelancers. And we only accept <strong>BTC, ETH and SOL</strong>: decentralized assets
-           no company controls. Centralized stablecoins (USDT, USDC, …) can be frozen or blacklisted
-           by their issuers at any moment — a few multisig keys decide your money — so they never
-           touch our payment flow.</p>
+           and freelancers. <strong>BTC, ETH (Ethereum mainnet or Base) and SOL</strong> are the primary
+           rails: decentralized assets no company controls, and the only ones our automated watchers
+           handle. If you prefer a digital dollar, stablecoin payments are also accepted (USDC, USDT or USDG
+           on eight networks). Choose the option you hold on checkout, send the exact USD amount, and
+           email us the transaction ID — we confirm it by hand and swap it to BTC / ETH / SOL right away. No card
+           processors, no fiat rails, no KYC.</p>
       </details>
       <details>
         <summary>What exactly do I get after paying?</summary>
@@ -224,18 +226,18 @@
     <div class="foot-cols">
       <div>
         <span class="brand">CiteSignal</span>
-        <p class="muted">AI visibility audits for agencies, plus crypto-native tools for solo operators. BTC / ETH / SOL first · stablecoin fallback · no card processors.</p>
+        <p class="muted">AI visibility audits for agencies, plus crypto-native tools for solo operators. BTC / ETH / SOL first · stablecoin payments accepted · no card processors.</p>
       </div>
       <nav class="footnav" aria-label="Site"><a href="index.html#tools">Tools</a><a href="crypto-guide.html">Crypto guide</a><a href="changelog.html">Changelog</a><a href="status.html">Order status</a></nav>
       <div>
         <span class="muted">Support: <a href="mailto:vedansh.desk@gmail.com">vedansh.desk@gmail.com</a></span><br>
-        <span class="muted">crypto-only: BTC / ETH / SOL first · stablecoin fallback · built by CiteSignal</span>
+        <span class="muted">crypto-only: BTC / ETH / SOL first · stablecoins accepted · built by CiteSignal</span>
       </div>
     </div>
   </footer>
   </div>
   <script src="js/qr.js"></script>
-  <script src="js/store.js?v=18"></script>
+  <script src="js/store.js?v=20"></script>
   <script src="js/motion.js"></script>
   <!-- ANALYTICS-BEACON (optional Cloudflare Web Analytics — replace this comment with the JS beacon) -->
 <script data-goatcounter="https://xionmicrotools.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>

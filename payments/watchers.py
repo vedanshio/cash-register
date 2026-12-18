@@ -3,9 +3,10 @@
 Asset policy: the store accepts only decentralized, non-freezable assets.
 - BTC:  mempool.space REST (no key) — exact sats match (+ optional OP_RETURN memo)
 - SOL:  public Solana RPC — native SOL balance-delta match (+ memo program)
-- ETH:  Etherscan v2 multichain free tier — NATIVE ETH incoming transfers on
-        Base (chainid from config), exact wei match. Key via
-        ETHERSCAN_API_KEY env var; if absent the chain is skipped, never crashed.
+- ETH:  Blockscout v2 (keyless) + Etherscan v2 multichain free tier — NATIVE
+        ETH incoming transfers on Ethereum mainnet (chain 1) and Base (8453),
+        exact wei match. Blockscout is tried first; Etherscan needs
+        ETHERSCAN_API_KEY env var, otherwise the chain is skipped, never crashed.
 
 Matching strategy per order:
 1. amount: the exact raw amount (sats / lamports / wei) carries a
@@ -148,7 +149,7 @@ def watch_sol(order: dict, cfg: dict) -> dict:
 
 
 # ---------------------------------------------------------------------------
-# ETH (native, on Base) — Etherscan v2 multichain (free tier, key from env)
+# ETH (native, Ethereum mainnet + Base) — Blockscout v2, then Etherscan v2
 # ---------------------------------------------------------------------------
 def _iso_ts(s) -> int:
     """ISO8601 (Blockscout style) -> epoch seconds; 0 on failure."""
@@ -159,13 +160,28 @@ def _iso_ts(s) -> int:
         return 0
 
 
+def _eth_network(order: dict, cfg: dict) -> dict:
+    """Resolve the EVM network config for an order (mainnet eth / Base eth_base)."""
+    if order.get("chain") == "eth_base":
+        return {
+            "blockscout": get_path(cfg, "watchers.eth_base_blockscout",
+                                   "https://base.blockscout.com"),
+            "chain_id": get_path(cfg, "addresses.eth_base_chain_id", 8453),
+        }
+    return {
+        "blockscout": get_path(cfg, "watchers.eth_blockscout",
+                               "https://eth.blockscout.com"),
+        "chain_id": get_path(cfg, "addresses.eth_chain_id", 1),
+    }
+
+
 def _watch_eth_blockscout(order: dict, cfg: dict) -> dict | None:
-    """Blockscout v2 API — free, keyless (Base instance by default).
+    """Blockscout v2 API — free, keyless (Ethereum mainnet or Base by chain).
 
     Returns None only when the API is unreachable, so callers can fall back.
     """
-    base_url = get_path(cfg, "watchers.eth_blockscout",
-                        "https://base.blockscout.com").rstrip("/")
+    net = _eth_network(order, cfg)
+    base_url = str(net["blockscout"]).rstrip("/")
     addr = (order.get("address") or "").lower()
     raw_amount = int(order.get("raw_amount") or 0)   # exact wei
     created_ts = _order_created_ts(order)
@@ -207,7 +223,8 @@ def watch_eth(order: dict, cfg: dict) -> dict:
     """Match INCOMING NATIVE ETH transfers (normal txs, value in wei).
 
     Provider order: Blockscout (free, keyless) -> Etherscan v2 (needs
-    ETHERSCAN_API_KEY; free plans do NOT cover all L2 chains).
+    ETHERSCAN_API_KEY). The chain is resolved from the order: `eth` is
+    Ethereum mainnet (chain 1), `eth_base` is Base (chain 8453).
 
     No ERC-20 logic: the store only accepts the native asset. Exact-wei match
     against the order's noisy amount, bounded to the 12 most recent txs (the
@@ -223,7 +240,7 @@ def watch_eth(order: dict, cfg: dict) -> dict:
                             "ETHERSCAN_API_KEY — skipped (manual CSV "
                             "confirmations still work)")
     api = get_path(cfg, "watchers.eth_api", "https://api.etherscan.io/v2/api")
-    chain_id = get_path(cfg, "addresses.eth_chain_id", 8453)
+    chain_id = _eth_network(order, cfg)["chain_id"]
     addr = (order.get("address") or "").lower()
     raw_amount = int(order.get("raw_amount") or 0)   # exact wei
     created_ts = _order_created_ts(order)
@@ -269,7 +286,7 @@ def _memo_in_raw(obj, memo: str) -> bool:
         return False
 
 
-WATCHERS = {"btc": watch_btc, "sol": watch_sol, "eth": watch_eth}
+WATCHERS = {"btc": watch_btc, "sol": watch_sol, "eth": watch_eth, "eth_base": watch_eth}
 
 
 def run_watcher(order: dict, cfg: dict) -> dict | None:
@@ -298,6 +315,9 @@ def probe(cfg: dict) -> dict:
 
     out["eth_blockscout"] = bool(http_get_json(
         get_path(cfg, "watchers.eth_blockscout",
+                 "https://eth.blockscout.com") + "/api/v2/stats", timeout=6)[0])
+    out["eth_base_blockscout"] = bool(http_get_json(
+        get_path(cfg, "watchers.eth_base_blockscout",
                  "https://base.blockscout.com") + "/api/v2/stats", timeout=6)[0])
     out["eth_etherscan"] = bool(os.environ.get("ETHERSCAN_API_KEY", "").strip())
     return out

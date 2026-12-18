@@ -7,6 +7,25 @@ posts). No paid services anywhere.
 
 ---
 
+## 0. Before every deploy — copy + consistency check (~2 min)
+
+- [ ] Run `python3 tests/smoke_test.py` — it now guards copy quality too:
+      every checkout option has plain-English instructions, popular wallet names,
+      an exchange path, a support email, no unexplained jargon, and the
+      stablecoin section stays visible with a plain "stablecoin payments" label.
+- [ ] Run `python3 -m payments sync` after any config/price/address change, then
+      commit `site/data/` with the code — don't deploy one without the other.
+- [ ] Spot-check on the local server (`cd site && python3 -m http.server 8765`)
+      at desktop + mobile width and in both light and dark mode:
+      `/checkout.html?item=bundle`, one tool checkout page, `/crypto-guide.html`,
+      `/status.html`, `/changelog.html`.
+- [ ] If a new tool page or checkout was added, confirm its nav, footer,
+      cache-busters (`style.css?v=N`, `store.js?v=N`), payment-option wording and
+      chat/contact path match the other pages. The copy-quality test scans
+      every HTML page so a forgotten page fails the test instead of shipping.
+
+---
+
 ## 1. Put the repo on GitHub (~10 min)
 
 - [ ] Create a **private or public** GitHub repo, e.g. `cash-register`
@@ -38,9 +57,12 @@ Pick **one**:
 - [ ] Edit `config.yaml`:
       - `addresses.btc` — your BTC receive address (bech32/bc1 recommended)
       - `addresses.sol` — your Solana address
-      - `addresses.eth` — your receiving address for **native ETH on Base**
-        (use a wallet you control; verify the network is Base before sharing)
-      - `addresses.eth_chain_id` / `eth_chain_name` — keep `8453 / Base`
+      - `addresses.eth` — your receiving address for **native ETH on Ethereum
+        mainnet** (chain ID 1; use a wallet you control)
+      - `addresses.eth_chain_id` / `eth_chain_name` — keep `1 / Ethereum`
+      - `addresses.eth_base` — the same 0x address for **native ETH on Base**
+        (chain ID 8453); `eth_base_chain_id` / `eth_base_chain_name` = `8453 / Base`
+      - `addresses.eth_base` is optional: if omitted, apps fall back to `addresses.eth`
       - `store.contact_email` — where buyers send payment reports
         (Telegram is NOT used for buyer support: no buyer-facing Telegram)
 - [ ] Regenerate the public data (this is what the site actually serves):
@@ -55,7 +77,9 @@ Pick **one**:
 ## 4. Watcher cron + free Etherscan key (~15 min)
 
 - [ ] Get a **free Etherscan API key**: etherscan.io → sign up → API Keys
-      (free tier: 5 req/s — plenty). It powers the native-ETH-on-Base watcher.
+      (free tier: 5 req/s — plenty). It's the fallback watcher for native ETH on
+      both Ethereum mainnet (chain 1) and Base (chain 8453); keyless Blockscout
+      (`eth.blockscout.com` / `base.blockscout.com`) is tried first.
 - [ ] Add the cron (every 10 min: check payments, re-sync site data, push):
       ```bash
       crontab -e
@@ -76,11 +100,12 @@ Pick **one**:
       ```bash
       bash scripts/build_releases.sh
       ```
-      → `releases/crypto-invoice-generator-v1.1.0.zip`,
-         `releases/cron-ping-monitor-v1.0.0.zip`,
-         `releases/telegram-broadcaster-v1.0.0.zip`,
-         `releases/citation-monitor-weekly-digest-v1.0.0.zip`,
-         `releases/cash-register-bundle-v1.1.0.zip`
+      → `releases/crypto-invoice-generator-v1.1.1.zip`,
+         `releases/cron-ping-monitor-v1.0.1.zip`,
+         `releases/telegram-broadcaster-v1.0.1.zip`,
+         `releases/citation-monitor-weekly-digest-v1.0.1.zip`,
+         `releases/citation-monitor-agency-v1.0.1.zip`,
+         `releases/cash-register-bundle-v1.1.1.zip`
       (names are verified against `config.yaml` by the script).
 - [ ] GitHub → `cash-register-releases` → Draft new release per item:
       tag = zip filename minus `.zip` (e.g. tag `citation-monitor-weekly-digest-v1.0.0`
@@ -88,8 +113,9 @@ Pick **one**:
       links as `<releases_base>/<tag>/<file>`), attach the zip.
 - [ ] Put the repo owner/name into `config.yaml → delivery.releases_base`,
       run `python3 -m payments sync`, commit, push.
-- [ ] Test the whole loop **yourself**: pay **$1 worth of ETH on Base (or SOL
-      or BTC)** to yourself through your own checkout page → add the CSV row →
+- [ ] Test the whole loop **yourself**: pay **$1 worth of ETH on Ethereum
+      mainnet, ETH on Base, SOL or BTC** to yourself through your own checkout
+      page (and once via the stablecoin section if you hold USDC/USDT/USDG) → add the CSV row →
       `payments check --all` → `sync` → download page shows your file.
       With a funded watcher address this also exercises the auto-match path.
 

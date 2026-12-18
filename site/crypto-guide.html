@@ -8,7 +8,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="CiteSignal">
   <meta property="og:title" content="How crypto payment works — 4 steps — CiteSignal">
-  <meta property="og:description" content="Paying with crypto takes about 2 minutes: pick a chain, send the exact amount, wait for confirmation, download. No card, no account, works worldwide.">
+  <meta property="og:description" content="Paying with crypto takes about 2 minutes: pick how to pay, open the wallet where your crypto is stored, send the exact amount, and email us the transaction ID. Plain-English steps for ETH, SOL, BTC and stablecoins.">
   <meta property="og:url" content="https://vedanshio.github.io/cash-register/crypto-guide.html">
   <meta property="og:image" content="https://vedanshio.github.io/cash-register/og/home.png">
   <meta property="og:image:width" content="1200">
@@ -16,10 +16,10 @@
   <meta property="og:image:alt" content="How crypto payment works">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="How crypto payment works — 4 steps — CiteSignal">
-  <meta name="twitter:description" content="Paying with crypto takes about 2 minutes: pick a chain, send the exact amount, wait for confirmation, download. No card, no account, works worldwide.">
+  <meta name="twitter:description" content="Paying with crypto takes about 2 minutes: pick how to pay, open the wallet where your crypto is stored, send the exact amount, and email us the transaction ID. Plain-English steps for ETH, SOL, BTC and stablecoins.">
   <meta name="twitter:image" content="https://vedanshio.github.io/cash-register/og/home.png">
-  <meta name="description" content="Paying with crypto takes about 2 minutes: pick a chain, send the exact amount, wait for confirmation, download. No card, no account, works worldwide.">
-  <link rel="stylesheet" href="css/style.css?v=13">
+  <meta name="description" content="Paying with crypto takes about 2 minutes: pick how to pay, open the wallet where your crypto is stored, send the exact amount, and email us the transaction ID. Plain-English steps for ETH, SOL, BTC and stablecoins.">
+  <link rel="stylesheet" href="css/style.css?v=15">
   <script>(function(){try{var t=localStorage.getItem("cr.theme");if(!t)t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t);if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.setAttribute("data-reduced","1");}else{document.documentElement.classList.add("js");setTimeout(function(){document.documentElement.classList.add("reveal-fallback")},1200);}}catch(e){}})();</script>
   <link rel="preload" href="fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -66,38 +66,152 @@
 
     <section class="section reveal prose">
       <p class="eyebrow">Payment guide</p>
+      <h2>Paying with crypto, without the jargon</h2>
+      <p>You don't need to understand blockchain to buy here. If your crypto is already in a
+         wallet app or an exchange account, paying takes about two minutes.</p>
       <ol class="steps">
         <li>
-          <strong>Pick a chain at checkout.</strong>
-          <p>We accept <strong>ETH (Base)</strong>, <strong>SOL</strong> and <strong>BTC</strong>.
-             Any of them works — pick the one your wallet already holds. ETH on Base and SOL
-             have sub-cent network fees; BTC fees depend on network load.</p>
+          <strong>Pick a payment option at checkout.</strong>
+          <p>Choose <strong>ETH on Ethereum mainnet</strong>, <strong>ETH on Base</strong>,
+             <strong>SOL</strong> or <strong>BTC</strong> — whichever coin you already hold.
+             If you only have digital dollars, <strong>USDC, USDT or USDG</strong> are accepted too.</p>
+          <p>Not sure which to pick? Open the app where your crypto lives and see what you have.
+             The checkout shows the network for each option, so there's nothing to calculate.</p>
         </li>
         <li>
-          <strong>Send the EXACT amount shown.</strong>
-          <p>The checkout shows an exact amount like <code>0.01064 ETH</code> and a QR code your
-             wallet can scan. The tiny unique tail on the amount (and the memo — which is just
-             your order id, like <code>CR-K3M2XQ9F</code>) is how the payment is matched to your
-             order automatically. Scan the QR with your wallet, confirm, done — no memo typing
-             needed when you scan.</p>
-          <p class="hint" style="font-family:var(--mono)">Screenshot (text): wallet app → Scan QR →
-             shows "Send 0.01064 ETH to 0x45DF…d575 (Base)" → Confirm → ✓ sent</p>
+          <strong>Open the app where your crypto is stored.</strong>
+          <p>That can be a wallet app — such as <strong>MetaMask, Trust Wallet, Coinbase Wallet,
+             Phantom, Solflare, BlueWallet, Rabby, Electrum or Sparrow</strong> — a hardware wallet
+             like <strong>Ledger or Trezor</strong>, or an exchange account such as
+             <strong>Coinbase, Binance or Kraken</strong>.</p>
+          <p>On an exchange, use <strong>Withdraw / Send</strong> (not an internal transfer to
+             another user). On a computer, use the <strong>copy</strong> buttons. On a phone,
+             <strong>scan the QR code</strong> with your wallet — it fills in the address and
+             exact amount for you.</p>
         </li>
         <li>
-          <strong>Wait ≤ 10 minutes for auto-confirm.</strong>
-          <p>On-chain watchers (mempool.space / Solana RPC / Base explorers) match your
-             transaction automatically — usually within minutes, worst case ~10 minutes
-             after the network confirms it. You can also email
-             <a href="mailto:vedansh.desk@gmail.com">vedansh.desk@gmail.com</a> with your order id and
-             the txid to speed things up; the founder confirms manually as backup.</p>
+          <strong>Send the exact amount on the right network.</strong>
+          <p>The checkout shows an exact amount like <code>0.01064 ETH</code>, the network name,
+             and a QR code. <strong>Don't round the amount</strong> — the extra decimal digits are
+             your order's fingerprint, and that's how your payment gets matched to you.</p>
+          <p>Before you confirm, check that the <strong>network</strong> in your wallet matches the
+             one on checkout. ETH on Ethereum and ETH on Base share the same <code>0x</code>
+             address, so the network really matters. Keep a little extra coin in the wallet for
+             the network fee — it's paid on top, not taken from the amount.</p>
         </li>
         <li>
-          <strong>Download unlocks.</strong>
-          <p>Refresh <a href="status.html">status.html?order=YOUR-ORDER-ID</a> — when the status
-             turns <strong>paid</strong>, the download link unlocks on the same page. Save your
-             order id; it's your receipt and your re-download key.</p>
+          <strong>Email us the transaction ID — then get your files.</strong>
+          <p>After sending, open your wallet's activity and copy the <strong>transaction ID</strong>
+             (txid — your payment receipt). Click <strong>Email payment details</strong> on checkout:
+             it opens a pre-filled email; paste the ID and send.</p>
+          <p>We check payments automatically and by hand. When your order unlocks, downloads appear
+             on your <a href="status.html">status page</a>, and services are delivered by email.
+             Stuck on any step? Email <a href="mailto:vedansh.desk@gmail.com">vedansh.desk@gmail.com</a>
+             with your order id — a real person will walk you through it.</p>
         </li>
       </ol>
+    </section>
+
+    <section class="section reveal prose">
+      <p class="eyebrow">Step by step</p>
+      <h2>How to pay with each option</h2>
+      <p>These are the same plain-English steps shown at checkout for whichever option you select.
+         Pick the one you're using.</p>
+
+      <div class="instructions">
+        <h4>ETH on Ethereum mainnet — step by step</h4>
+        <p class="paylead">New to crypto? You only need the app where your ETH already is. These five steps cover the rest.</p>
+        <ol class="paysteps">
+          <li>Open the app where your ETH is stored — a wallet such as <strong>MetaMask, Trust Wallet, Coinbase Wallet, Rabby</strong>, or a hardware wallet like <strong>Ledger or Trezor</strong>. Using an exchange (Coinbase, Binance, Kraken…)? Choose <strong>Withdraw / Send</strong>, pick <strong>ETH on Ethereum</strong>, and paste the address at checkout.</li>
+          <li>Choose the <strong>Ethereum mainnet</strong> network (chain ID 1 — the network's number; some wallets just call it “Ethereum”). Don't use Base or another network, even if your wallet shows the same 0x address there.</li>
+          <li>Send <strong>exactly the ETH amount shown at checkout</strong> to the receiving address. Tap <strong>copy</strong> or scan the QR with your phone wallet — it fills in the network, address and exact amount. Keep a little extra ETH for the network fee; the fee is paid on top, not taken from the amount.</li>
+          <li>If your wallet shows a <strong>memo / note</strong> field, paste your order id (it's on checkout, like <code>CR-K3M2XQ9F</code>). No memo field? That's fine — the exact amount is enough. Please don't round the amount: the extra decimal digits identify your order.</li>
+          <li>After sending, open your wallet's activity and copy the <strong>transaction ID</strong> (txid — your payment receipt). Then click <strong>Email payment details</strong> on checkout, paste it and send. We confirm automatically and by hand, usually within minutes.</li>
+        </ol>
+        <p class="payhelp">Not sure about a step? Email <a href="mailto:vedansh.desk@gmail.com">vedansh.desk@gmail.com</a> with your order id and what you're seeing — a real person will walk you through it.</p>
+      </div>
+
+      <div class="instructions">
+        <h4>ETH on Base — step by step</h4>
+        <p class="paylead">Base is a low-fee Ethereum network. You only need the app where your ETH already is — these five steps cover the rest.</p>
+        <ol class="paysteps">
+          <li>Open the app where your ETH is stored — a wallet such as <strong>MetaMask, Trust Wallet, Coinbase Wallet, Rabby</strong>, or a hardware wallet like <strong>Ledger or Trezor</strong>. Using an exchange? Choose <strong>Withdraw / Send</strong>, pick <strong>ETH on Base</strong> (sometimes called just “Base”), and paste the address at checkout. If your exchange doesn't list Base, email us first.</li>
+          <li>Choose the <strong>Base</strong> network (chain ID 8453 — Base's network number). Don't use Ethereum mainnet or another network, even though the same 0x address can appear there.</li>
+          <li>Send <strong>exactly the ETH amount shown at checkout</strong> to the receiving address. Tap <strong>copy</strong> or scan the QR with your phone wallet — it fills in the network, address and exact amount. Keep a little ETH for the fee; Base fees are usually a few cents.</li>
+          <li>If your wallet shows a <strong>memo / note</strong> field, paste your order id. No memo field? That's fine — the exact amount is enough. Please don't round the amount: the extra decimal digits identify your order.</li>
+          <li>After sending, open your wallet's activity and copy the <strong>transaction ID</strong> (txid). Then click <strong>Email payment details</strong> on checkout, paste it and send. We confirm automatically and by hand, usually within minutes.</li>
+        </ol>
+        <p class="payhelp">Not sure about a step? Email <a href="mailto:vedansh.desk@gmail.com">vedansh.desk@gmail.com</a> with your order id and what you're seeing — a real person will walk you through it.</p>
+      </div>
+
+      <div class="instructions">
+        <h4>SOL on Solana — step by step</h4>
+        <p class="paylead">New to crypto? You only need the app where your SOL already is. These five steps cover the rest.</p>
+        <ol class="paysteps">
+          <li>Open the app where your SOL is stored — a wallet such as <strong>Phantom, Solflare, Backpack, Trust Wallet</strong>, or a hardware wallet. Using an exchange (Coinbase, Binance, Kraken…)? Choose <strong>Withdraw / Send</strong>, pick <strong>SOL on Solana</strong>, and paste the address at checkout.</li>
+          <li>Send <strong>exactly the SOL amount shown at checkout</strong> to the receiving address. Tap <strong>copy</strong> or scan the QR with your phone wallet (Phantom and Solflare both scan) — it fills in the address, amount and your order id. Keep a little SOL for the network fee; it's usually a fraction of a cent.</li>
+          <li>If your wallet shows a <strong>memo / note</strong> field, paste your order id. If it doesn't, the exact amount is enough. Please don't round the amount — the exact number identifies your order.</li>
+          <li>After sending, copy the <strong>transaction signature</strong> (txid) from your wallet's activity — it's your payment receipt.</li>
+          <li>Click <strong>Email payment details</strong> on checkout, paste it and send. We confirm automatically and by hand, usually within minutes.</li>
+        </ol>
+        <p class="payhelp">Not sure about a step? Email <a href="mailto:vedansh.desk@gmail.com">vedansh.desk@gmail.com</a> with your order id and what you're seeing — a real person will walk you through it.</p>
+      </div>
+
+      <div class="instructions">
+        <h4>BTC on Bitcoin — step by step</h4>
+        <p class="paylead">New to crypto? You only need the app where your BTC already is. These five steps cover the rest.</p>
+        <ol class="paysteps">
+          <li>Open the app where your BTC is stored — a wallet such as <strong>Trust Wallet, BlueWallet, Coinbase Wallet, Electrum, Sparrow</strong>, Bitcoin Core, or a hardware wallet like <strong>Ledger or Trezor</strong>. Using an exchange? Choose <strong>Withdraw / Send</strong>, pick <strong>Bitcoin (on-chain)</strong>, and paste the address at checkout. Use on-chain Bitcoin only — not Lightning, and not an exchange internal transfer.</li>
+          <li>Send <strong>exactly the BTC amount shown at checkout</strong> to the receiving address. Tap <strong>copy</strong> or scan the QR — it fills in the address and exact amount. Keep a little extra BTC for the network fee; Bitcoin fees move with network traffic.</li>
+          <li>If your wallet has a <strong>note</strong> field, add your order id. Keep all 8 decimal places — don't round the amount, because the exact number identifies your order.</li>
+          <li>After sending, copy the <strong>transaction ID</strong> (txid) from your wallet — it's your payment receipt.</li>
+          <li>Click <strong>Email payment details</strong> on checkout, paste it and send. Bitcoin confirmations can take a few minutes to an hour depending on traffic; we check automatically and by hand after that.</li>
+        </ol>
+        <p class="payhelp">Not sure about a step? Email <a href="mailto:vedansh.desk@gmail.com">vedansh.desk@gmail.com</a> with your order id and what you're seeing — a real person will walk you through it.</p>
+      </div>
+
+      <div class="instructions">
+        <h4>Stablecoin payments (USDC / USDT / USDG) — step by step</h4>
+        <p class="paylead">A stablecoin is a digital dollar — 1 USDC, USDT or USDG is about $1. The checkout lists all eight stablecoin and network choices; pick the one you hold.</p>
+        <ol class="paysteps">
+          <li>Open the app where your stablecoin is stored. Popular choices: <strong>MetaMask, Trust Wallet, Coinbase Wallet, Rabby</strong> (Ethereum and Robinhood Chain), <strong>Phantom, Solflare</strong> (Solana), or the wallet recommended by Arc or Robinhood Chain. If your wallet doesn't list the network yet, add it from the network's official instructions — or email us and we'll help. Using an exchange? Choose <strong>Withdraw / Send</strong>, pick the network shown at checkout and paste the address. If your exchange doesn't list that network, email us first.</li>
+          <li>Choose the <strong>network</strong> and the <strong>token</strong> in your wallet. Before confirming, compare the <strong>official token ID</strong> shown at checkout with the one in your wallet. That long code is the token's official ID — it's how you know you're sending the real USDC, USDT or USDG, not a look-alike coin.</li>
+          <li>Send <strong>exactly the USD amount shown at checkout</strong> to the receiving address. Tap <strong>copy</strong> or scan the QR — it fills in the receiving address; then pick the token and network in your wallet. Keep a little of the network's fee coin if your wallet asks for one; the fee is extra, not taken from the amount.</li>
+          <li>Send only that token on that network — a different network or token can be hard to recover. If your wallet has a <strong>memo / note</strong> field, paste your order id; if it doesn't, the exact amount plus the transaction ID is enough. Please don't round the amount.</li>
+          <li>After sending, copy the <strong>transaction ID</strong> (txid / hash) from your wallet, click <strong>Email stablecoin payment details</strong> on checkout — the email opens with your order id, network, token and amount already filled in — paste the ID and send. We confirm stablecoin payments by hand (usually within a few hours), unlock your order, and swap the stablecoins to BTC / ETH / SOL right away.</li>
+        </ol>
+        <p class="payhelp">Not sure about a step? Email <a href="mailto:vedansh.desk@gmail.com">vedansh.desk@gmail.com</a> with your order id and what you're seeing — a real person will walk you through it.</p>
+      </div>
+    </section>
+
+    <section class="section reveal prose" id="words">
+      <p class="eyebrow">Plain English</p>
+      <h2>Crypto words, explained</h2>
+      <p>You don't need these words to pay, but here's what they mean if you see them at checkout or in your wallet.</p>
+      <dl class="glossary">
+        <dt>Wallet</dt>
+        <dd>The app where your crypto is stored — for example MetaMask, Trust Wallet, Coinbase Wallet, Phantom, Solflare or a hardware wallet like Ledger. You control it with your own password and recovery phrase. An exchange account (Coinbase, Binance, Kraken) also holds crypto; you send from it using <strong>Withdraw / Send</strong>.</dd>
+        <dt>Network (or chain)</dt>
+        <dd>The rail your payment travels on — Ethereum, Base, Solana or Bitcoin. The same address can exist on more than one network, so pick the network shown at checkout. Sending on a different network is like sending to the wrong bank branch.</dd>
+        <dt>Address</dt>
+        <dd>The long code that tells your wallet where to send the payment — like an account number. Use the <strong>copy</strong> button or scan the QR so you don't type it by hand.</dd>
+        <dt>QR code</dt>
+        <dd>The square code on checkout. Scan it with your phone wallet or camera, and it fills in the receiving address and exact amount for you.</dd>
+        <dt>Exact amount</dt>
+        <dd>The number shown at checkout, including all its decimal places. The tiny extra digits are unique to your order, so don't round them — that's what lets us match your payment to you.</dd>
+        <dt>Memo / note</dt>
+        <dd>A short reference some wallets let you attach to a payment. Here it's just your order id. If your wallet doesn't offer a memo field, don't worry — the exact amount is enough.</dd>
+        <dt>Transaction ID (txid)</dt>
+        <dd>Your payment receipt — a long code in your wallet's activity after sending. Copy it into the <strong>Email payment details</strong> button on checkout.</dd>
+        <dt>Network fee</dt>
+        <dd>A small extra amount paid to the network to process the transfer. Keep a little extra ETH, SOL or BTC in your wallet for it; it's paid on top, not taken from the amount you send. Fees on Base and Solana are usually a few cents or less; Ethereum and Bitcoin fees move with traffic.</dd>
+        <dt>Stablecoin</dt>
+        <dd>A digital dollar — USDC, USDT or USDG, where 1 coin is about $1. These are accepted here too; they're confirmed by hand and swapped to BTC / ETH / SOL right away.</dd>
+        <dt>Wei, lamports, sats</dt>
+        <dd>The smallest units of ETH, SOL and BTC — like cents to a dollar. You never need to type them: the checkout shows the exact amount for you, and the QR handles the rest.</dd>
+      </dl>
+      <p class="hint">Still unsure? Email <a href="mailto:vedansh.desk@gmail.com">vedansh.desk@gmail.com</a>
+         with your order id and tell us where you're stuck. We'd much rather answer a question than have you guess.</p>
     </section>
 
     <section class="section reveal prose">
@@ -123,18 +237,18 @@
     <div class="foot-cols">
       <div>
         <span class="brand">CiteSignal</span>
-        <p class="muted">AI visibility audits for agencies, plus crypto-native tools for solo operators. BTC / ETH / SOL first · stablecoin fallback · no card processors.</p>
+        <p class="muted">AI visibility audits for agencies, plus crypto-native tools for solo operators. BTC / ETH / SOL first · stablecoin payments accepted · no card processors.</p>
       </div>
       <nav class="footnav" aria-label="Site"><a href="index.html#tools">Tools</a><a href="crypto-guide.html">Crypto guide</a><a href="changelog.html">Changelog</a><a href="status.html">Order status</a></nav>
       <div>
         <span class="muted">Support: <a href="mailto:vedansh.desk@gmail.com">vedansh.desk@gmail.com</a></span><br>
-        <span class="muted">crypto-only: BTC / ETH / SOL first · stablecoin fallback · built by CiteSignal</span>
+        <span class="muted">crypto-only: BTC / ETH / SOL first · stablecoins accepted · built by CiteSignal</span>
       </div>
     </div>
   </footer>
   </div>
   <script src="js/qr.js"></script>
-  <script src="js/store.js?v=18"></script>
+  <script src="js/store.js?v=20"></script>
   <script src="js/motion.js"></script>
   <!-- ANALYTICS-BEACON (optional Cloudflare Web Analytics — replace this comment with the JS beacon) -->
 <script data-goatcounter="https://xionmicrotools.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
