@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-17T20:39:44Z
+# Ops digest — 2026-12-18T00:48:53Z
 
 ## Money status
 
@@ -41,7 +41,29 @@
 
 ## Outreach queue — MCP leads
 
-No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
+### 1. [mksglu/context-mode #1556: ctx_doctor gemini: D3 host config FAIL](https://github.com/mksglu/context-mode/issues/1556) — 9.5/10
+- mksglu/context-mode · 34,118 stars · our test stage: handshake
+- Why: Exact fit for MCP server testing and audit capability.
+- Draft comment: Hey! Spotted your Gemini host config FAIL on context-mode. I can run an automated MCP audit to fix your entry hooks instantly.
+- Open: https://github.com/mksglu/context-mode/issues/1556
+
+### 2. [ruvnet/ruflo #5430: JsonMemoryBackend.stats() includes expired entries in counts and namespaces](https://github.com/ruvnet/ruflo/issues/5430) — 9.0/10
+- ruvnet/ruflo · 81,754 stars · our test stage: handshake
+- Why: Direct MCP memory stats bug fix, perfect match for Node/TypeScript skill set.
+- Draft comment: I can fix the JsonMemoryBackend stats counting logic to correctly filter expired entries. Let's audit your MCP server setup.
+- Open: https://github.com/ruvnet/ruflo/issues/5430
+
+### 3. [ruvnet/ruflo #5427: JsonMemoryBackend compositeKey collides when namespace or key contains '::'](https://github.com/ruvnet/ruflo/issues/5427) — 9.0/10
+- ruvnet/ruflo · 81,754 stars · our test stage: handshake
+- Why: Clear TypeScript MCP bug regarding compositeKey collisions in memory backend.
+- Draft comment: I can patch this compositeKey collision issue using proper JSON serialization like memory-key.ts. Want an MCP audit?
+- Open: https://github.com/ruvnet/ruflo/issues/5427
+
+### 4. [mksglu/context-mode #1557: setup FAIL: opencode (5d828cb4d20a)](https://github.com/mksglu/context-mode/issues/1557) — 7.6/10
+- mksglu/context-mode · 34,118 stars · our test stage: handshake
+- Why: Recent setup issue in a repo we already tested
+- Draft comment: Our zero-config harness also failed on this server (our run: handshake stage). Public result: https://vedanshio.github.io/mcp-health/server/mksglu-context-mode.html — I can share the run log or exact repro command if that helps narrow it down.
+- Open: https://github.com/mksglu/context-mode/issues/1557
 
 ## Scanned
 
@@ -49,7 +71,7 @@ No lead scored 5+/10 this run. Automated setup reports are not buyers; do not ch
 - CryptoJobs: 1
 - GitHub bounties: 10
 - HN hiring: 0
-- MCP leads: 0
+- MCP leads: 6
 
 ## Human-only
 
