@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16",
-  "policy": "Fallback only. Native BTC, ETH and SOL are the primary rails. Stablecoins are accepted only when a buyer cannot pay those, and are swapped to BTC/ETH/SOL immediately on receipt.",
+  "updated_at": "2026-12-18",
+  "policy": "Alternative payment option. Native BTC, ETH and SOL are the primary rails. Stablecoins are accepted for buyers who prefer a digital dollar, and are swapped to BTC / ETH / SOL immediately on receipt.",
   "coins": [
     {
       "id": "usdc-arc",
@@ -9,9 +9,9 @@
       "label": "USDC on Arc",
       "address": "0x45DF2a94A66B948CFd167EE60d3cA682ba61d575",
       "contract": "0x3600000000000000000000000000000000000000",
-      "contract_label": "USDC system contract",
+      "contract_label": "Official token ID",
       "decimals": 6,
-      "note": "Arc mainnet. USDC is the native asset on Arc; send only USDC on Arc."
+      "note": "Arc network. USDC is the native dollar coin on Arc — send only USDC on Arc."
     },
     {
       "id": "usdc-ethereum",
@@ -20,9 +20,9 @@
       "label": "USDC on Ethereum",
       "address": "0x45DF2a94A66B948CFd167EE60d3cA682ba61d575",
       "contract": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
-      "contract_label": "Token contract",
+      "contract_label": "Official token ID",
       "decimals": 6,
-      "note": "Ethereum mainnet ERC-20; send only USDC on Ethereum."
+      "note": "Ethereum network. Send only USDC on Ethereum (not on another network)."
     },
     {
       "id": "usdc-solana",
@@ -31,9 +31,9 @@
       "label": "USDC on Solana",
       "address": "9kAAxiK2jc2DgZojDhkkQ7dQhTVbyyWQThMXLecaLtGt",
       "contract": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-      "contract_label": "Token mint",
+      "contract_label": "Official token ID",
       "decimals": 6,
-      "note": "Solana SPL; your wallet may create the token account on the first send."
+      "note": "Solana network. Your wallet may set up a token account on the first send — that is normal."
     },
     {
       "id": "usdt-solana",
@@ -42,9 +42,9 @@
       "label": "USDT on Solana",
       "address": "9kAAxiK2jc2DgZojDhkkQ7dQhTVbyyWQThMXLecaLtGt",
       "contract": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
-      "contract_label": "Token mint",
+      "contract_label": "Official token ID",
       "decimals": 6,
-      "note": "Solana SPL; your wallet may create the token account on the first send."
+      "note": "Solana network. Your wallet may set up a token account on the first send — that is normal."
     },
     {
       "id": "usdt-ethereum",
@@ -53,9 +53,9 @@
       "label": "USDT on Ethereum",
       "address": "0x45DF2a94A66B948CFd167EE60d3cA682ba61d575",
       "contract": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
-      "contract_label": "Token contract",
+      "contract_label": "Official token ID",
       "decimals": 6,
-      "note": "Ethereum mainnet ERC-20; send only USDT on Ethereum."
+      "note": "Ethereum network. Send only USDT on Ethereum (not on another network)."
     },
     {
       "id": "usdg-robinhood",
@@ -64,9 +64,9 @@
       "label": "USDG on Robinhood Chain",
       "address": "0x45DF2a94A66B948CFd167EE60d3cA682ba61d575",
       "contract": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
-      "contract_label": "Token contract",
+      "contract_label": "Official token ID",
       "decimals": 6,
-      "note": "Robinhood Chain; add the network to your wallet before sending. Send only USDG."
+      "note": "Robinhood Chain. You may need to add this network to your wallet first — the official docs show how. Send only USDG."
     },
     {
       "id": "usdg-solana",
@@ -75,9 +75,9 @@
       "label": "USDG on Solana",
       "address": "9kAAxiK2jc2DgZojDhkkQ7dQhTVbyyWQThMXLecaLtGt",
       "contract": "2u1tszSeqZ3qBWF3uNGPFc8TzMk2tdiwknnRMWGWjGWH",
-      "contract_label": "Token mint",
+      "contract_label": "Official token ID",
       "decimals": 6,
-      "note": "Solana SPL; your wallet may create the token account on the first send."
+      "note": "Solana network. Your wallet may set up a token account on the first send — that is normal."
     },
     {
       "id": "usdg-ethereum",
@@ -86,9 +86,9 @@
       "label": "USDG on Ethereum",
       "address": "0x45DF2a94A66B948CFd167EE60d3cA682ba61d575",
       "contract": "0xe343167631d89b6ffc58b88d6b7fb0228795491d",
-      "contract_label": "Token contract",
+      "contract_label": "Official token ID",
       "decimals": 6,
-      "note": "Ethereum mainnet ERC-20; send only USDG on Ethereum."
+      "note": "Ethereum network. Send only USDG on Ethereum (not on another network)."
     }
   ]
 }
