@@ -33,7 +33,7 @@
     return catalogPromise;
   }
 
-  /* Stablecoin fallback config is site-only and deliberately NOT part of the
+  /* Stablecoin payment config is site-only and deliberately NOT part of the
    * payments module: BTC/ETH/SOL stay the only automated watcher rails.
    * These payments are confirmed manually and swapped immediately. */
   var stablecoinsPromise = null;
@@ -441,7 +441,7 @@
     var addr = "<code>" + esc(c.address || "") + "</code>";
     var steps = [
       "Open the app where your " + sym + " is stored. Popular choices: " + esc(stableWalletHint(c)) + ". If your wallet doesn't list <strong>" + net + "</strong> yet, add it from the network's official instructions — or email us and we'll help. Using an exchange (Coinbase, Binance, Kraken…)? Choose <strong>Withdraw / Send</strong>, pick the network shown above and paste the address. If your exchange doesn't list this network, email us first.",
-      "Choose the network <strong>" + net + "</strong> and the token <strong>" + sym + "</strong> in your wallet. Before confirming, compare the <strong>token contract / mint</strong> shown above with the one in your wallet. That long code is the token's official ID — it's how you know you're sending the real " + sym + ", not a look-alike coin.",
+      "Choose the network <strong>" + net + "</strong> and the token <strong>" + sym + "</strong> in your wallet. The long code shown above under <strong>Official token ID</strong> is the token's official ID — it's how you know you're sending the real " + sym + ", not a look-alike coin. If your wallet shows a token ID, compare it before you confirm.",
       "Send <strong>exactly <code>" + esc(amount) + "</code></strong> to " + addr + ". Tap <strong>copy</strong> or scan the QR — it fills in the receiving address; then pick " + sym + " on " + net + " in your wallet. Keep a little of the network's fee coin if your wallet asks for one; the fee is extra, not taken from the amount.",
       "Send only " + sym + " on " + net + " — a different network or token can be hard to recover. If your wallet has a <strong>memo / note</strong> field, paste your order id <code>" + esc(oid) + "</code>; if it doesn't, the exact amount plus the transaction ID is enough. Please don't round the amount.",
       "After sending, copy the <strong>transaction ID</strong> (txid / hash) from your wallet, click <strong>Email stablecoin payment details</strong> — the email opens with your order id, network, token and amount already filled in — paste the ID and send. We confirm stablecoin payments by hand (usually within a few hours), unlock your order, and swap the stablecoins to BTC / ETH / SOL right away."
@@ -618,7 +618,7 @@
         "tool: " + tool.name + "\n" +
         "order id: " + oid + "\n" +
         "chain: " + c.label + "\n" +
-        "token contract: " + (c.contract || "") + "\n" +
+        "official token ID: " + (c.contract || "") + "\n" +
         "amount sent: " + amount + "\n" +
         "txid: (paste here)\n" +
         "memo used: " + oid + "\n";
