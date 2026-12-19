@@ -34,11 +34,11 @@
     }
   },
   "fx": {
-    "usd_btc": 2.1317416329140907e-05,
-    "usd_eth": 0.000646579593948015,
-    "usd_sol": 0.016725204883759826,
+    "usd_btc": 2.1287919105907398e-05,
+    "usd_eth": 0.0006460574345059277,
+    "usd_sol": 0.01669727834362999,
     "source": "live",
-    "updated_at": "2026-12-19T19:20:02Z"
+    "updated_at": "2026-12-19T19:30:02Z"
   },
   "tools": {
     "crypto-invoice-generator": {
@@ -193,5 +193,5 @@
     "release_file": "cash-register-bundle-v1.1.1.zip"
   },
   "manual_confirm_note": "Payments are confirmed by the founder (manual CSV, assisted by on-chain watchers). Allow a few minutes after paying.",
-  "generated_at": "2026-12-19T19:20:02Z"
+  "generated_at": "2026-12-19T19:30:02Z"
 }
