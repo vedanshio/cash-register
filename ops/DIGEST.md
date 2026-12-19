@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-19T14:23:06Z
+# Ops digest — 2026-12-19T15:07:20Z
 
 ## Money status
 
@@ -23,7 +23,7 @@
 - Open: https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards
 
 ### 3. [TokenPocket Holiday Creator Challenge 🎁](https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge) — 5.0/10
-- Superteam · $1,000 USDC · due 2027-01-04 · 171 submissions/comments
+- Superteam · $1,000 USDC · due 2027-01-04 · 175 submissions/comments
 - Why: Weak fit or low expected value
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge
@@ -43,7 +43,24 @@
 
 ## Outreach queue — MCP leads
 
-No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
+### 1. [mksglu/context-mode #1566: setup FAIL: gemini (0c34c4b32d96)](https://github.com/mksglu/context-mode/issues/1566) — 9.0/10
+- mksglu/context-mode · 34,118 stars · our test stage: handshake
+- Why: Direct MCP handshake timeout issue with Gemini extension, perfect fit for Node/Python debugging.
+- Draft comment: Gemini timeout during setup usually stems from CLI response hanging or async locking. I can run an audit on your handshake protocol and provide a patch for the 10s threshold.
+- Open: https://github.com/mksglu/context-mode/issues/1566
+
+### 2. [mcp-use/mcp-use #3303: cli: dev's reload-failed message flattens the parser's code frame onto one line](https://github.com/mcp-use/mcp-use/issues/3303) — 8.5/10
+- mcp-use/mcp-use · 10,966 stars · our test stage: handshake
+- Captured error: `ytics domains Manage server domains github Manage GitHub App access alerts Manage alert rules checklist Run publishing checks Account: login Sign in to Manufact`
+- Why: Clear CLI error formatting bug in Node toolchain, quick fix for an MCP expert.
+- Draft comment: I can fix the whitespace flattening in `mcp-use dev` so code frames preserve their formatting. Let's connect.
+- Open: https://github.com/mcp-use/mcp-use/issues/3303
+
+### 3. [mksglu/context-mode #1565: setup FAIL: qwen (f1c9b06dcce2)](https://github.com/mksglu/context-mode/issues/1565) — 7.6/10
+- mksglu/context-mode · 34,118 stars · our test stage: handshake
+- Why: Recent setup issue in a repo we already tested
+- Draft comment: Our zero-config harness also failed on this server (our run: handshake stage). Public result: https://vedanshio.github.io/mcp-health/server/mksglu-context-mode.html — I can share the run log or exact repro command if that helps narrow it down.
+- Open: https://github.com/mksglu/context-mode/issues/1565
 
 ## Scanned
 
@@ -51,7 +68,7 @@ No lead scored 5+/10 this run. Automated setup reports are not buyers; do not ch
 - CryptoJobs: 1
 - GitHub bounties: error: invalid literal for int() with base 10: '2,000'
 - HN hiring: 0
-- MCP leads: 1
+- MCP leads: 5
 
 ## Human-only
 
