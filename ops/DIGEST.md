@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-19T07:07:17Z
+# Ops digest — 2026-12-19T08:07:20Z
 
 ## Money status
 
@@ -10,7 +10,7 @@
 ## Top paid work
 
 ### 1. [A Deep Dive into How Non-Web3 Businesses Can Raise Funds on Solana](https://superteam.fun/earn/listing/a-deep-dive-into-how-non-web3-businesses-can-raise-funds-on-solana) — 10.0/10
-- Superteam · $800 USDG · due 2026-12-22 · 12 submissions/comments
+- Superteam · $800 USDG · due 2026-12-22 · 13 submissions/comments
 - Why: Fits existing MCP/AI/automation work
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/a-deep-dive-into-how-non-web3-businesses-can-raise-funds-on-solana
@@ -23,7 +23,7 @@
 - Open: https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards
 
 ### 3. [TokenPocket Holiday Creator Challenge 🎁](https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge) — 5.0/10
-- Superteam · $1,000 USDC · due 2027-01-04 · 151 submissions/comments
+- Superteam · $1,000 USDC · due 2027-01-04 · 152 submissions/comments
 - Why: Weak fit or low expected value
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge
@@ -43,12 +43,7 @@
 
 ## Outreach queue — MCP leads
 
-### 1. [mcp-use/mcp-use #3303: cli: dev's reload-failed message flattens the parser's code frame onto one line](https://github.com/mcp-use/mcp-use/issues/3303) — 8.5/10
-- mcp-use/mcp-use · 10,966 stars · our test stage: handshake
-- Captured error: `ytics domains Manage server domains github Manage GitHub App access alerts Manage alert rules checklist Run publishing checks Account: login Sign in to Manufact`
-- Why: Clear CLI error formatting bug in Node toolchain, quick fix for an MCP expert.
-- Draft comment: I can fix the whitespace flattening in `mcp-use dev` so code frames preserve their formatting. Let's connect.
-- Open: https://github.com/mcp-use/mcp-use/issues/3303
+No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
 
 ## Scanned
 
@@ -56,7 +51,7 @@
 - CryptoJobs: 1
 - GitHub bounties: error: invalid literal for int() with base 10: '2,000'
 - HN hiring: 0
-- MCP leads: 2
+- MCP leads: 1
 
 ## Human-only
 
