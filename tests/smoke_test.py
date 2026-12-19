@@ -374,6 +374,47 @@ def main() -> None:
         and "memo / note" in p.read_text(encoding="utf-8")
         for p in checkouts)
     check("every checkout page carries updated plain-language process copy", checkout_copy_ok)
+    _norm = lambda p: re.sub(r"\s+", " ", p.read_text(encoding="utf-8"))
+    wallet_faqs = [site / "tools" / t / "index.html" for t in (
+        "citation-audit-once", "mcp-private-report", "citation-monitor-weekly-digest",
+        "citation-monitor-agency", "cron-ping-monitor", "telegram-broadcaster",
+        "crypto-invoice-generator")]
+    wallet_ok = all(
+        all(needle in _norm(p) for needle in (
+            "<summary>Which wallet do I need?</summary>",
+            "<strong>USDC, USDT or USDG</strong>",
+            "<strong>Ethereum mainnet</strong>", "<strong>Base</strong>",
+            "<strong>Withdraw / Send</strong>", "official token ID",
+            "vedansh.desk@gmail.com", "crypto-guide.html"))
+        for p in wallet_faqs)
+    safe_pages = [site / "tools" / t / "index.html" for t in (
+        "citation-monitor-agency", "citation-monitor-weekly-digest", "cron-ping-monitor",
+        "telegram-broadcaster", "crypto-invoice-generator")]
+    safe_ok = all(
+        all(needle in _norm(p) for needle in (
+            "<summary>Is my payment safe?</summary>",
+            "Native <strong>BTC, ETH and SOL</strong> payments are matched to your order",
+            "Stablecoin payments (<strong>USDC, USDT or USDG</strong>) are confirmed by hand",
+            "vedansh.desk@gmail.com"))
+        for p in safe_pages)
+    check("FAQ wallet + safety answers cover native coins and hand-confirmed stablecoins",
+          wallet_ok and safe_ok)
+    idx_norm = _norm(site / "index.html")
+    agency_norm = _norm(site / "tools" / "agency-audit-white-label" / "index.html")
+    stale_claims = (
+        "ETH (Ethereum or Base)", "$19 in BTC, ETH, or SOL.", "$49 in BTC, ETH, or SOL.",
+        "$19 in BTC/ETH/SOL.", "$49 in BTC/ETH/SOL.", "paid in BTC/ETH/SOL.",
+        "one-off · ETH (Ethereum or Base)", "one-off · pay in ETH (Ethereum or Base)")
+    stale_hits = [str(p.relative_to(site)) for p in all_html
+                  if any(s in p.read_text(encoding="utf-8") for s in stale_claims)]
+    check("homepage match FAQ + agency payment FAQ cover stablecoins; no stale payment-only lines",
+          "How is a payment matched to my order?" in idx_norm
+          and "Native <strong>BTC, ETH and SOL</strong> payments are matched" in idx_norm
+          and "Email stablecoin payment details" in idx_norm
+          and "How do I pay — and which wallets work?" in agency_norm
+          and "<strong>USDC, USDT or USDG</strong>" in agency_norm
+          and "crypto-guide.html" in agency_norm
+          and not stale_hits, str(stale_hits))
     js_vers = set()
     css_vers = set()
     for p in all_html:
