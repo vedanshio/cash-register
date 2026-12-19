@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-19T19:07:15Z
+# Ops digest — 2026-12-19T20:07:57Z
 
 ## Money status
 
@@ -51,7 +51,7 @@ No lead scored 5+/10 this run. Automated setup reports are not buyers; do not ch
 - CryptoJobs: 1
 - GitHub bounties: error: invalid literal for int() with base 10: '2,000'
 - HN hiring: 0
-- MCP leads: 1
+- MCP leads: 0
 
 ## Human-only
 
