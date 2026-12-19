@@ -69,6 +69,28 @@
       <p class="eyebrow">Release notes</p>
       <div class="changelog">
         <div class="release">
+          <p class="rel-date">2026-12-19</p>
+          <div class="release-card">
+            <h3>FAQs and payment copy now match every checkout option — native BTC / ETH / SOL plus stablecoins</h3>
+            <p><strong>"Which wallet do I need?" and "Is my payment safe?" now tell the full story.</strong>
+               The answers across the tool pages name the two ETH options (Ethereum mainnet and Base — same
+               address, pick the network at checkout), popular wallets and the exchange Withdraw / Send path,
+               and explain that native BTC / ETH / SOL payments are matched automatically by exact amount
+               and order-id memo, while USDC / USDT / USDG are confirmed by hand from the transaction ID and
+               swapped to BTC / ETH / SOL right away. Every answer ends with the support email and order id.</p>
+            <p><strong>The homepage payment-matching FAQ and the agency landing page were updated too.</strong>
+               The agency white-label page now has a "How do I pay — and which wallets work?" FAQ, and meta
+               descriptions plus price lines no longer read as if BTC / ETH / SOL were the only options.</p>
+            <p><strong>Two new smoke checks guard the FAQ wording</strong> (142 checks total): all seven wallet
+               answers and five payment-safety answers must mention stablecoins and the human support path,
+               and no page may keep the old "BTC/ETH/SOL only" payment lines.</p>
+            <p><strong>Sample report link fixed.</strong> The "See a real sample report" link on the MCP
+               private-report page pointed at the MCP Health site, where the file had been dropped by a
+               clean daily deploy. The sample report is now tracked in that repo, copied on every build,
+               and guarded before deploy; the live link returns the real sample report again.</p>
+          </div>
+        </div>
+        <div class="release">
           <p class="rel-date">2026-12-18</p>
           <div class="release-card">
             <h3>Checkout instructions rewritten in plain English — wallet names, exchanges, and what every word means</h3>
