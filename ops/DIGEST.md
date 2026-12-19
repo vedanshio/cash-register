@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-18T22:07:13Z
+# Ops digest — 2026-12-19T07:07:17Z
 
 ## Money status
 
@@ -23,13 +23,13 @@
 - Open: https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards
 
 ### 3. [TokenPocket Holiday Creator Challenge 🎁](https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge) — 5.0/10
-- Superteam · $1,000 USDC · due 2027-01-04 · 134 submissions/comments
+- Superteam · $1,000 USDC · due 2027-01-04 · 151 submissions/comments
 - Why: Weak fit or low expected value
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge
 
 ### 4. [MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share](https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1) — 2.0/10
-- Superteam · $5,000 USDC · due 2027-01-11 · 109 submissions/comments
+- Superteam · $5,000 USDC · due 2027-01-11 · 110 submissions/comments
 - Why: Too broad, high competition, and requires long-term business development rather than technical delivery.
 - Draft first line: I can build the backend automation for your MultiHopper integration. Let's focus on the technical execution of your routing logic to ensure reliable onchain transaction flow.
 - Open: https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1
@@ -43,29 +43,12 @@
 
 ## Outreach queue — MCP leads
 
-### 1. [mksglu/context-mode #1556: ctx_doctor gemini: D3 host config FAIL](https://github.com/mksglu/context-mode/issues/1556) — 9.5/10
-- mksglu/context-mode · 34,118 stars · our test stage: handshake
-- Why: Exact fit for MCP server testing and audit capability.
-- Draft comment: Hey! Spotted your Gemini host config FAIL on context-mode. I can run an automated MCP audit to fix your entry hooks instantly.
-- Open: https://github.com/mksglu/context-mode/issues/1556
-
-### 2. [mksglu/context-mode #1560: setup FAIL: claude-code (6a77ad8ad530)](https://github.com/mksglu/context-mode/issues/1560) — 9.0/10
-- mksglu/context-mode · 34,118 stars · our test stage: handshake
-- Why: Direct Claude Code JSON parsing failure during setup, easily reproducible and fixable.
-- Draft comment: I can fix this JSON parse error in your Claude Code settings file right now. Want me to open a quick PR or review your setup script?
-- Open: https://github.com/mksglu/context-mode/issues/1560
-
-### 3. [mksglu/context-mode #1551: setup FAIL: codex (f8de2c65a44f)](https://github.com/mksglu/context-mode/issues/1551) — 8.0/10
-- mksglu/context-mode · 34,118 stars · our test stage: handshake
-- Why: Node setup and configuration failure involving model provider keys.
-- Draft comment: I can help debug why the codex setup fails to load the bootstrap configuration. Let's review your MCP integration.
-- Open: https://github.com/mksglu/context-mode/issues/1551
-
-### 4. [mksglu/context-mode #1557: setup FAIL: opencode (5d828cb4d20a)](https://github.com/mksglu/context-mode/issues/1557) — 7.6/10
-- mksglu/context-mode · 34,118 stars · our test stage: handshake
-- Why: Recent setup issue in a repo we already tested
-- Draft comment: Our zero-config harness also failed on this server (our run: handshake stage). Public result: https://vedanshio.github.io/mcp-health/server/mksglu-context-mode.html — I can share the run log or exact repro command if that helps narrow it down.
-- Open: https://github.com/mksglu/context-mode/issues/1557
+### 1. [mcp-use/mcp-use #3303: cli: dev's reload-failed message flattens the parser's code frame onto one line](https://github.com/mcp-use/mcp-use/issues/3303) — 8.5/10
+- mcp-use/mcp-use · 10,966 stars · our test stage: handshake
+- Captured error: `ytics domains Manage server domains github Manage GitHub App access alerts Manage alert rules checklist Run publishing checks Account: login Sign in to Manufact`
+- Why: Clear CLI error formatting bug in Node toolchain, quick fix for an MCP expert.
+- Draft comment: I can fix the whitespace flattening in `mcp-use dev` so code frames preserve their formatting. Let's connect.
+- Open: https://github.com/mcp-use/mcp-use/issues/3303
 
 ## Scanned
 
@@ -73,7 +56,7 @@
 - CryptoJobs: 1
 - GitHub bounties: error: invalid literal for int() with base 10: '2,000'
 - HN hiring: 0
-- MCP leads: 6
+- MCP leads: 2
 
 ## Human-only
 
