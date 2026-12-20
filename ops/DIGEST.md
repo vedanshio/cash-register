@@ -43,12 +43,30 @@
 
 ## Outreach queue — MCP leads
 
-### 1. [thetahealth/mirobody #478: [Docs/Integration]: Optional Health Vietnam zero-auth clinical reference MCP & SKIL](https://github.com/thetahealth/mirobody/issues/478) — 8.5/10
-- thetahealth/mirobody · 1,519 stars · our test stage: handshake
-- Captured error: `usage: mirobody [-h] {serve,dev,worker,doctor,fetch,parse,import,resolve,device-bundle,mcp,migrate-observations,migrate-genotypes,recode} ... mirobody: error: t`
-- Why: Directly targets MCP documentation and integration. Fits solo audit skills.
-- Draft comment: Hey team! Integrating Health Vietnam's zero-auth clinical reference as an MCP server is slick. Want me to audit your tool definitions and run a test handshake to ensure zero friction?
-- Open: https://github.com/thetahealth/mirobody/issues/478
+### 1. [mksglu/context-mode #1570: setup FAIL: opencode (87a72f5eec7e)](https://github.com/mksglu/context-mode/issues/1570) — 9.5/10
+- mksglu/context-mode · 34,118 stars · our test stage: handshake
+- Why: Exact fit for MCP server setup and handshake auditing.
+- Draft comment: Hey! Spotted this context-mode setup failure on opencode. I run automated MCP audits and can quickly trace why the debug config prints empty and fix your handshake. Want me to run a diagnostic?
+- Open: https://github.com/mksglu/context-mode/issues/1570
+
+### 2. [DeusData/codebase-memory-mcp #3446: CommonJS: direct calls through require miss anonymous module.exports funct](https://github.com/DeusData/codebase-memory-mcp/issues/3446) — 9.0/10
+- DeusData/codebase-memory-mcp · 48,656 stars · our test stage: install
+- Why: Direct Node.js MCP server codebase bug involving CommonJS exports. Highly specific and fixable.
+- Draft comment: Hey Aluna, I can fix this CommonJS anonymous export resolution in codebase-memory-mcp. Let's run an MCP reliability audit to catch any other edge cases.
+- Open: https://github.com/DeusData/codebase-memory-mcp/issues/3446
+
+### 3. [mksglu/context-mode #1566: setup FAIL: gemini (0c34c4b32d96)](https://github.com/mksglu/context-mode/issues/1566) — 9.0/10
+- mksglu/context-mode · 34,118 stars · our test stage: handshake
+- Why: Direct MCP handshake timeout issue with Gemini extension, perfect fit for Node/Python debugging.
+- Draft comment: Gemini timeout during setup usually stems from CLI response hanging or async locking. I can run an audit on your handshake protocol and provide a patch for the 10s threshold.
+- Open: https://github.com/mksglu/context-mode/issues/1566
+
+### 4. [mcp-use/mcp-use #3303: cli: dev's reload-failed message flattens the parser's code frame onto one line](https://github.com/mcp-use/mcp-use/issues/3303) — 8.5/10
+- mcp-use/mcp-use · 10,966 stars · our test stage: handshake
+- Captured error: `ytics domains Manage server domains github Manage GitHub App access alerts Manage alert rules checklist Run publishing checks Account: login Sign in to Manufact`
+- Why: Clear CLI error formatting bug in Node toolchain, quick fix for an MCP expert.
+- Draft comment: I can fix the whitespace flattening in `mcp-use dev` so code frames preserve their formatting. Let's connect.
+- Open: https://github.com/mcp-use/mcp-use/issues/3303
 
 ## Scanned
 
@@ -56,7 +74,7 @@
 - CryptoJobs: 1
 - GitHub bounties: 0
 - HN hiring: 0
-- MCP leads: 2
+- MCP leads: 6
 
 ## Human-only
 
