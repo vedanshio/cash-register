@@ -11,7 +11,8 @@
   "mcp:mcp-use/mcp-use:3303",
   "mcp:ruvnet/ruflo:5430",
   "mcp:mksglu/context-mode:1560",
-  "mcp:ruvnet/ruflo:5427"
+  "mcp:ruvnet/ruflo:5427",
+  "mcp:mksglu/context-mode:1566"
  ],
  "balances": {
   "btc": {
@@ -28,7 +29,7 @@
    "lamports": 0
   }
  },
- "last_run": "2026-12-20T06:38:50Z",
+ "last_run": "2026-12-20T13:34:19Z",
  "scores": {
   "cj:46755028a9ffaa0d": {
    "pitch": "N/A",
@@ -420,6 +421,11 @@
    "reason": "Direct MCP handshake timeout issue with Gemini extension, perfect fit for Node/Python debugging.",
    "score": 9.0
   },
+  "mcp:mksglu/context-mode:1570": {
+   "pitch": "Our zero-config harness also failed on this server (our run: handshake stage). Public result: https://vedanshio.github.io/mcp-health/server/mksglu-context-mode.html \u2014 I can share the run log or exact repro command if that helps narrow it down.",
+   "reason": "Recent setup issue in a repo we already tested",
+   "score": 7.6
+  },
   "mcp:ruvnet/ruflo:5270": {
    "pitch": "Our zero-config harness also failed on this server (our run: handshake stage). Public result: https://vedanshio.github.io/mcp-health/server/ruvnet-ruflo.html \u2014 I can share the run log or exact repro command if that helps narrow it down.",
    "reason": "Recent setup issue in a repo we already tested",
@@ -532,7 +538,7 @@
   }
  },
  "seen": {
-  "cj:46755028a9ffaa0d": "2026-12-20T06:38:50Z",
+  "cj:46755028a9ffaa0d": "2026-12-20T13:34:19Z",
   "gh:6905893590": "2026-12-13T11:07:45Z",
   "gh:6916373218": "2026-12-14T21:07:22Z",
   "gh:7040236114": "2026-12-16T16:07:55Z",
@@ -573,16 +579,16 @@
   "mcp:apify/apify-mcp-server:2023": "2026-12-11T10:07:16Z",
   "mcp:autonomous-ai/openharness:5184": "2026-12-11T12:07:24Z",
   "mcp:autonomous-ai/openharness:5467": "2026-12-16T18:07:23Z",
-  "mcp:czlonkowski/n8n-mcp:1284": "2026-12-19T21:07:16Z",
+  "mcp:czlonkowski/n8n-mcp:1284": "2026-12-20T13:34:19Z",
   "mcp:firecrawl/firecrawl-mcp-server:710": "2026-12-10T06:59:33Z",
-  "mcp:firecrawl/firecrawl-mcp-server:815": "2026-12-19T18:39:15Z",
-  "mcp:firecrawl/firecrawl-mcp-server:878": "2026-12-19T22:07:16Z",
+  "mcp:firecrawl/firecrawl-mcp-server:815": "2026-12-20T13:34:19Z",
+  "mcp:firecrawl/firecrawl-mcp-server:878": "2026-12-20T13:34:19Z",
   "mcp:kajisho5/ffmpeg-skill:838": "2026-12-18T22:54:17Z",
   "mcp:kajisho5/ffmpeg-skill:896": "2026-12-17T01:28:23Z",
   "mcp:koala73/worldmonitor:12469": "2026-12-13T18:07:18Z",
   "mcp:mcp-use/mcp-use:3170": "2026-12-10T06:59:33Z",
   "mcp:mcp-use/mcp-use:3271": "2026-12-14T18:07:20Z",
-  "mcp:mcp-use/mcp-use:3303": "2026-12-19T21:07:16Z",
+  "mcp:mcp-use/mcp-use:3303": "2026-12-20T13:34:19Z",
   "mcp:mksglu/context-mode:1475": "2026-12-10T10:07:23Z",
   "mcp:mksglu/context-mode:1476": "2026-12-10T10:07:23Z",
   "mcp:mksglu/context-mode:1478": "2026-12-11T13:07:17Z",
@@ -608,7 +614,8 @@
   "mcp:mksglu/context-mode:1557": "2026-12-18T22:07:15Z",
   "mcp:mksglu/context-mode:1560": "2026-12-18T22:07:15Z",
   "mcp:mksglu/context-mode:1565": "2026-12-19T21:07:16Z",
-  "mcp:mksglu/context-mode:1566": "2026-12-19T21:07:16Z",
+  "mcp:mksglu/context-mode:1566": "2026-12-20T13:34:19Z",
+  "mcp:mksglu/context-mode:1570": "2026-12-20T13:34:19Z",
   "mcp:ruvnet/ruflo:5270": "2026-12-10T06:59:33Z",
   "mcp:ruvnet/ruflo:5315": "2026-12-10T06:59:33Z",
   "mcp:ruvnet/ruflo:5375": "2026-12-12T20:07:15Z",
@@ -620,17 +627,17 @@
   "mcp:ruvnet/ruflo:5436": "2026-12-20T06:38:50Z",
   "mcp:ruvnet/ruflo:5441": "2026-12-20T06:38:50Z",
   "mcp:samuelgursky/davinci-resolve-mcp:432": "2026-12-19T22:20:43Z",
-  "st:2a2bcef7-ba20-4799-ae5a-6fb09d89cf5a": "2026-12-20T06:38:50Z",
-  "st:33b93316-956c-436d-ad73-856aa8986a32": "2026-12-20T06:38:50Z",
+  "st:2a2bcef7-ba20-4799-ae5a-6fb09d89cf5a": "2026-12-20T13:34:19Z",
+  "st:33b93316-956c-436d-ad73-856aa8986a32": "2026-12-20T13:34:19Z",
   "st:4a19829a-05ba-43ba-a55e-8f77ec989d6e": "2026-12-14T21:07:22Z",
-  "st:5457fede-a7b9-4a35-9f46-f46b7f870fce": "2026-12-20T06:38:50Z",
-  "st:591423c3-bb3e-4f91-8ff0-69f163038ede": "2026-12-20T06:38:50Z",
-  "st:6112b83b-2073-4065-90be-1c4498cee702": "2026-12-20T06:38:50Z",
-  "st:6140795e-615e-4398-a7dd-32cd19f54860": "2026-12-20T06:38:50Z",
-  "st:6506004c-0442-4233-8af1-cf5e26919d71": "2026-12-20T06:38:50Z",
+  "st:5457fede-a7b9-4a35-9f46-f46b7f870fce": "2026-12-20T13:34:19Z",
+  "st:591423c3-bb3e-4f91-8ff0-69f163038ede": "2026-12-20T13:34:19Z",
+  "st:6112b83b-2073-4065-90be-1c4498cee702": "2026-12-20T13:34:19Z",
+  "st:6140795e-615e-4398-a7dd-32cd19f54860": "2026-12-20T13:34:19Z",
+  "st:6506004c-0442-4233-8af1-cf5e26919d71": "2026-12-20T13:34:19Z",
   "st:b8818072-79a0-4dbf-9091-72d902907757": "2026-12-14T21:07:22Z",
   "st:b9bb7618-20a9-4df8-ac79-4f26be59709e": "2026-12-13T22:07:19Z",
-  "st:fccb1133-4eab-4a4a-bfc9-691316a8baaf": "2026-12-20T06:38:50Z"
+  "st:fccb1133-4eab-4a4a-bfc9-691316a8baaf": "2026-12-20T13:34:19Z"
  },
  "target_scans": {
   "AgentDeskAI/browser-tools-mcp": "2026-12-19T22:07:08Z",
@@ -641,17 +648,17 @@
   "agent-bev/bev-door": "2026-12-20T01:12:34Z",
   "agenttrust/mcp-server": "2026-12-20T01:12:35Z",
   "antvis/mcp-server-chart": "2026-12-19T22:20:39Z",
-  "apify/apify-mcp-server": "2026-12-19T21:07:12Z",
+  "apify/apify-mcp-server": "2026-12-20T13:34:14Z",
   "autonomous-ai/openharness": "2026-12-19T22:20:40Z",
   "clidey/whodb": "2026-12-19T22:20:37Z",
-  "czlonkowski/n8n-mcp": "2026-12-19T21:07:11Z",
-  "firecrawl/firecrawl-mcp-server": "2026-12-19T22:07:07Z",
+  "czlonkowski/n8n-mcp": "2026-12-20T13:34:13Z",
+  "firecrawl/firecrawl-mcp-server": "2026-12-20T13:34:15Z",
   "getsentry/MobileBuildMCP": "2026-12-19T22:07:09Z",
   "kajisho5/ffmpeg-skill": "2026-12-19T22:07:10Z",
   "koala73/worldmonitor": "2026-12-20T06:38:45Z",
-  "mcp-use/mcp-use": "2026-12-19T21:07:13Z",
+  "mcp-use/mcp-use": "2026-12-20T13:34:15Z",
   "menaker/adtest-mcp": "2026-12-20T01:12:34Z",
-  "mksglu/context-mode": "2026-12-19T21:07:10Z",
+  "mksglu/context-mode": "2026-12-20T13:34:13Z",
   "onehumanbeing/esp32-iphone-agent": "2026-12-19T22:20:37Z",
   "rooz21/x402": "2026-12-20T01:12:56Z",
   "ruvnet/ruflo": "2026-12-20T06:38:46Z",
