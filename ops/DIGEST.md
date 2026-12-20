@@ -43,12 +43,7 @@
 
 ## Outreach queue — MCP leads
 
-### 1. [thetahealth/mirobody #478: [Docs/Integration]: Optional Health Vietnam zero-auth clinical reference MCP & SKIL](https://github.com/thetahealth/mirobody/issues/478) — 8.5/10
-- thetahealth/mirobody · 1,519 stars · our test stage: handshake
-- Captured error: `usage: mirobody [-h] {serve,dev,worker,doctor,fetch,parse,import,resolve,device-bundle,mcp,migrate-observations,migrate-genotypes,recode} ... mirobody: error: t`
-- Why: Directly targets MCP documentation and integration. Fits solo audit skills.
-- Draft comment: Hey team! Integrating Health Vietnam's zero-auth clinical reference as an MCP server is slick. Want me to audit your tool definitions and run a test handshake to ensure zero friction?
-- Open: https://github.com/thetahealth/mirobody/issues/478
+No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
 
 ## Scanned
 
@@ -56,7 +51,7 @@
 - CryptoJobs: 1
 - GitHub bounties: 0
 - HN hiring: 0
-- MCP leads: 2
+- MCP leads: 0
 
 ## Human-only
 
