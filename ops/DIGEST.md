@@ -43,29 +43,12 @@
 
 ## Outreach queue — MCP leads
 
-### 1. [KnockOutEZ/wigolo #1063: diff: `old.content_hash` is advertised but rejected with "old.markdown or old.url is ](https://github.com/KnockOutEZ/wigolo/issues/1063) — 8.5/10
-- KnockOutEZ/wigolo · 5,544 stars · our test stage: install
-- Why: Direct MCP input validation bug. Easy to reproduce and test locally.
-- Draft comment: I found the input schema mismatch causing the content_hash rejection in your diff tool. I can submit a tested fix immediately.
-- Open: https://github.com/KnockOutEZ/wigolo/issues/1063
-
-### 2. [KnockOutEZ/wigolo #1060: extract: no `blocked_by_challenge` check, returns empty or wrong data as success on b](https://github.com/KnockOutEZ/wigolo/issues/1060) — 8.5/10
-- KnockOutEZ/wigolo · 5,544 stars · our test stage: install
-- Why: Bot protection handling gap in extract tool. High-value reliability fix.
-- Draft comment: Your extract tool fails silently on bot challenges instead of propagating the error. I can add proper status propagation to match fetch.
-- Open: https://github.com/KnockOutEZ/wigolo/issues/1060
-
-### 3. [KnockOutEZ/wigolo #1062: fetch: plain-text / raw Markdown responses are escaped and their newlines collapsed (](https://github.com/KnockOutEZ/wigolo/issues/1062) — 8.0/10
-- KnockOutEZ/wigolo · 5,544 stars · our test stage: install
-- Why: Clear MCP fetch formatting issue. Simple to debug content-type handling.
-- Draft comment: The plain-text markdown parser is escaping raw strings and dropping newlines. I have a patch ready for your content-type handler.
-- Open: https://github.com/KnockOutEZ/wigolo/issues/1062
-
-### 4. [KnockOutEZ/wigolo #1061: agent: `max_tokens_out` and `include_full_markdown: false` are ignored whenever a `sc](https://github.com/KnockOutEZ/wigolo/issues/1061) — 8.0/10
-- KnockOutEZ/wigolo · 5,544 stars · our test stage: install
-- Why: MCP agent parameter override bug. Straightforward logic fix in Node/Python.
-- Draft comment: Token budgets and include_full_markdown are being overridden when schemas are present. I can fix this parameter precedence bug for you.
-- Open: https://github.com/KnockOutEZ/wigolo/issues/1061
+### 1. [thetahealth/mirobody #478: [Docs/Integration]: Optional Health Vietnam zero-auth clinical reference MCP & SKIL](https://github.com/thetahealth/mirobody/issues/478) — 8.5/10
+- thetahealth/mirobody · 1,519 stars · our test stage: handshake
+- Captured error: `usage: mirobody [-h] {serve,dev,worker,doctor,fetch,parse,import,resolve,device-bundle,mcp,migrate-observations,migrate-genotypes,recode} ... mirobody: error: t`
+- Why: Directly targets MCP documentation and integration. Fits solo audit skills.
+- Draft comment: Hey team! Integrating Health Vietnam's zero-auth clinical reference as an MCP server is slick. Want me to audit your tool definitions and run a test handshake to ensure zero friction?
+- Open: https://github.com/thetahealth/mirobody/issues/478
 
 ## Scanned
 
@@ -73,7 +56,7 @@
 - CryptoJobs: 1
 - GitHub bounties: 0
 - HN hiring: 0
-- MCP leads: 5
+- MCP leads: 2
 
 ## Human-only
 
