@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-21T02:21:44Z
+# Ops digest — 2026-12-21T09:18:52Z
 
 ## Money status
 
@@ -23,13 +23,13 @@
 - Open: https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards
 
 ### 3. [TokenPocket Holiday Creator Challenge 🎁](https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge) — 5.0/10
-- Superteam · $1,000 USDC · due 2027-01-04 · 275 submissions/comments
+- Superteam · $1,000 USDC · due 2027-01-04 · 296 submissions/comments
 - Why: Weak fit or low expected value
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge
 
 ### 4. [MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share](https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1) — 2.0/10
-- Superteam · $5,000 USDC · due 2027-01-11 · 111 submissions/comments
+- Superteam · $5,000 USDC · due 2027-01-11 · 112 submissions/comments
 - Why: Too broad, high competition, and requires long-term business development rather than technical delivery.
 - Draft first line: I can build the backend automation for your MultiHopper integration. Let's focus on the technical execution of your routing logic to ensure reliable onchain transaction flow.
 - Open: https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1
@@ -43,23 +43,32 @@
 
 ## Outreach queue — MCP leads
 
-### 1. [ruvnet/ruflo #5430: JsonMemoryBackend.stats() includes expired entries in counts and namespaces](https://github.com/ruvnet/ruflo/issues/5430) — 9.0/10
-- ruvnet/ruflo · 81,754 stars · our test stage: handshake
-- Why: Direct MCP memory stats bug fix, perfect match for Node/TypeScript skill set.
-- Draft comment: I can fix the JsonMemoryBackend stats counting logic to correctly filter expired entries. Let's audit your MCP server setup.
-- Open: https://github.com/ruvnet/ruflo/issues/5430
+### 1. [mcp-use/mcp-use #3303: cli: dev's reload-failed message flattens the parser's code frame onto one line](https://github.com/mcp-use/mcp-use/issues/3303) — 8.5/10
+- mcp-use/mcp-use · 10,966 stars · our test stage: handshake
+- Captured error: `ytics domains Manage server domains github Manage GitHub App access alerts Manage alert rules checklist Run publishing checks Account: login Sign in to Manufact`
+- Why: Clear CLI error formatting bug in Node toolchain, quick fix for an MCP expert.
+- Draft comment: I can fix the whitespace flattening in `mcp-use dev` so code frames preserve their formatting. Let's connect.
+- Open: https://github.com/mcp-use/mcp-use/issues/3303
 
-### 2. [ruvnet/ruflo #5427: JsonMemoryBackend compositeKey collides when namespace or key contains '::'](https://github.com/ruvnet/ruflo/issues/5427) — 9.0/10
-- ruvnet/ruflo · 81,754 stars · our test stage: handshake
-- Why: Clear TypeScript MCP bug regarding compositeKey collisions in memory backend.
-- Draft comment: I can patch this compositeKey collision issue using proper JSON serialization like memory-key.ts. Want an MCP audit?
-- Open: https://github.com/ruvnet/ruflo/issues/5427
+### 2. [firecrawl/firecrawl-mcp-server #815: firecrawl_scrape: structuredContent fails outputSchema (additionalPropert](https://github.com/firecrawl/firecrawl-mcp-server/issues/815) — 8.0/10
+- firecrawl/firecrawl-mcp-server · 7,823 stars · our test stage: call
+- Captured error: `No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set — running in keyless mode. firecrawl_scrape and firecrawl_search are free (rate-limited per IP) against the Firecr`
+- Why: Output schema validation bug on hosted MCP server. Direct fit for MCP testing/auditing.
+- Draft comment: This outputSchema validation error with additionalProperties usually stems from strict JSON schema definitions in tool responses. We can audit and patch your MCP tool definitions quickly.
+- Open: https://github.com/firecrawl/firecrawl-mcp-server/issues/815
 
-### 3. [DeusData/codebase-memory-mcp #3446: CommonJS: direct calls through require miss anonymous module.exports funct](https://github.com/DeusData/codebase-memory-mcp/issues/3446) — 9.0/10
-- DeusData/codebase-memory-mcp · 48,656 stars · our test stage: install
-- Why: Direct Node.js MCP server codebase bug involving CommonJS exports. Highly specific and fixable.
-- Draft comment: Hey Aluna, I can fix this CommonJS anonymous export resolution in codebase-memory-mcp. Let's run an MCP reliability audit to catch any other edge cases.
-- Open: https://github.com/DeusData/codebase-memory-mcp/issues/3446
+### 3. [firecrawl/firecrawl-mcp-server #878: Security hardening suggestion: pin npx/Docker versions & secret hygiene i](https://github.com/firecrawl/firecrawl-mcp-server/issues/878) — 7.3/10
+- firecrawl/firecrawl-mcp-server · 7,823 stars · our test stage: call
+- Captured error: `No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set — running in keyless mode. firecrawl_scrape and firecrawl_search are free (rate-limited per IP) against the Firecr`
+- Why: Recent setup issue in a repo we already tested
+- Draft comment: Our zero-config harness also failed on this server (our run: call stage: No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set — running in keyless mode. firecrawl_scrape ). Public result: https://vedanshio.github.io/mcp-health/server/firecrawl-firecrawl-mcp-server.html — I can share the
+- Open: https://github.com/firecrawl/firecrawl-mcp-server/issues/878
+
+### 4. [mksglu/context-mode #1615: doctor/setup: a FAIL from a read-only gate (gemini, pi, vscode, zcode) prints "Fix:](https://github.com/mksglu/context-mode/issues/1615) — 7.2/10
+- mksglu/context-mode · 34,118 stars · our test stage: handshake
+- Why: Recent setup issue in a repo we already tested
+- Draft comment: Our zero-config harness also failed on this server (our run: handshake stage). Public result: https://vedanshio.github.io/mcp-health/server/mksglu-context-mode.html — I can share the run log or exact repro command if that helps narrow it down.
+- Open: https://github.com/mksglu/context-mode/issues/1615
 
 ## Scanned
 
@@ -67,7 +76,7 @@
 - CryptoJobs: 1
 - GitHub bounties: error: invalid literal for int() with base 10: '2,000'
 - HN hiring: 0
-- MCP leads: 6
+- MCP leads: 5
 
 ## Human-only
 
