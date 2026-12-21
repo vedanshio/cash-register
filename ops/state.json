@@ -434,6 +434,11 @@
    "reason": "Recent setup issue in a repo we already tested",
    "score": 7.2
   },
+  "mcp:mksglu/context-mode:1615": {
+   "pitch": "Hey! Hit this exact doctor setup loop in context-mode. I can audit the setup gates and submit a clean PR or patch immediately. Want me to take a look?",
+   "reason": "Clear setup/doctor loop bug in an MCP server, highly fixable by a solo Node/Python specialist.",
+   "score": 9.5
+  },
   "mcp:ruvnet/ruflo:5270": {
    "pitch": "Our zero-config harness also failed on this server (our run: handshake stage). Public result: https://vedanshio.github.io/mcp-health/server/ruvnet-ruflo.html \u2014 I can share the run log or exact repro command if that helps narrow it down.",
    "reason": "Recent setup issue in a repo we already tested",
