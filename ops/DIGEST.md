@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-20T22:35:10Z
+# Ops digest — 2026-12-21T02:21:44Z
 
 ## Money status
 
@@ -23,7 +23,7 @@
 - Open: https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards
 
 ### 3. [TokenPocket Holiday Creator Challenge 🎁](https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge) — 5.0/10
-- Superteam · $1,000 USDC · due 2027-01-04 · 269 submissions/comments
+- Superteam · $1,000 USDC · due 2027-01-04 · 275 submissions/comments
 - Why: Weak fit or low expected value
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge
@@ -43,12 +43,23 @@
 
 ## Outreach queue — MCP leads
 
-### 1. [thetahealth/mirobody #478: [Docs/Integration]: Optional Health Vietnam zero-auth clinical reference MCP & SKIL](https://github.com/thetahealth/mirobody/issues/478) — 6.3/10
-- thetahealth/mirobody · 1,519 stars · our test stage: handshake
-- Captured error: `usage: mirobody [-h] {serve,dev,worker,doctor,fetch,parse,import,resolve,device-bundle,mcp,migrate-observations,migrate-genotypes,recode} ... mirobody: error: t`
-- Why: Recent setup issue in a repo we already tested
-- Draft comment: Our zero-config harness also failed on this server (our run: handshake stage: usage: mirobody [-h] {serve,dev,worker,doctor,fetch,parse,import,resolve,device-bundle,mcp). Public result: https://vedanshio.github.io/mcp-health/server/ai.thetahealth-mirobody.html — I can share the r
-- Open: https://github.com/thetahealth/mirobody/issues/478
+### 1. [ruvnet/ruflo #5430: JsonMemoryBackend.stats() includes expired entries in counts and namespaces](https://github.com/ruvnet/ruflo/issues/5430) — 9.0/10
+- ruvnet/ruflo · 81,754 stars · our test stage: handshake
+- Why: Direct MCP memory stats bug fix, perfect match for Node/TypeScript skill set.
+- Draft comment: I can fix the JsonMemoryBackend stats counting logic to correctly filter expired entries. Let's audit your MCP server setup.
+- Open: https://github.com/ruvnet/ruflo/issues/5430
+
+### 2. [ruvnet/ruflo #5427: JsonMemoryBackend compositeKey collides when namespace or key contains '::'](https://github.com/ruvnet/ruflo/issues/5427) — 9.0/10
+- ruvnet/ruflo · 81,754 stars · our test stage: handshake
+- Why: Clear TypeScript MCP bug regarding compositeKey collisions in memory backend.
+- Draft comment: I can patch this compositeKey collision issue using proper JSON serialization like memory-key.ts. Want an MCP audit?
+- Open: https://github.com/ruvnet/ruflo/issues/5427
+
+### 3. [DeusData/codebase-memory-mcp #3446: CommonJS: direct calls through require miss anonymous module.exports funct](https://github.com/DeusData/codebase-memory-mcp/issues/3446) — 9.0/10
+- DeusData/codebase-memory-mcp · 48,656 stars · our test stage: install
+- Why: Direct Node.js MCP server codebase bug involving CommonJS exports. Highly specific and fixable.
+- Draft comment: Hey Aluna, I can fix this CommonJS anonymous export resolution in codebase-memory-mcp. Let's run an MCP reliability audit to catch any other edge cases.
+- Open: https://github.com/DeusData/codebase-memory-mcp/issues/3446
 
 ## Scanned
 
@@ -56,7 +67,7 @@
 - CryptoJobs: 1
 - GitHub bounties: error: invalid literal for int() with base 10: '2,000'
 - HN hiring: 0
-- MCP leads: 2
+- MCP leads: 6
 
 ## Human-only
 
