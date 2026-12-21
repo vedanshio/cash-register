@@ -439,6 +439,11 @@
    "reason": "Clear setup/doctor loop bug in an MCP server, highly fixable by a solo Node/Python specialist.",
    "score": 9.5
   },
+  "mcp:mksglu/context-mode:1622": {
+   "pitch": "Hey! I can submit a quick PR to add Claude and Pi to the HOST_BROKEN table so broken installs skip gracefully. Want me to handle this?",
+   "reason": "Clear bug in npm setup logic for Claude and Pi hosts in MCP context-mode package.",
+   "score": 8.5
+  },
   "mcp:ruvnet/ruflo:5270": {
    "pitch": "Our zero-config harness also failed on this server (our run: handshake stage). Public result: https://vedanshio.github.io/mcp-health/server/ruvnet-ruflo.html \u2014 I can share the run log or exact repro command if that helps narrow it down.",
    "reason": "Recent setup issue in a repo we already tested",
