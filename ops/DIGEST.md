@@ -43,7 +43,24 @@
 
 ## Outreach queue — MCP leads
 
-No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
+### 1. [DeusData/codebase-memory-mcp #3446: CommonJS: direct calls through require miss anonymous module.exports funct](https://github.com/DeusData/codebase-memory-mcp/issues/3446) — 9.0/10
+- DeusData/codebase-memory-mcp · 48,656 stars · our test stage: install
+- Why: Direct Node.js MCP server codebase bug involving CommonJS exports. Highly specific and fixable.
+- Draft comment: Hey Aluna, I can fix this CommonJS anonymous export resolution in codebase-memory-mcp. Let's run an MCP reliability audit to catch any other edge cases.
+- Open: https://github.com/DeusData/codebase-memory-mcp/issues/3446
+
+### 2. [mksglu/context-mode #1622: setup: claude and pi have no HOST_BROKEN entry, so a broken npm install FAILs inste](https://github.com/mksglu/context-mode/issues/1622) — 8.5/10
+- mksglu/context-mode · 34,118 stars · our test stage: handshake
+- Why: Clear bug in npm setup logic for Claude and Pi hosts in MCP context-mode package.
+- Draft comment: Hey! I can submit a quick PR to add Claude and Pi to the HOST_BROKEN table so broken installs skip gracefully. Want me to handle this?
+- Open: https://github.com/mksglu/context-mode/issues/1622
+
+### 3. [firecrawl/firecrawl-mcp-server #878: Security hardening suggestion: pin npx/Docker versions & secret hygiene i](https://github.com/firecrawl/firecrawl-mcp-server/issues/878) — 7.3/10
+- firecrawl/firecrawl-mcp-server · 7,823 stars · our test stage: call
+- Captured error: `No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set — running in keyless mode. firecrawl_scrape and firecrawl_search are free (rate-limited per IP) against the Firecr`
+- Why: Recent setup issue in a repo we already tested
+- Draft comment: Our zero-config harness also failed on this server (our run: call stage: No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set — running in keyless mode. firecrawl_scrape ). Public result: https://vedanshio.github.io/mcp-health/server/firecrawl-firecrawl-mcp-server.html — I can share the
+- Open: https://github.com/firecrawl/firecrawl-mcp-server/issues/878
 
 ## Scanned
 
@@ -51,7 +68,7 @@ No lead scored 5+/10 this run. Automated setup reports are not buyers; do not ch
 - CryptoJobs: 1
 - GitHub bounties: 0
 - HN hiring: 0
-- MCP leads: 1
+- MCP leads: 4
 
 ## Human-only
 
