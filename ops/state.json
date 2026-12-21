@@ -189,6 +189,11 @@
    "reason": "Very low reward ($50) with complex cross-repo bounty mechanics and low broker clarity.",
    "score": 2.0
   },
+  "gh:7102922064": {
+   "pitch": "I specialize in Python automation and MCP server audits, but this low-level tensor operation bounty falls outside my core domain.",
+   "reason": "Requires specialized hardware and deep tensor library internals, outside solo MCP/Python scope.",
+   "score": 1.0
+  },
   "mcp:DeusData/codebase-memory-mcp:3408": {
    "pitch": "Our zero-config harness also failed on this server (our run: install stage). Public result: https://vedanshio.github.io/mcp-health/server/deusdata-codebase-memory-mcp.html \u2014 I can share the run log or exact repro command if that helps narrow it down.",
    "reason": "Recent setup issue in a repo we already tested",
@@ -592,6 +597,7 @@
   "gh:7079764081": "2026-12-18T13:07:47Z",
   "gh:7079813067": "2026-12-18T08:07:42Z",
   "gh:7082144742": "2026-12-18T08:07:42Z",
+  "gh:7102922064": "2026-12-21T16:07:26Z",
   "mcp:DeusData/codebase-memory-mcp:3408": "2026-12-18T14:04:49Z",
   "mcp:DeusData/codebase-memory-mcp:3446": "2026-12-21T02:21:46Z",
   "mcp:KnockOutEZ/wigolo:1058": "2026-12-21T19:14:24Z",
