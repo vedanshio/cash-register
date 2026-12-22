@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-22T09:12:51Z
+# Ops digest — 2026-12-22T10:07:17Z
 
 ## Money status
 
@@ -23,7 +23,7 @@
 - Open: https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards
 
 ### 3. [TokenPocket Holiday Creator Challenge 🎁](https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge) — 5.0/10
-- Superteam · $1,000 USDC · due 2027-01-04 · 363 submissions/comments
+- Superteam · $1,000 USDC · due 2027-01-04 · 368 submissions/comments
 - Why: Weak fit or low expected value
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge
@@ -43,30 +43,29 @@
 
 ## Outreach queue — MCP leads
 
-### 1. [DeusData/codebase-memory-mcp #3463: get_graph_schema reports adr_present: false on a read-only cache (the ADR ](https://github.com/DeusData/codebase-memory-mcp/issues/3463) — 9.0/10
-- DeusData/codebase-memory-mcp · 48,656 stars · our test stage: install
-- Why: Direct SQLite read-only connection issue match. Python/MCP expertise fits the exact bug description.
-- Draft comment: Noticed your sqlite read-only immutable fallback issue. I run MCP server audits and can quickly patch this graph schema bug for you.
-- Open: https://github.com/DeusData/codebase-memory-mcp/issues/3463
+### 1. [KnockOutEZ/wigolo #1063: diff: `old.content_hash` is advertised but rejected with "old.markdown or old.url is ](https://github.com/KnockOutEZ/wigolo/issues/1063) — 8.5/10
+- KnockOutEZ/wigolo · 5,544 stars · our test stage: install
+- Why: Direct MCP input validation bug. Easy to reproduce and test locally.
+- Draft comment: I found the input schema mismatch causing the content_hash rejection in your diff tool. I can submit a tested fix immediately.
+- Open: https://github.com/KnockOutEZ/wigolo/issues/1063
 
-### 2. [mcp-use/mcp-use #3303: cli: dev's reload-failed message flattens the parser's code frame onto one line](https://github.com/mcp-use/mcp-use/issues/3303) — 8.5/10
-- mcp-use/mcp-use · 10,966 stars · our test stage: handshake
-- Captured error: `ytics domains Manage server domains github Manage GitHub App access alerts Manage alert rules checklist Run publishing checks Account: login Sign in to Manufact`
-- Why: Clear CLI error formatting bug in Node toolchain, quick fix for an MCP expert.
-- Draft comment: I can fix the whitespace flattening in `mcp-use dev` so code frames preserve their formatting. Let's connect.
-- Open: https://github.com/mcp-use/mcp-use/issues/3303
+### 2. [KnockOutEZ/wigolo #1060: extract: no `blocked_by_challenge` check, returns empty or wrong data as success on b](https://github.com/KnockOutEZ/wigolo/issues/1060) — 8.5/10
+- KnockOutEZ/wigolo · 5,544 stars · our test stage: install
+- Why: Bot protection handling gap in extract tool. High-value reliability fix.
+- Draft comment: Your extract tool fails silently on bot challenges instead of propagating the error. I can add proper status propagation to match fetch.
+- Open: https://github.com/KnockOutEZ/wigolo/issues/1060
 
-### 3. [mksglu/context-mode #1622: setup: claude and pi have no HOST_BROKEN entry, so a broken npm install FAILs inste](https://github.com/mksglu/context-mode/issues/1622) — 8.0/10
-- mksglu/context-mode · 34,118 stars · our test stage: handshake
-- Why: Clear logic bug in setup fallback table handling for npm shims. Easy node audit target.
-- Draft comment: Spotted the missing HOST_BROKEN entries causing the setup crash. I do targeted MCP audits and can submit a clean PR fix.
-- Open: https://github.com/mksglu/context-mode/issues/1622
+### 3. [KnockOutEZ/wigolo #1062: fetch: plain-text / raw Markdown responses are escaped and their newlines collapsed (](https://github.com/KnockOutEZ/wigolo/issues/1062) — 8.0/10
+- KnockOutEZ/wigolo · 5,544 stars · our test stage: install
+- Why: Clear MCP fetch formatting issue. Simple to debug content-type handling.
+- Draft comment: The plain-text markdown parser is escaping raw strings and dropping newlines. I have a patch ready for your content-type handler.
+- Open: https://github.com/KnockOutEZ/wigolo/issues/1062
 
-### 4. [mksglu/context-mode #1627: setup FAIL: opencode (9c64142b4a92)](https://github.com/mksglu/context-mode/issues/1627) — 7.5/10
-- mksglu/context-mode · 34,118 stars · our test stage: handshake
-- Why: Node.js config file replacement failure during setup. Clear terminal/filesystem error.
-- Draft comment: Hit this opencode setup config replace error too. I specialize in MCP server debugging and can harden your setup handshake.
-- Open: https://github.com/mksglu/context-mode/issues/1627
+### 4. [KnockOutEZ/wigolo #1061: agent: `max_tokens_out` and `include_full_markdown: false` are ignored whenever a `sc](https://github.com/KnockOutEZ/wigolo/issues/1061) — 8.0/10
+- KnockOutEZ/wigolo · 5,544 stars · our test stage: install
+- Why: MCP agent parameter override bug. Straightforward logic fix in Node/Python.
+- Draft comment: Token budgets and include_full_markdown are being overridden when schemas are present. I can fix this parameter precedence bug for you.
+- Open: https://github.com/KnockOutEZ/wigolo/issues/1061
 
 ## Scanned
 
