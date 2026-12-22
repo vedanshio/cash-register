@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-22T09:07:22Z
+# Ops digest — 2026-12-22T09:12:51Z
 
 ## Money status
 
@@ -23,7 +23,7 @@
 - Open: https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards
 
 ### 3. [TokenPocket Holiday Creator Challenge 🎁](https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge) — 5.0/10
-- Superteam · $1,000 USDC · due 2027-01-04 · 362 submissions/comments
+- Superteam · $1,000 USDC · due 2027-01-04 · 363 submissions/comments
 - Why: Weak fit or low expected value
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge
@@ -43,7 +43,30 @@
 
 ## Outreach queue — MCP leads
 
-No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
+### 1. [DeusData/codebase-memory-mcp #3463: get_graph_schema reports adr_present: false on a read-only cache (the ADR ](https://github.com/DeusData/codebase-memory-mcp/issues/3463) — 9.0/10
+- DeusData/codebase-memory-mcp · 48,656 stars · our test stage: install
+- Why: Direct SQLite read-only connection issue match. Python/MCP expertise fits the exact bug description.
+- Draft comment: Noticed your sqlite read-only immutable fallback issue. I run MCP server audits and can quickly patch this graph schema bug for you.
+- Open: https://github.com/DeusData/codebase-memory-mcp/issues/3463
+
+### 2. [mcp-use/mcp-use #3303: cli: dev's reload-failed message flattens the parser's code frame onto one line](https://github.com/mcp-use/mcp-use/issues/3303) — 8.5/10
+- mcp-use/mcp-use · 10,966 stars · our test stage: handshake
+- Captured error: `ytics domains Manage server domains github Manage GitHub App access alerts Manage alert rules checklist Run publishing checks Account: login Sign in to Manufact`
+- Why: Clear CLI error formatting bug in Node toolchain, quick fix for an MCP expert.
+- Draft comment: I can fix the whitespace flattening in `mcp-use dev` so code frames preserve their formatting. Let's connect.
+- Open: https://github.com/mcp-use/mcp-use/issues/3303
+
+### 3. [mksglu/context-mode #1622: setup: claude and pi have no HOST_BROKEN entry, so a broken npm install FAILs inste](https://github.com/mksglu/context-mode/issues/1622) — 8.0/10
+- mksglu/context-mode · 34,118 stars · our test stage: handshake
+- Why: Clear logic bug in setup fallback table handling for npm shims. Easy node audit target.
+- Draft comment: Spotted the missing HOST_BROKEN entries causing the setup crash. I do targeted MCP audits and can submit a clean PR fix.
+- Open: https://github.com/mksglu/context-mode/issues/1622
+
+### 4. [mksglu/context-mode #1627: setup FAIL: opencode (9c64142b4a92)](https://github.com/mksglu/context-mode/issues/1627) — 7.5/10
+- mksglu/context-mode · 34,118 stars · our test stage: handshake
+- Why: Node.js config file replacement failure during setup. Clear terminal/filesystem error.
+- Draft comment: Hit this opencode setup config replace error too. I specialize in MCP server debugging and can harden your setup handshake.
+- Open: https://github.com/mksglu/context-mode/issues/1627
 
 ## Scanned
 
@@ -51,7 +74,7 @@ No lead scored 5+/10 this run. Automated setup reports are not buyers; do not ch
 - CryptoJobs: 1
 - GitHub bounties: 0
 - HN hiring: 0
-- MCP leads: 1
+- MCP leads: 6
 
 ## Human-only
 
