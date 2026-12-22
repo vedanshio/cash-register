@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-22T06:07:26Z
+# Ops digest — 2026-12-22T07:07:48Z
 
 ## Money status
 
@@ -23,7 +23,7 @@
 - Open: https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards
 
 ### 3. [TokenPocket Holiday Creator Challenge 🎁](https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge) — 5.0/10
-- Superteam · $1,000 USDC · due 2027-01-04 · 349 submissions/comments
+- Superteam · $1,000 USDC · due 2027-01-04 · 354 submissions/comments
 - Why: Weak fit or low expected value
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge
@@ -43,7 +43,30 @@
 
 ## Outreach queue — MCP leads
 
-No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
+### 1. [DeusData/codebase-memory-mcp #3463: get_graph_schema reports adr_present: false on a read-only cache (the ADR ](https://github.com/DeusData/codebase-memory-mcp/issues/3463) — 9.0/10
+- DeusData/codebase-memory-mcp · 48,656 stars · our test stage: install
+- Why: Direct SQLite read-only connection issue match. Python/MCP expertise fits the exact bug description.
+- Draft comment: Noticed your sqlite read-only immutable fallback issue. I run MCP server audits and can quickly patch this graph schema bug for you.
+- Open: https://github.com/DeusData/codebase-memory-mcp/issues/3463
+
+### 2. [mksglu/context-mode #1622: setup: claude and pi have no HOST_BROKEN entry, so a broken npm install FAILs inste](https://github.com/mksglu/context-mode/issues/1622) — 8.0/10
+- mksglu/context-mode · 34,118 stars · our test stage: handshake
+- Why: Clear logic bug in setup fallback table handling for npm shims. Easy node audit target.
+- Draft comment: Spotted the missing HOST_BROKEN entries causing the setup crash. I do targeted MCP audits and can submit a clean PR fix.
+- Open: https://github.com/mksglu/context-mode/issues/1622
+
+### 3. [mksglu/context-mode #1627: setup FAIL: opencode (9c64142b4a92)](https://github.com/mksglu/context-mode/issues/1627) — 7.5/10
+- mksglu/context-mode · 34,118 stars · our test stage: handshake
+- Why: Node.js config file replacement failure during setup. Clear terminal/filesystem error.
+- Draft comment: Hit this opencode setup config replace error too. I specialize in MCP server debugging and can harden your setup handshake.
+- Open: https://github.com/mksglu/context-mode/issues/1627
+
+### 4. [firecrawl/firecrawl-mcp-server #878: Security hardening suggestion: pin npx/Docker versions & secret hygiene i](https://github.com/firecrawl/firecrawl-mcp-server/issues/878) — 7.3/10
+- firecrawl/firecrawl-mcp-server · 7,823 stars · our test stage: call
+- Captured error: `No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set — running in keyless mode. firecrawl_scrape and firecrawl_search are free (rate-limited per IP) against the Firecr`
+- Why: Recent setup issue in a repo we already tested
+- Draft comment: Our zero-config harness also failed on this server (our run: call stage: No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set — running in keyless mode. firecrawl_scrape ). Public result: https://vedanshio.github.io/mcp-health/server/firecrawl-firecrawl-mcp-server.html — I can share the
+- Open: https://github.com/firecrawl/firecrawl-mcp-server/issues/878
 
 ## Scanned
 
@@ -51,7 +74,7 @@ No lead scored 5+/10 this run. Automated setup reports are not buyers; do not ch
 - CryptoJobs: 1
 - GitHub bounties: 0
 - HN hiring: 0
-- MCP leads: 0
+- MCP leads: 5
 
 ## Human-only
 
