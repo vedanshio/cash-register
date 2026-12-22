@@ -4,22 +4,22 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Crect width=%27100%27 height=%27100%27 rx=%2722%27 fill=%27%230b1220%27/%3E%3Cpath d=%27M50 18 82 50 50 82 18 50Z%27 fill=%27none%27 stroke=%27%237ee0c0%27 stroke-width=%277%27/%3E%3Ccircle cx=%2750%27 cy=%2750%27 r=%278%27 fill=%27%238ab4ff%27/%3E%3C/svg%3E">
-  <title>Crypto Invoice Generator v1.1.1 — CiteSignal</title>
-  <meta name="description" content="Professional printable invoices with a BTC/ETH/SOL address + QR for the payer. 100% client-side.">
+  <title>Crypto Invoice Generator — Free, No Signup — CiteSignal</title>
+  <meta name="description" content="Free printable crypto invoices with a BTC, ETH or SOL address and scannable QR. 100% client-side, no account, public-domain source.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="CiteSignal">
-  <meta property="og:title" content="Crypto Invoice Generator v1.1.1 — CiteSignal">
-  <meta property="og:description" content="Professional printable invoices with a BTC/ETH/SOL address + QR for the payer. 100% client-side.">
+  <meta property="og:title" content="Crypto Invoice Generator — Free, No Signup — CiteSignal">
+  <meta property="og:description" content="Free printable crypto invoices with a BTC, ETH or SOL address and scannable QR. 100% client-side, no account, public-domain source.">
   <meta property="og:url" content="https://vedanshio.github.io/cash-register/tools/crypto-invoice-generator/">
   <meta property="og:image" content="https://vedanshio.github.io/cash-register/og/crypto-invoice-generator.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Crypto Invoice Generator v1.1.1">
+  <meta property="og:image:alt" content="Crypto Invoice Generator — free">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Crypto Invoice Generator v1.1.1 — CiteSignal">
-  <meta name="twitter:description" content="Professional printable invoices with a BTC/ETH/SOL address + QR for the payer. 100% client-side.">
+  <meta name="twitter:title" content="Crypto Invoice Generator — Free, No Signup — CiteSignal">
+  <meta name="twitter:description" content="Free printable crypto invoices with a BTC, ETH or SOL address and scannable QR. 100% client-side, no account.">
   <meta name="twitter:image" content="https://vedanshio.github.io/cash-register/og/crypto-invoice-generator.png">
-  
+
   <link rel="stylesheet" href="../../css/style.css?v=18">
   <script>(function(){try{var t=localStorage.getItem("cr.theme");if(!t)t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t);if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.setAttribute("data-reduced","1");}else{document.documentElement.classList.add("js");setTimeout(function(){document.documentElement.classList.add("reveal-fallback")},1200);}}catch(e){}})();</script>
   <link rel="preload" href="../../fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -61,17 +61,17 @@
     </script>
 
     <div class="hero">
-      <p class="eyebrow">Invoice tool</p>
+      <p class="eyebrow">Free invoice tool · v1.1.1</p>
       <h1>Crypto Invoice Generator</h1>
       <p>Professional, printable invoices with your <strong>BTC, ETH or SOL</strong> address and a
          scannable payment QR right on the invoice.
          <strong>Invoice in coins nobody can freeze — or in whatever your client insists on.</strong>
          100% client-side: nothing leaves your browser.</p>
       <div class="row">
-        <a class="btn" href="checkout.html">Get it — <span data-price-for="crypto-invoice-generator">$19</span></a>
-        <a class="btn ghost" href="app.html">Try it free in the browser →</a>
+        <a class="btn" href="app.html">Open the free app →</a>
+        <a class="btn ghost" href="https://github.com/vedanshio/cash-register-releases/releases/download/crypto-invoice-generator-v1.1.1/crypto-invoice-generator-v1.1.1.zip" target="_blank" rel="noopener">Download offline copy (free)</a>
       </div>
-      <div class="banner" data-demo-banner></div>
+      <p class="muted" style="margin-top:10px">Free forever · no signup · no email required · public-domain source</p>
     </div>
 
     <section class="section reveal">
@@ -87,82 +87,90 @@
           BIP-21 for BTC, Solana Pay for SOL, EIP-681 for native ETH on Ethereum or Base.</p></div>
         <div class="card"><h3>🎛️ Optional: custom token</h3><p>Your store never touches stablecoins —
           but if a client insists on paying in some other EVM token, paste the contract address and
-          the QR switches to a token transfer. Your call, in your copy of the tool.</p></div>
+          the QR switches to a token transfer. Your call.</p></div>
         <div class="card"><h3>🔒 Client-side only</h3><p>No accounts, no uploads, no telemetry. Your rates and
           addresses live in your browser's localStorage. Export a standalone HTML invoice anytime.</p></div>
       </div>
     </section>
 
     <section class="section reveal">
-      <h2>What's in the download</h2>
+      <h2>Free offline copy</h2>
       <ul>
         <li><code>app.html</code> — the full app, works offline (v1.1.1)</li>
         <li><code>css/</code>, <code>js/</code>, <code>fonts/</code> — bundled so nothing is fetched at runtime</li>
         <li><code>README.md</code> — usage, custom-token billing, invoice history backup</li>
-        <li>Free minor updates for life (re-download any time with your order id)</li>
       </ul>
-      <p><strong>Price: <span data-price-for="crypto-invoice-generator">$19</span></strong>
-         one-off · pay in BTC, ETH (Ethereum mainnet or Base) or SOL — or stablecoins (USDC, USDT, USDG).</p>
-      <a class="btn" href="checkout.html">Buy with crypto →</a>
+      <p>No payment and no email needed. <a href="https://github.com/vedanshio/cash-register-releases/releases/download/crypto-invoice-generator-v1.1.1/crypto-invoice-generator-v1.1.1.zip" target="_blank" rel="noopener">Download the offline ZIP</a>
+         or <a href="https://github.com/vedanshio/cash-register" target="_blank" rel="noopener">browse the source on GitHub</a>.
+         Both are free, and the source is public domain (Unlicense).</p>
+    </section>
+
+    <section class="section reveal">
+      <h2>Billing multiple clients every month?</h2>
+      <div class="card">
+        <h3>Crypto Invoice Desk — clients, batch &amp; ledger</h3>
+        <p>The free generator handles one invoice at a time. If you bill several clients and need saved
+           client records, invoice history, batch creation, reminders and a revenue ledger, the
+           Crypto Invoice Desk skill adds that workflow for AI agents. One-time <strong>$12</strong> on Agensi.</p>
+        <div class="row">
+          <a class="btn" href="https://www.agensi.io/skills/crypto-invoice-desk-clients-batch-ledger" target="_blank" rel="noopener">See Crypto Invoice Desk on Agensi →</a>
+          <a class="btn ghost small" href="https://www.agensi.io/skills/crypto-invoice-generator-btc-eth-sol-qr" target="_blank" rel="noopener">Free Python skill for agents</a>
+        </div>
+      </div>
     </section>
 
     <section class="section faq reveal">
       <p class="eyebrow">Support</p>
       <h2>FAQ</h2>
       <details>
-        <summary>If the app is free, what is the $19 for?</summary>
-        <p>The web app is free to use, and the source is public domain. The $19 pack is a
-           self-contained copy for your own disk — the app, bundled CSS/JS/fonts, the standalone
-           HTML export, and a README. You're paying for the offline packaging, not a license.</p>
+        <summary>Is it really free?</summary>
+        <p>Yes — every feature on this page is free, with no signup, no email gate and no upsell in the
+           app. The web app runs in your browser and the offline ZIP is a free download. If you want the
+           multi-client workflow (clients, batch, ledger, reminders), the optional
+           <a href="https://www.agensi.io/skills/crypto-invoice-desk-clients-batch-ledger" target="_blank" rel="noopener">Crypto Invoice Desk</a>
+           is $12 on Agensi.</p>
       </details>
       <details>
         <summary>Is it open source?</summary>
-        <p>Yes. The store source is public on
+        <p>Yes. The source is public on
            <a href="https://github.com/vedanshio/cash-register" target="_blank" rel="noopener">GitHub</a>
            under the Unlicense (public domain), so you can inspect exactly what runs in your browser.</p>
       </details>
       <details>
-        <summary>Can I get a refund?</summary>
-        <p>Yes — 7-day refund, no questions: email
-           <a href="mailto:vedansh.desk@gmail.com">vedansh.desk@gmail.com</a> with your order id and
-           you get it back to your sending address.</p>
+        <summary>Does it work offline?</summary>
+        <p>Yes. Download the free offline ZIP, keep the folder together and open <code>app.html</code> in
+           any browser — the CSS, fonts and scripts are bundled. The exported standalone HTML invoice is
+           also self-contained and works without this site.</p>
+      </details>
+      <details>
+        <summary>Which wallet does my client need?</summary>
+        <p>Any wallet that holds <strong>BTC, ETH or SOL</strong> works — for example MetaMask,
+           Trust Wallet, Coinbase Wallet, Phantom, Solflare, BlueWallet, Rabby, Electrum or Sparrow,
+           or a hardware wallet like Ledger or Trezor. Using an exchange such as Coinbase, Binance or
+           Kraken? Your client chooses <strong>Withdraw / Send</strong> and picks the matching coin and
+           network. ETH has two options — <strong>Ethereum mainnet</strong> and <strong>Base</strong>;
+           they share the same address, so pick the network on the invoice and tell your client to send
+           on that network. If a client insists on an EVM token, use the custom-token field with the
+           token's official contract address. New to crypto? Read the
+           <a href="../../crypto-guide.html">4-step payment guide</a>. Stuck? Email
+           <a href="mailto:vedansh.desk@gmail.com">vedansh.desk@gmail.com</a>.</p>
+      </details>
+      <details>
+        <summary>Is my data private?</summary>
+        <p>Yes. Everything stays in your browser's localStorage — no account, no server upload and no
+           telemetry. Clearing your browser data clears the app's saved state, so keep a backup of your
+           invoices if you need one. Questions? Email
+           <a href="mailto:vedansh.desk@gmail.com">vedansh.desk@gmail.com</a>.</p>
       </details>
       <details>
         <summary>Do I get updates?</summary>
-        <p>Free minor updates for life. New versions are listed on the public
-           <a href="../../changelog.html">changelog</a>; re-download with your order id any time.</p>
+        <p>Yes, free. New versions are listed on the public <a href="../../changelog.html">changelog</a>
+           and on this page — re-download the offline copy any time.</p>
       </details>
       <details>
         <summary>How fast is support?</summary>
         <p>Email-only (<a href="mailto:vedansh.desk@gmail.com">vedansh.desk@gmail.com</a>), usually
            same-day. No ticket portal, no chatbot.</p>
-      </details>
-      <details>
-        <summary>Which wallet do I need?</summary>
-        <p>Any wallet that holds <strong>BTC, ETH or SOL</strong> works — for example MetaMask,
-           Trust Wallet, Coinbase Wallet, Phantom, Solflare, BlueWallet, Rabby, Electrum or Sparrow,
-           or a hardware wallet like Ledger or Trezor. Using an exchange such as Coinbase, Binance or
-           Kraken? Choose <strong>Withdraw / Send</strong> and pick the matching coin and network.
-           Checkout shows the exact amount and a QR code — scan, send, done. ETH has two options:
-           <strong>Ethereum mainnet</strong> and <strong>Base</strong>; they share the same address, so
-           pick the network shown at checkout. Prefer a digital dollar? <strong>USDC, USDT or USDG</strong>
-           are accepted on eight networks too (checkout lists the matching <strong>official token ID</strong>):
-           send the exact USD amount, then email the transaction ID from checkout and we confirm by hand
-           and swap it to BTC / ETH / SOL right away. New to crypto? Read the
-           <a href="../../crypto-guide.html">4-step payment guide</a>. Stuck? Email
-           <a href="mailto:vedansh.desk@gmail.com">vedansh.desk@gmail.com</a> with your order id.</p>
-      </details>
-      <details>
-        <summary>Is my payment safe?</summary>
-        <p>You send directly to the founder's wallet from your own — no account, no card, no
-           middleman. Native <strong>BTC, ETH and SOL</strong> payments are matched to your order
-           automatically by their unique amount and memo (where the network supports one). Stablecoin
-           payments (<strong>USDC, USDT or USDG</strong>) are confirmed by hand: email us the transaction
-           ID from checkout, we check the payment and swap it to BTC / ETH / SOL right away. Refunds
-           within 7 days if anything is off. The <a href="../../crypto-guide.html">crypto guide</a>
-           shows exactly what happens after you send; questions? Email
-           <a href="mailto:vedansh.desk@gmail.com">vedansh.desk@gmail.com</a> with your order id —
-           usually same-day.</p>
       </details>
     </section>
   <footer>
@@ -182,7 +190,7 @@
   </footer>
   </div>
   <script src="../../js/qr.js"></script>
-  <script src="../../js/store.js?v=20"></script>
+  <script src="../../js/store.js?v=21"></script>
   <script src="../../js/motion.js"></script>
   <!-- ANALYTICS-BEACON (optional Cloudflare Web Analytics — replace this comment with the JS beacon) -->
 <script data-goatcounter="https://xionmicrotools.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>

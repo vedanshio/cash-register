@@ -145,9 +145,9 @@
   var CARD_COPY = {
     "crypto-invoice-generator": {
       headline: "Look professional when crypto clients pay you",
-      bullets: ["Printable invoice + QR any wallet can scan",
-                "BTC / ETH (Base) / SOL in one tool",
-                "100% client-side — no data leaves your device"]
+      bullets: ["Free forever — no signup, no payment",
+                "Printable invoice + QR any wallet can scan",
+                "BTC / ETH (Base) / SOL — 100% client-side"]
     },
     "cron-ping-monitor": {
       headline: "Know a cron job died before your users do",
@@ -211,16 +211,20 @@
         var bullets = copy.bullets.slice(0, 3).map(function (b) {
           return "<li>" + esc(b) + "</li>";
         }).join("");
+        var priceRow = t.free
+          ? "<div class='price'><span class='price--big'>Free</span> <small>no signup, no payment</small></div>"
+          : "<div class='price'><span class='price--big'>" + money(t.price_usd) + "</span>" +
+            " <small>" + (isSub ? "/month, crypto" : "one-off, crypto") + "</small></div>";
+        var actions = t.free
+          ? "<a class='btn' href='" + esc(abs(t.landing)) + "'>Use free tool</a>"
+          : "<a class='btn' href='" + esc(abs(t.checkout)) + "'>Buy with crypto</a>" +
+            "<a class='btn ghost small' href='" + esc(abs(t.landing)) + "'>Details</a>";
         return "<div class='card tool-card' data-tool-card='" + esc(id) + "'>" +
           "<h3>" + esc(copy.headline) + "</h3>" +
           "<p class='tool-card--what'>" + esc(t.name) + "</p>" +
           (bullets ? "<ul class='tool-card--bullets'>" + bullets + "</ul>" : "<p>" + esc(t.blurb) + "</p>") +
-          "<div class='price'><span class='price--big'>" + money(t.price_usd) + "</span>" +
-            " <small>" + (isSub ? "/month, crypto" : "one-off, crypto") + "</small></div>" +
-          "<div class='row'>" +
-            "<a class='btn' href='" + esc(abs(t.checkout)) + "'>Buy with crypto</a>" +
-            "<a class='btn ghost small' href='" + esc(abs(t.landing)) + "'>Details</a>" +
-          "</div>" +
+          priceRow +
+          "<div class='row'>" + actions + "</div>" +
           "</div>";
       }).join("");
       var b = $("[data-bundle]");
@@ -477,6 +481,13 @@
         if (tool) tool.id = item;
       }
       if (!tool) { root.innerHTML = "<p class='muted'>Unknown item.</p>"; return; }
+      if (tool.free) {
+        var freeUrl = abs(tool.landing || "/");
+        root.innerHTML = "<div class='card' style='max-width:640px'><h3>This tool is free</h3>" +
+          "<p>No payment or checkout is needed. Open the free app and start invoicing.</p>" +
+          "<a class='btn' href='" + esc(freeUrl) + "'>Open the free tool →</a></div>";
+        return;
+      }
       $$("[data-tool-name]").forEach(function (el) { el.textContent = tool.name; });
 
       if (urlOrder) { renderCheckoutWithOrder(cat, tool, urlOrder); }
@@ -683,8 +694,8 @@
         ? "<div class='upsell'>🔁 <strong>Want this every week?</strong> The weekly Citation Monitor is $19/month — " +
           "same 36 questions, tracked week over week. " +
           "<a href='" + abs("/tools/citation-monitor-weekly-digest/") + "'>See the weekly plan →</a></div>"
-        : ["crypto-invoice-generator", "cron-ping-monitor", "telegram-broadcaster"].indexOf(tool.id) >= 0
-        ? "<div class='upsell'>💎 <strong>Get all 3 tools for $39</strong> — one payment, lifetime updates. " +
+        : ["cron-ping-monitor", "telegram-broadcaster"].indexOf(tool.id) >= 0
+        ? "<div class='upsell'>💎 <strong>Get both paid tools for $19</strong> — one payment, lifetime updates. " +
           "<a href='" + abs("/checkout.html?item=bundle") + "'>See the bundle →</a></div>"
         : "") +
       "<p class='hint'>New to crypto? Read the <a href='" + abs("/crypto-guide.html") + "'>plain-English payment guide</a> (1 min) — it explains wallets, networks, fees and memos. " +

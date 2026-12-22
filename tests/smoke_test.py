@@ -85,13 +85,13 @@ def main() -> None:
           and all(k not in cfg["watchers"] for k in ("sol_usdt_mint",)))
 
     # 2. order creation (ETH native default) -----------------------------------
-    order = cr.create_order("crypto-invoice-generator", 19.00)
+    order = cr.create_order("cron-ping-monitor", 9.00)
     check("create_order returns unique id", order["order_id"].startswith("CR-"))
     check("default chain is eth", order["chain"] == "eth")
     check("default ETH order is on Ethereum mainnet", order["chain_name"] == "Ethereum")
     check("memo == order id", order["memo"] == order["order_id"])
     step = 10 ** 13  # 0.00001 ETH
-    base_order = cr.create_order("crypto-invoice-generator", 19.00, chain="eth_base")
+    base_order = cr.create_order("cron-ping-monitor", 9.00, chain="eth_base")
     check("eth_base order is native ETH on Base",
           base_order["chain"] == "eth_base" and base_order["chain_name"] == "Base"
           and base_order["currency"] == "ETH" and base_order["address"] == order["address"]
@@ -101,7 +101,7 @@ def main() -> None:
     check("ETH raw_amount is integer wei", isinstance(wei, int))
     check("ETH amount in clean 0.00001 ETH steps", wei % step == 0)
     check("ETH wei float64-exact (13 trailing zeros)", ((wei // step) * 5 ** 13) < 2 ** 53)
-    more = [cr.create_order("crypto-invoice-generator", 19.00) for _ in range(11)]
+    more = [cr.create_order("cron-ping-monitor", 9.00) for _ in range(11)]
     all_raws = [wei] + [o["raw_amount"] for o in more]
     check("12 same-price orders all get DISTINCT exact amounts (no zero-noise, bump-guard)",
           len(set(all_raws)) == 12 and all(isinstance(r, int) and r % step == 0 for r in all_raws))
@@ -171,10 +171,10 @@ def main() -> None:
     cr.write_order_assets(paid, cfg=cfg, site_dir=TMP / "site")  # mirror mark_paid's site sync
     cr.write_order_assets(btc_order, cfg=cfg, site_dir=TMP / "site")
     payload = json.loads((TMP / "site" / "data" / "orders" / f"{order['order_id']}.json").read_text())
-    check("paid order exposes download url (v1.1.1 zip)",
-          payload["download"]["url"].endswith("crypto-invoice-generator-v1.1.1.zip"))
+    check("paid order exposes download url (cron-ping-monitor v1.0.1 zip)",
+          payload["download"]["url"].endswith("cron-ping-monitor-v1.0.1.zip"))
     check("download url carries the release tag segment (QA fix: no bare /download/<file>)",
-          "/download/crypto-invoice-generator-v1.1.1/" in payload["download"]["url"])
+          "/download/cron-ping-monitor-v1.0.1/" in payload["download"]["url"])
     check("awaiting order hides download url",
           json.loads((TMP / "site" / "data" / "orders" / f"{btc_order['order_id']}.json")
                      .read_text())["download"] is None)
@@ -218,8 +218,8 @@ def main() -> None:
     # 11. demo fixtures --------------------------------------------------------------
     made = cr.create_demo_fixtures(cfg=cfg, site_dir=TMP / "site")
     check("demo fixtures created", {o["order_id"] for o in made} == {"DEMO-0001", "DEMO-0002"})
-    check("demo fixture #1 is crypto-invoice-generator on eth",
-          made[0]["tool_id"] == "crypto-invoice-generator" and made[0]["chain"] == "eth")
+    check("demo fixture #1 is cron-ping-monitor on eth",
+          made[0]["tool_id"] == "cron-ping-monitor" and made[0]["chain"] == "eth")
 
     # 12. ingest buyer-reported order --------------------------------------------------
     ing = cr.ingest_order("CR-QQQQ1111", "cron-ping-monitor", cfg=cfg)
@@ -367,7 +367,8 @@ def main() -> None:
                 footers_ok = False
                 stale.append(str(p.relative_to(site)))
     check("every page footer uses 'stablecoin payments accepted' wording", footers_ok, str(stale))
-    checkouts = [site / "checkout.html"] + sorted((site / "tools").glob("*/checkout.html"))
+    checkouts = [site / "checkout.html"] + [p for p in sorted((site / "tools").glob("*/checkout.html"))
+                                           if p.parent.name != "crypto-invoice-generator"]
     checkout_copy_ok = all(
         "Pick a payment option" in p.read_text(encoding="utf-8")
         and "listed further down" in p.read_text(encoding="utf-8")
@@ -377,8 +378,7 @@ def main() -> None:
     _norm = lambda p: re.sub(r"\s+", " ", p.read_text(encoding="utf-8"))
     wallet_faqs = [site / "tools" / t / "index.html" for t in (
         "citation-audit-once", "mcp-private-report", "citation-monitor-weekly-digest",
-        "citation-monitor-agency", "cron-ping-monitor", "telegram-broadcaster",
-        "crypto-invoice-generator")]
+        "citation-monitor-agency", "cron-ping-monitor", "telegram-broadcaster")]
     wallet_ok = all(
         all(needle in _norm(p) for needle in (
             "<summary>Which wallet do I need?</summary>",
@@ -389,7 +389,7 @@ def main() -> None:
         for p in wallet_faqs)
     safe_pages = [site / "tools" / t / "index.html" for t in (
         "citation-monitor-agency", "citation-monitor-weekly-digest", "cron-ping-monitor",
-        "telegram-broadcaster", "crypto-invoice-generator")]
+        "telegram-broadcaster")]
     safe_ok = all(
         all(needle in _norm(p) for needle in (
             "<summary>Is my payment safe?</summary>",
@@ -434,21 +434,21 @@ def main() -> None:
     readme = (REPO / "README.md").read_text(encoding="utf-8")
     check("README reflects dual ETH networks + visible stablecoin alternative",
           "Ethereum mainnet or Base" in readme and "always-visible stablecoin section" in readme
-          and "Lifetime bundle (all 3 tools) | **$39**" in readme
+          and "Paid tools bundle (2 tools + free invoice kit) | **$19**" in readme
           and "collapsed fallback panel" not in readme)
     checkout_html = (site / "checkout.html").read_text(encoding="utf-8")
     check("checkout loads store.js", "store.js?v=" in checkout_html)
 
     # 14. bundle is a first-class purchasable item (regression: $19 bug) ------------------
     bcfg = _bundle_item(cfg, "bundle")
-    check("bundle item priced 39 (not a tool price)",
-          bcfg["price_usd"] == 39 and bcfg["price_usd"] not in (19, 9, 15))
+    check("bundle item priced 19",
+          bcfg["price_usd"] == 19)
     check("bundle release file configured", bcfg["release_file"] == "cash-register-bundle-v1.1.1.zip")
     check("bundle checkout is root checkout with item param",
           bcfg["checkout"] == "/checkout.html?item=bundle")
     check("bundle accepts all chains", set(bcfg["chains"]) == {"eth", "eth_base", "sol", "btc"})
     b_order = cr.create_order("bundle", chain="eth")
-    check("bundle order charges 39 USD", b_order["price_usd"] == 39)
+    check("bundle order charges 19 USD", b_order["price_usd"] == 19)
     b_pub = cr.public_order(b_order, cfg)
     check("bundle order checkout_url is well-formed (?item=bundle&order=…)",
           b_pub["checkout_url"].startswith("/checkout.html?item=bundle&order=")
@@ -465,7 +465,7 @@ def main() -> None:
     check("catalog bundle block carries checkout + release",
           catalog_b["checkout"] == "/checkout.html?item=bundle"
           and catalog_b["release_file"] == "cash-register-bundle-v1.1.1.zip"
-          and catalog_b["price_usd"] == 39)
+          and catalog_b["price_usd"] == 19)
 
     # 15. buyer-facing flows are email-only (Telegram is dead for us) ---------------------
     idx = (site / "index.html").read_text(encoding="utf-8")
@@ -524,8 +524,8 @@ def main() -> None:
     check("audit checkout does not show a monthly suffix for email delivery",
           'tool.billing === "monthly" || tool.delivery === "email"' not in store_js)
     check("bundle upsell only on the three tools in the bundle",
-          "Get all 3 tools for $39" in store_js
-          and '["crypto-invoice-generator", "cron-ping-monitor", "telegram-broadcaster"].indexOf(tool.id)' in store_js)
+          "Get both paid tools for $19" in store_js
+          and '["cron-ping-monitor", "telegram-broadcaster"].indexOf(tool.id)' in store_js)
     check("crypto-guide page exists + linked from every checkout",
           (site / "crypto-guide.html").is_file()
           and 'abs("/crypto-guide.html")' in store_js)

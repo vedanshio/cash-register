@@ -79,12 +79,12 @@ tools:
   crypto-invoice-generator:
     name: "Crypto Invoice Generator"
     blurb: "Professional printable invoices with a BTC/ETH/SOL address + QR for the payer. 100% client-side."
-    price_usd: 19
+    price_usd: 0
+    free: true
     chains: [eth, eth_base, sol, btc]
     default_chain: eth
     release_file: "crypto-invoice-generator-v1.1.1.zip"
     landing: "/tools/crypto-invoice-generator/"
-    checkout: "/tools/crypto-invoice-generator/checkout.html"
   cron-ping-monitor:
     name: "Cron Ping Monitor"
     blurb: "A tiny cron-friendly uptime pinger with a static status page you can host anywhere for $0."
@@ -176,6 +176,6 @@ tools:
     delivery_note: "Three white-label reports emailed within 5 business days of receiving the 3 brand URLs, one line on what each client sells, buyer use cases, competitors, and your agency logo. Delivered by email only — no download."
 
 bundle:
-  price_usd: 39
-  note: "All three tools, lifetime updates, one payment."
+  price_usd: 19
+  note: "Cron Ping Monitor + Telegram Bot, lifetime updates, one payment. The free invoice kit is included as a bonus."
   release_file: "cash-register-bundle-v1.1.1.zip"

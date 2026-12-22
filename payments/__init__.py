@@ -82,6 +82,8 @@ def create_order(tool_id: str, price_usd: float | None = None, *,
     """Create a new order with a unique id, memo and exact crypto amount."""
     cfg = cfg or load_config()
     tool = _tool_cfg(cfg, tool_id)
+    if tool.get("free"):
+        raise ValueError(f"tool '{tool_id}' is free — no order or payment needed")
     if price_usd is None:
         price_usd = float(tool.get("price_usd") or 0)
     if chain is None:
@@ -397,6 +399,7 @@ def write_catalog(*, cfg: dict | None = None, site_dir: str | Path | None = None
             "name": tool.get("name", tid),
             "blurb": tool.get("blurb", ""),
             "price_usd": tool.get("price_usd"),
+            "free": bool(tool.get("free")),
             "chains": tool.get("chains", list(VALID_CHAINS)),
             "landing": tool.get("landing"),
             "checkout": tool.get("checkout"),
@@ -473,8 +476,8 @@ def create_demo_fixtures(*, cfg: dict | None = None,
     site = Path(site_dir) if site_dir else DEFAULT_SITE_DIR
     made = []
     specs = [
-        ("DEMO-0001", "crypto-invoice-generator", "eth", "paid"),
-        ("DEMO-0002", "cron-ping-monitor", "sol", "awaiting_payment"),
+        ("DEMO-0001", "cron-ping-monitor", "eth", "paid"),
+        ("DEMO-0002", "telegram-broadcaster", "sol", "awaiting_payment"),
     ]
     conn = db.connect()
     try:

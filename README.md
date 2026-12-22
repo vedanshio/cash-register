@@ -179,10 +179,10 @@ Run `python3 -m payments doctor` to probe every chain API before launch.
 
 | Item | Price | Why |
 |---|---|---|
-| Crypto Invoice Generator | **$19** | Highest demand (crypto B2B invoicing is a proven wedge); saves hours per client |
+| Crypto Invoice Generator | **Free** | Free browser app + free offline ZIP; public-domain source. Paid workflow is Crypto Invoice Desk on Agensi ($12) |
 | Cron Ping Monitor | **$9** | Impulse-buy tier; status page is instantly understandable |
 | Telegram Broadcast Bot | **$15** | Mid-tier; direct revenue value for list owners |
-| Lifetime bundle (all 3 tools) | **$39** | Cheaper than the three separately ($43); lifetime updates |
+| Paid tools bundle (2 tools + free invoice kit) | **$19** | Cheaper than the two paid tools separately ($24); lifetime updates |
 | Citation Monitor — Weekly Digest | **$19 / month** | Recurring weekly AI-visibility tracking |
 | Citation Monitor — Agency (3 brands) | **$39 / month** | Weekly per-brand digests for a roster |
 | MCP Private Report — Config-Aware | **$19** | Private MCP run with captured errors and ranked fixes |
