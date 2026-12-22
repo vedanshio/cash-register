@@ -3,29 +3,27 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta http-equiv="refresh" content="1; url=app.html">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Crect width=%27100%27 height=%27100%27 rx=%2722%27 fill=%27%230b1220%27/%3E%3Cpath d=%27M50 18 82 50 50 82 18 50Z%27 fill=%27none%27 stroke=%27%237ee0c0%27 stroke-width=%277%27/%3E%3Ccircle cx=%2750%27 cy=%2750%27 r=%278%27 fill=%27%238ab4ff%27/%3E%3C/svg%3E">
-  <title>Checkout — Crypto Invoice Generator</title>
-  <meta name="description" content="Professional printable invoices with a BTC/ETH/SOL address + QR for the payer. 100% client-side.">
+  <title>Crypto Invoice Generator is free — CiteSignal</title>
+  <meta name="description" content="The Crypto Invoice Generator is free — no checkout needed.">
+  <meta property="og:title" content="Crypto Invoice Generator is free — CiteSignal">
+  <meta property="og:description" content="The Crypto Invoice Generator is free — no checkout needed.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="CiteSignal">
-  <meta property="og:title" content="Checkout — Crypto Invoice Generator">
-  <meta property="og:description" content="Professional printable invoices with a BTC/ETH/SOL address + QR for the payer. 100% client-side.">
   <meta property="og:url" content="https://vedanshio.github.io/cash-register/tools/crypto-invoice-generator/checkout.html">
   <meta property="og:image" content="https://vedanshio.github.io/cash-register/og/crypto-invoice-generator.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Checkout">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Checkout — Crypto Invoice Generator">
-  <meta name="twitter:description" content="Professional printable invoices with a BTC/ETH/SOL address + QR for the payer. 100% client-side.">
+  <meta name="twitter:title" content="Crypto Invoice Generator is free — CiteSignal">
+  <meta name="twitter:description" content="The Crypto Invoice Generator is free — no checkout needed.">
   <meta name="twitter:image" content="https://vedanshio.github.io/cash-register/og/crypto-invoice-generator.png">
-  
   <link rel="stylesheet" href="../../css/style.css?v=18">
-  <script>(function(){try{var t=localStorage.getItem("cr.theme");if(!t)t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t);if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.setAttribute("data-reduced","1");}else{document.documentElement.classList.add("js");setTimeout(function(){document.documentElement.classList.add("reveal-fallback")},1200);}}catch(e){}})();</script>
   <link rel="preload" href="../../fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../../fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script>(function(){try{var t=localStorage.getItem("cr.theme");if(!t)t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
 </head>
-<body class="checkout">
+<body>
   <div class="wrap">
     <nav class="nav">
       <a class="brand" href="../../index.html">CiteSignal</a>
@@ -40,14 +38,9 @@
           <svg class="i-moon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         </span>
       </button>
-      <a class="btn navcta" href="../../index.html#tools">Get a tool</a>
+      <a class="btn navcta" href="app.html">Open free app</a>
     </nav>
     <script>
-      /* keeps the pill switch on store.js's existing #theme-toggle hook: store.js
-       * already manages aria-pressed/aria-label, but its applyTheme() rewrites
-       * textContent (the legacy emoji shared with other pages) — this observer
-       * re-mounts the knob in the same task's microtask window, so the emoji is
-       * never painted. No library, ~6 lines. */
       (function () {
         var b = document.getElementById("theme-toggle");
         if (!b) return;
@@ -59,21 +52,12 @@
         }).observe(b, { childList: true });
       })();
     </script>
-
-    <section class="section" data-checkout>
-      <h2>Checkout</h2>
-      <p class="muted">Loading checkout… (serve over HTTP: <code>python3 -m http.server</code>)</p>
-    </section>
-    <section class="section">
-      <p class="eyebrow">Process</p>
-      <h2>How buying works</h2>
-      <ol class="steps">
-        <li><strong>Pick a payment option</strong> — ETH on Ethereum mainnet, ETH on Base, SOL, or BTC. Every option has step-by-step instructions on checkout; USDC / USDT / USDG are accepted too and listed further down.</li>
-        <li><strong>Send the exact amount</strong> shown at checkout, on the network shown — don't round it; the extra decimal digits match your order. Paste your order id in the memo / note field if your wallet has one.</li>
-        <li><strong>Report your payment</strong> (one click — email with everything prefilled).</li>
-        <li><strong>Get your files or delivery details</strong> on the order-status page once the payment is confirmed.</li>
-      </ol>
-      <p class="hint">The long version lives in the <a href="../../crypto-guide.html">4-step payment guide</a>. Refunds within 7 days — no questions asked.</p>
+    <section class="section reveal">
+      <p class="eyebrow">Free tool</p>
+      <h2>No checkout needed — this tool is free</h2>
+      <p>The Crypto Invoice Generator is completely free. No payment, no signup, no email required.</p>
+      <p><a class="btn" href="app.html">Open the free app →</a></p>
+      <p class="muted">Redirecting you to the app…</p>
     </section>
   <footer>
     <div class="foot-cols">
@@ -81,7 +65,7 @@
         <span class="brand">CiteSignal</span>
         <p class="muted">AI visibility audits for agencies, plus crypto-native tools for solo operators. BTC / ETH / SOL first · stablecoin payments accepted · no card processors.</p>
       </div>
-      <nav class="footnav" aria-label="Site"><a href="../../index.html#tools">Tools</a><a href="../../crypto-guide.html">Crypto guide</a><a href="../../changelog.html">Changelog</a><a href="../../status.html">Order status</a></nav>
+      <nav class="footnav" aria-label="Site"><a href="../../index.html#tools">Tools</a><a href="../../changelog.html">Changelog</a><a href="../../status.html">Order status</a></nav>
       <div>
         <span class="muted">Support: <a href="mailto:vedansh.desk@gmail.com">vedansh.desk@gmail.com</a></span><br>
         <span class="muted">crypto-only: BTC / ETH / SOL first · stablecoins accepted · built by CiteSignal</span>
@@ -89,8 +73,7 @@
     </div>
   </footer>
   </div>
-  <script src="../../js/qr.js"></script>
-  <script src="../../js/store.js?v=20"></script>
+  <script src="../../js/store.js?v=21"></script>
   <script src="../../js/motion.js"></script>
   <!-- ANALYTICS-BEACON (optional Cloudflare Web Analytics — replace this comment with the JS beacon) -->
 <script data-goatcounter="https://xionmicrotools.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
