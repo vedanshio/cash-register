@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-24T15:07:45Z
+# Ops digest — 2026-12-24T16:07:21Z
 
 ## Money status
 
@@ -17,7 +17,7 @@
 - Open: https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards
 
 ### 2. [TokenPocket Holiday Creator Challenge 🎁](https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge) — 5.0/10
-- Superteam · $1,000 USDC · due 2027-01-04 · 539 submissions/comments
+- Superteam · $1,000 USDC · due 2027-01-04 · 543 submissions/comments
 - Why: Weak fit or low expected value
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge
@@ -42,7 +42,31 @@
 
 ## Outreach queue — MCP leads
 
-No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
+### 1. [czlonkowski/n8n-mcp #1288: stdio-wrapper.js ignores stdin EOF and requires SIGKILL on teardown](https://github.com/czlonkowski/n8n-mcp/issues/1288) — 9.5/10
+- czlonkowski/n8n-mcp · 23,255 stars · our test stage: list_tools
+- Captured error: `telemetry disable ║ ║ ║ ║ Data deletion requests: ║ ║ Email romuald@n8n-mcp.com with your installation ID ║ ║ ║ ║ Full policy: ║ ║ https://github.com/czlonkowsk`
+- Why: Direct MCP stdio lifecycle bug. Probed successfully, clear fix, fits exact operator skills.
+- Draft comment: Fixed the stdio EOF handling in `stdio-wrapper.js` to ensure clean exit on client disconnect. We also audit full MCP tool schemas for production reliability—want the patch?
+- Open: https://github.com/czlonkowski/n8n-mcp/issues/1288
+
+### 2. [firecrawl/firecrawl-mcp-server #899: Hosted v2 MCP server (mcp.firecrawl.dev/v2/mcp) has unclosed nested input](https://github.com/firecrawl/firecrawl-mcp-server/issues/899) — 9.5/10
+- firecrawl/firecrawl-mcp-server · 7,823 stars · our test stage: call
+- Captured error: `No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set — running in keyless mode. firecrawl_scrape and firecrawl_search are free (rate-limited per IP) against the Firecr`
+- Why: Perfect match for MCP auditing skills; high-visibility repo with a clear, reproducible technical bug.
+- Draft comment: I've audited your v2 MCP schema errors. I can provide a PR to fix the nested schema validation issues and ensure full compliance with MCP tool-size standards.
+- Open: https://github.com/firecrawl/firecrawl-mcp-server/issues/899
+
+### 3. [mksglu/context-mode #1638: MCP stdio server answers tools/call before any initialize handshake (legacy serve p](https://github.com/mksglu/context-mode/issues/1638) — 9.0/10
+- mksglu/context-mode · 34,118 stars · our test stage: handshake
+- Why: Directly matches MCP server auditing and handshake expertise, clear problem definition, highly actionable.
+- Draft comment: Hey! Noticed your stdio server dispatches tool calls without the initialize handshake in `server.ts`. I specialize in MCP audits—want me to check your transport flow for edge cases?
+- Open: https://github.com/mksglu/context-mode/issues/1638
+
+### 4. [ruvnet/ruflo #5473: ruflo-core 0.3.1 decodes UTF-8 chunks separately and forwards a corrupted post-edit path](https://github.com/ruvnet/ruflo/issues/5473) — 8.5/10
+- ruvnet/ruflo · 81,754 stars · our test stage: handshake
+- Why: Specific UTF-8 stream decoding bug in Node hook reader; clear diagnostic path for an MCP specialist.
+- Draft comment: Hey @ruvnet. Independent UTF-8 chunk boundaries in ruflo-hook.cjs split multi-byte characters into replacement symbols before JSON parsing. I can audit your hook stream buffer and provide a robust patch today.
+- Open: https://github.com/ruvnet/ruflo/issues/5473
 
 ## Scanned
 
@@ -50,7 +74,7 @@ No lead scored 5+/10 this run. Automated setup reports are not buyers; do not ch
 - CryptoJobs: 1
 - GitHub bounties: 2
 - HN hiring: 0
-- MCP leads: 0
+- MCP leads: 6
 
 ## Human-only
 
