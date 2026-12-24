@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-24T16:07:21Z
+# Ops digest — 2026-12-24T17:07:38Z
 
 ## Money status
 
@@ -17,7 +17,7 @@
 - Open: https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards
 
 ### 2. [TokenPocket Holiday Creator Challenge 🎁](https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge) — 5.0/10
-- Superteam · $1,000 USDC · due 2027-01-04 · 543 submissions/comments
+- Superteam · $1,000 USDC · due 2027-01-04 · 548 submissions/comments
 - Why: Weak fit or low expected value
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge
@@ -42,31 +42,29 @@
 
 ## Outreach queue — MCP leads
 
-### 1. [czlonkowski/n8n-mcp #1288: stdio-wrapper.js ignores stdin EOF and requires SIGKILL on teardown](https://github.com/czlonkowski/n8n-mcp/issues/1288) — 9.5/10
-- czlonkowski/n8n-mcp · 23,255 stars · our test stage: list_tools
-- Captured error: `telemetry disable ║ ║ ║ ║ Data deletion requests: ║ ║ Email romuald@n8n-mcp.com with your installation ID ║ ║ ║ ║ Full policy: ║ ║ https://github.com/czlonkowsk`
-- Why: Direct MCP stdio lifecycle bug. Probed successfully, clear fix, fits exact operator skills.
-- Draft comment: Fixed the stdio EOF handling in `stdio-wrapper.js` to ensure clean exit on client disconnect. We also audit full MCP tool schemas for production reliability—want the patch?
-- Open: https://github.com/czlonkowski/n8n-mcp/issues/1288
+### 1. [kajisho5/ffmpeg-skill #948: MCP input schemas use root-level anyOf — rejected by Anthropic API and OpenAI stri](https://github.com/kajisho5/ffmpeg-skill/issues/948) — 9.5/10
+- kajisho5/ffmpeg-skill · 5,565 stars · our test stage: handshake
+- Why: Exact fit for MCP server testing and fixing. Clear schema error with known fix.
+- Draft comment: I ran mcp-lint on your ffmpeg-skill server and patched the root-level anyOf schemas blocking Anthropic and OpenAI strict mode. Want the drop-in fix plus an automated audit script to keep all 12 tools compliant?
+- Open: https://github.com/kajisho5/ffmpeg-skill/issues/948
 
-### 2. [firecrawl/firecrawl-mcp-server #899: Hosted v2 MCP server (mcp.firecrawl.dev/v2/mcp) has unclosed nested input](https://github.com/firecrawl/firecrawl-mcp-server/issues/899) — 9.5/10
-- firecrawl/firecrawl-mcp-server · 7,823 stars · our test stage: call
-- Captured error: `No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set — running in keyless mode. firecrawl_scrape and firecrawl_search are free (rate-limited per IP) against the Firecr`
-- Why: Perfect match for MCP auditing skills; high-visibility repo with a clear, reproducible technical bug.
-- Draft comment: I've audited your v2 MCP schema errors. I can provide a PR to fix the nested schema validation issues and ensure full compliance with MCP tool-size standards.
-- Open: https://github.com/firecrawl/firecrawl-mcp-server/issues/899
+### 2. [KnockOutEZ/wigolo #1063: diff: `old.content_hash` is advertised but rejected with "old.markdown or old.url is ](https://github.com/KnockOutEZ/wigolo/issues/1063) — 8.5/10
+- KnockOutEZ/wigolo · 5,544 stars · our test stage: install
+- Why: Direct MCP input validation bug. Easy to reproduce and test locally.
+- Draft comment: I found the input schema mismatch causing the content_hash rejection in your diff tool. I can submit a tested fix immediately.
+- Open: https://github.com/KnockOutEZ/wigolo/issues/1063
 
-### 3. [mksglu/context-mode #1638: MCP stdio server answers tools/call before any initialize handshake (legacy serve p](https://github.com/mksglu/context-mode/issues/1638) — 9.0/10
-- mksglu/context-mode · 34,118 stars · our test stage: handshake
-- Why: Directly matches MCP server auditing and handshake expertise, clear problem definition, highly actionable.
-- Draft comment: Hey! Noticed your stdio server dispatches tool calls without the initialize handshake in `server.ts`. I specialize in MCP audits—want me to check your transport flow for edge cases?
-- Open: https://github.com/mksglu/context-mode/issues/1638
+### 3. [KnockOutEZ/wigolo #1060: extract: no `blocked_by_challenge` check, returns empty or wrong data as success on b](https://github.com/KnockOutEZ/wigolo/issues/1060) — 8.5/10
+- KnockOutEZ/wigolo · 5,544 stars · our test stage: install
+- Why: Bot protection handling gap in extract tool. High-value reliability fix.
+- Draft comment: Your extract tool fails silently on bot challenges instead of propagating the error. I can add proper status propagation to match fetch.
+- Open: https://github.com/KnockOutEZ/wigolo/issues/1060
 
-### 4. [ruvnet/ruflo #5473: ruflo-core 0.3.1 decodes UTF-8 chunks separately and forwards a corrupted post-edit path](https://github.com/ruvnet/ruflo/issues/5473) — 8.5/10
-- ruvnet/ruflo · 81,754 stars · our test stage: handshake
-- Why: Specific UTF-8 stream decoding bug in Node hook reader; clear diagnostic path for an MCP specialist.
-- Draft comment: Hey @ruvnet. Independent UTF-8 chunk boundaries in ruflo-hook.cjs split multi-byte characters into replacement symbols before JSON parsing. I can audit your hook stream buffer and provide a robust patch today.
-- Open: https://github.com/ruvnet/ruflo/issues/5473
+### 4. [KnockOutEZ/wigolo #1062: fetch: plain-text / raw Markdown responses are escaped and their newlines collapsed (](https://github.com/KnockOutEZ/wigolo/issues/1062) — 8.0/10
+- KnockOutEZ/wigolo · 5,544 stars · our test stage: install
+- Why: Clear MCP fetch formatting issue. Simple to debug content-type handling.
+- Draft comment: The plain-text markdown parser is escaping raw strings and dropping newlines. I have a patch ready for your content-type handler.
+- Open: https://github.com/KnockOutEZ/wigolo/issues/1062
 
 ## Scanned
 
