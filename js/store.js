@@ -106,15 +106,15 @@
       return i > 0 ? note.slice(0, i + 1) : note;
     }
     if (tool.id === "mcp-private-report") return "Delivered by email within 2 business days.";
-    return "Your one-time audit is delivered within 3 business days.";
+    return "Your one-time audit is delivered within 24 hours.";
   }
 
   function emailStepLabel(tool) {
     if (tool.billing === "monthly") return "First digest queued (email within 7 days)";
     if (tool.id === "mcp-private-report") return "Report queued (email within 2 business days)";
-    if (tool.id === "agency-audit-white-label") return "Report queued (email within 48 hours)";
-    if (tool.id === "agency-audit-white-label-3") return "Reports queued (email within 5 business days)";
-    return "Audit queued (email within 3 business days)";
+    if (tool.id === "agency-audit-white-label") return "Report queued (email within 24 hours)";
+    if (tool.id === "agency-audit-white-label-3") return "Reports queued (email within 24 hours)";
+    return "Audit queued (email within 24 hours)";
   }
 
   /* ------------------------------------------------------------------ */
@@ -174,10 +174,10 @@
                 "Client-ready tables you can forward"]
     },
     "citation-audit-once": {
-      headline: "A client-ready AI visibility audit, one time",
-      bullets: ["36 real buyer questions, 2 engines",
-                "Exact answers + competitor gap table",
-                "3 ranked fixes, delivered in 3 days"]
+      headline: "Find out what AI says about you — in 24 hours",
+      bullets: ["36 buyer questions × Groq + Gemini",
+                "Visibility score, competitor table, quoted answers",
+                "Ranked 30-day fix plan — $29, delivered in 24h"]
     },
     "mcp-private-report": {
       headline: "Your MCP server, tested with your real config",
@@ -188,14 +188,14 @@
     "agency-audit-white-label": {
       headline: "Sell AI visibility audits under your own brand",
       bullets: ["36 buyer questions vs 3–5 competitors",
-                "Your logo, client-ready report in 48h",
-                "We never contact your client"]
+                "Your logo, client-ready report in 24h",
+                "$29 per brand — we never contact your client"]
     },
     "agency-audit-white-label-3": {
-      headline: "Three client audits, one fixed cost",
-      bullets: ["$83 per brand — your logo on every report",
-                "Same 36-question method, 5-day turnaround",
-                "Delivered by email, no download"]
+      headline: "Three client audits, one fixed price",
+      bullets: ["$23 per brand — your logo on every report",
+                "Same 36-question method, 24h turnaround",
+                "$69 for three, delivered by email"]
     }
   };
 

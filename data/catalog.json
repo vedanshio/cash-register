@@ -34,11 +34,11 @@
     }
   },
   "fx": {
-    "usd_btc": 2.0620257340811613e-05,
-    "usd_eth": 0.0006370075931305102,
-    "usd_sol": 0.016518004625041296,
+    "usd_btc": 2.0648358455502788e-05,
+    "usd_eth": 0.0006377306990803924,
+    "usd_sol": 0.016523463317911432,
     "source": "live",
-    "updated_at": "2026-12-24T13:20:04Z"
+    "updated_at": "2026-12-24T13:30:05Z"
   },
   "tools": {
     "crypto-invoice-generator": {
@@ -144,9 +144,9 @@
       "delivery_note": "Delivered by email within 2 business days. After checkout, reply with the package name, pinned version, and non-secret env names \u2014 never send secrets or private keys."
     },
     "citation-audit-once": {
-      "name": "AI Visibility Audit \u2014 One-Time (36 questions)",
-      "blurb": "A one-time 36-question AI visibility audit across two engines: exact answers, competitor gaps, quoted answers, and three ranked fixes \u2014 emailed as a self-contained HTML report in 3 business days.",
-      "price_usd": 49,
+      "name": "AI Visibility Audit \u2014 One Brand (36 questions)",
+      "blurb": "A one-time 36-question AI visibility audit across Groq and Gemini: visibility score, competitor table, quoted answers, and a ranked 30-day fix plan \u2014 emailed as a self-contained HTML report within 24 hours.",
+      "price_usd": 29,
       "free": false,
       "chains": [
         "eth",
@@ -158,12 +158,12 @@
       "checkout": "/tools/citation-audit-once/checkout.html",
       "delivery": "email",
       "billing": "one-off",
-      "delivery_note": "One-time audit delivered by email within 3 business days of payment. Send your brand URL, one line on what you sell, your 3 main buyer use cases, 3\u20135 competitors, and the receiving inbox after checkout."
+      "delivery_note": "One-time audit delivered by email within 24 hours of payment. Send your brand URL, one line on what you sell, your 3 main buyer use cases, 3\u20135 competitors, and the receiving inbox after checkout."
     },
     "agency-audit-white-label": {
       "name": "White-Label AI Visibility Audit \u2014 One Brand",
-      "blurb": "Agency-branded 36-question audit: real buyer questions, share of voice against competitors, the exact answers AI gives, and three ranked fixes \u2014 a client-ready report emailed in 48 hours with your logo.",
-      "price_usd": 149,
+      "blurb": "Agency-branded 36-question audit: real buyer questions, visibility score, share of voice against competitors, the exact answers AI gives, and a ranked 30-day fix plan \u2014 a client-ready report emailed within 24 hours with your logo.",
+      "price_usd": 29,
       "free": false,
       "chains": [
         "eth",
@@ -175,12 +175,12 @@
       "checkout": "/checkout.html?item=agency-audit-white-label",
       "delivery": "email",
       "billing": "one-off",
-      "delivery_note": "White-label report emailed within 48 hours of receiving the brand URL, one line on what the client sells, 3 buyer use cases, 3\u20135 competitors, and your agency logo. Delivered by email only \u2014 no download."
+      "delivery_note": "White-label report emailed within 24 hours of receiving the brand URL, one line on what the client sells, 3 buyer use cases, 3\u20135 competitors, and your agency logo. Delivered by email only \u2014 no download."
     },
     "agency-audit-white-label-3": {
       "name": "White-Label AI Visibility Audit \u2014 3 Brands",
-      "blurb": "Three white-label audits for one agency at $83 per brand: the same 36-question method and client-ready report for each brand, delivered by email within 5 business days.",
-      "price_usd": 249,
+      "blurb": "Three white-label audits for one agency at $23 per brand: the same 36-question method and client-ready report for each brand, delivered by email within 24 hours.",
+      "price_usd": 69,
       "free": false,
       "chains": [
         "eth",
@@ -192,7 +192,7 @@
       "checkout": "/checkout.html?item=agency-audit-white-label-3",
       "delivery": "email",
       "billing": "one-off",
-      "delivery_note": "Three white-label reports emailed within 5 business days of receiving the 3 brand URLs, one line on what each client sells, buyer use cases, competitors, and your agency logo. Delivered by email only \u2014 no download."
+      "delivery_note": "Three white-label reports emailed within 24 hours of receiving the 3 brand URLs, one line on what each client sells, buyer use cases, competitors, and your agency logo. Delivered by email only \u2014 no download."
     }
   },
   "bundle": {
@@ -202,5 +202,5 @@
     "release_file": "cash-register-bundle-v1.1.1.zip"
   },
   "manual_confirm_note": "Payments are confirmed by the founder (manual CSV, assisted by on-chain watchers). Allow a few minutes after paying.",
-  "generated_at": "2026-12-24T13:20:04Z"
+  "generated_at": "2026-12-24T13:30:05Z"
 }
