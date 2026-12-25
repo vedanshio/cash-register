@@ -140,40 +140,40 @@ tools:
     delivery_note: "Delivered by email within 2 business days. After checkout, reply with the package name, pinned version, and non-secret env names — never send secrets or private keys."
 
   citation-audit-once:
-    name: "AI Visibility Audit — One-Time (36 questions)"
-    blurb: "A one-time 36-question AI visibility audit across two engines: exact answers, competitor gaps, quoted answers, and three ranked fixes — emailed as a self-contained HTML report in 3 business days."
-    price_usd: 49
+    name: "AI Visibility Audit — One Brand (36 questions)"
+    blurb: "A one-time 36-question AI visibility audit across Groq and Gemini: visibility score, competitor table, quoted answers, and a ranked 30-day fix plan — emailed as a self-contained HTML report within 24 hours."
+    price_usd: 29
     chains: [eth, eth_base, sol, btc]
     default_chain: eth
     delivery: email
     billing: one-off
     landing: "/tools/citation-audit-once/"
     checkout: "/tools/citation-audit-once/checkout.html"
-    delivery_note: "One-time audit delivered by email within 3 business days of payment. Send your brand URL, one line on what you sell, your 3 main buyer use cases, 3–5 competitors, and the receiving inbox after checkout."
+    delivery_note: "One-time audit delivered by email within 24 hours of payment. Send your brand URL, one line on what you sell, your 3 main buyer use cases, 3–5 competitors, and the receiving inbox after checkout."
 
   agency-audit-white-label:
     name: "White-Label AI Visibility Audit — One Brand"
-    blurb: "Agency-branded 36-question audit: real buyer questions, share of voice against competitors, the exact answers AI gives, and three ranked fixes — a client-ready report emailed in 48 hours with your logo."
-    price_usd: 149
+    blurb: "Agency-branded 36-question audit: real buyer questions, visibility score, share of voice against competitors, the exact answers AI gives, and a ranked 30-day fix plan — a client-ready report emailed within 24 hours with your logo."
+    price_usd: 29
     chains: [eth, eth_base, sol, btc]
     default_chain: eth
     delivery: email
     billing: one-off
     landing: "/tools/agency-audit-white-label/"
     checkout: "/checkout.html?item=agency-audit-white-label"
-    delivery_note: "White-label report emailed within 48 hours of receiving the brand URL, one line on what the client sells, 3 buyer use cases, 3–5 competitors, and your agency logo. Delivered by email only — no download."
+    delivery_note: "White-label report emailed within 24 hours of receiving the brand URL, one line on what the client sells, 3 buyer use cases, 3–5 competitors, and your agency logo. Delivered by email only — no download."
 
   agency-audit-white-label-3:
     name: "White-Label AI Visibility Audit — 3 Brands"
-    blurb: "Three white-label audits for one agency at $83 per brand: the same 36-question method and client-ready report for each brand, delivered by email within 5 business days."
-    price_usd: 249
+    blurb: "Three white-label audits for one agency at $23 per brand: the same 36-question method and client-ready report for each brand, delivered by email within 24 hours."
+    price_usd: 69
     chains: [eth, eth_base, sol, btc]
     default_chain: eth
     delivery: email
     billing: one-off
     landing: "/tools/agency-audit-white-label/"
     checkout: "/checkout.html?item=agency-audit-white-label-3"
-    delivery_note: "Three white-label reports emailed within 5 business days of receiving the 3 brand URLs, one line on what each client sells, buyer use cases, competitors, and your agency logo. Delivered by email only — no download."
+    delivery_note: "Three white-label reports emailed within 24 hours of receiving the 3 brand URLs, one line on what each client sells, buyer use cases, competitors, and your agency logo. Delivered by email only — no download."
 
 bundle:
   price_usd: 19

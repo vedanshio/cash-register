@@ -514,10 +514,33 @@ def main() -> None:
     check("citation digest release zip built",
           (REPO / "releases/citation-monitor-weekly-digest-v1.0.1.zip").is_file())
     audit = json.loads(cat_path.read_text())["tools"]["citation-audit-once"]
-    check("one-time audit is $49, email, one-off, no release file",
-          audit["price_usd"] == 49 and audit["delivery"] == "email"
+    check("one-time audit is $29, email, one-off, no release file, 24h",
+          audit["price_usd"] == 29 and audit["delivery"] == "email"
           and audit["billing"] == "one-off" and "release_file" not in audit
-          and "within 3 business days" in audit.get("delivery_note", ""))
+          and "within 24 hours" in audit.get("delivery_note", ""))
+    cat_tools = json.loads(cat_path.read_text())["tools"]
+    check("white-label one brand is $29 / 3 brands is $69, both emailed within 24h",
+          cat_tools["agency-audit-white-label"]["price_usd"] == 29
+          and cat_tools["agency-audit-white-label-3"]["price_usd"] == 69
+          and "within 24 hours" in cat_tools["agency-audit-white-label"]["delivery_note"]
+          and "within 24 hours" in cat_tools["agency-audit-white-label-3"]["delivery_note"])
+    offer_pages = [site / "index.html",
+                   site / "tools" / "citation-audit-once" / "index.html",
+                   site / "tools" / "citation-audit-once" / "checkout.html",
+                   site / "tools" / "agency-audit-white-label" / "index.html"]
+    stale_offer = ("$149", "$249", "$83", "48 hours", "48h", "5 business days",
+                   "3 business days", "5-question", "$49")
+    offer_hits = [f"{p.relative_to(site)}:{s}" for p in offer_pages
+                  for s in stale_offer if s in p.read_text(encoding="utf-8")]
+    check("audit pages carry the $29/$69, 24h offer only (no stale $49/$149/$249/48h/3-day copy)",
+          not offer_hits, str(offer_hits))
+    offer_idx = (site / "index.html").read_text(encoding="utf-8")
+    check("homepage hero prices the audit $29 one brand / $69 three and links to the one-brand audit",
+          "$29 for one brand, $69 for three." in offer_idx
+          and 'href="tools/citation-audit-once/"' in offer_idx
+          and "93 crypto agencies audited" in offer_idx
+          and "93 crypto marketing agencies audited" in (site / "tools" / "agency-audit-white-label" / "index.html").read_text(encoding="utf-8")
+          and "91 were named zero times" in (site / "tools" / "agency-audit-white-label" / "index.html").read_text(encoding="utf-8"))
     audit_dir = site / "tools" / "citation-audit-once"
     check("audit landing + checkout pages exist",
           (audit_dir / "index.html").is_file() and (audit_dir / "checkout.html").is_file())
@@ -623,7 +646,7 @@ def main() -> None:
           'class="hero-art"' in idx_text and idx_text.count("<radialGradient") == 3
           and "glyph-btc" in idx_text and "solbar-grad" in idx_text)
     check("trust strip under hero (3 offer proof points)",
-          all(s in idx_text for s in ("37 agencies audited", "48h turnaround", "White-label")))
+          all(s in idx_text for s in ("93 crypto agencies audited", "24h turnaround", "White-label available")))
     check("redesigned cards: outcome copy + <=3 bullets + mono price in renderHome",
           "CARD_COPY" in store_js and "tool-card--bullets" in store_js
           and "price--big" in store_js)

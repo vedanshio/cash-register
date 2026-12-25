@@ -186,9 +186,9 @@ Run `python3 -m payments doctor` to probe every chain API before launch.
 | Citation Monitor — Weekly Digest | **$19 / month** | Recurring weekly AI-visibility tracking |
 | Citation Monitor — Agency (3 brands) | **$39 / month** | Weekly per-brand digests for a roster |
 | MCP Private Report — Config-Aware | **$19** | Private MCP run with captured errors and ranked fixes |
-| AI Visibility Audit — One-Time (36 questions) | **$49** | One-off audit emailed in 3 business days |
-| White-Label AI Visibility Audit — One Brand | **$149** | Agency-branded client-ready report in 48 hours |
-| White-Label AI Visibility Audit — 3 Brands | **$249** | Three audits for an agency ($83 / brand) |
+| AI Visibility Audit — One Brand (36 questions) | **$29** | One-off audit emailed in 24 hours; 3 brands for **$69** |
+| White-Label AI Visibility Audit — One Brand | **$29** | Agency-branded client-ready report in 24 hours |
+| White-Label AI Visibility Audit — 3 Brands | **$69** | Three agency-branded audits ($23 / brand), 24 hours |
 
 Raise prices, never lower: micro-tools sell on time saved, not cents.
 
