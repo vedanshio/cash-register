@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-25T06:07:48Z
+# Ops digest — 2026-12-25T06:31:26Z
 
 ## Money status
 
@@ -28,7 +28,7 @@
 - Open: https://github.com/Directcode2/floky-board/issues/116
 
 ### 4. [TokenPocket Holiday Creator Challenge 🎁](https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge) — 5.0/10
-- Superteam · $1,000 USDC · due 2027-01-04 · 573 submissions/comments
+- Superteam · $1,000 USDC · due 2027-01-04 · 574 submissions/comments
 - Why: Weak fit or low expected value
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge
@@ -41,7 +41,31 @@
 
 ## Outreach queue — MCP leads
 
-No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
+### 1. [mksglu/context-mode #1638: MCP stdio server answers tools/call before any initialize handshake (legacy serve p](https://github.com/mksglu/context-mode/issues/1638) — 9.0/10
+- mksglu/context-mode · 34,118 stars · our test stage: handshake
+- Why: Directly matches MCP server auditing and handshake expertise, clear problem definition, highly actionable.
+- Draft comment: Hey! Noticed your stdio server dispatches tool calls without the initialize handshake in `server.ts`. I specialize in MCP audits—want me to check your transport flow for edge cases?
+- Open: https://github.com/mksglu/context-mode/issues/1638
+
+### 2. [mcp-use/mcp-use #3303: cli: dev's reload-failed message flattens the parser's code frame onto one line](https://github.com/mcp-use/mcp-use/issues/3303) — 8.5/10
+- mcp-use/mcp-use · 10,966 stars · our test stage: handshake
+- Captured error: `ytics domains Manage server domains github Manage GitHub App access alerts Manage alert rules checklist Run publishing checks Account: login Sign in to Manufact`
+- Why: Clear CLI error formatting bug in Node toolchain, quick fix for an MCP expert.
+- Draft comment: I can fix the whitespace flattening in `mcp-use dev` so code frames preserve their formatting. Let's connect.
+- Open: https://github.com/mcp-use/mcp-use/issues/3303
+
+### 3. [ruvnet/ruflo #5473: ruflo-core 0.3.1 decodes UTF-8 chunks separately and forwards a corrupted post-edit path](https://github.com/ruvnet/ruflo/issues/5473) — 6.3/10
+- ruvnet/ruflo · 81,754 stars · our test stage: handshake
+- Why: Recent setup issue in a repo we already tested
+- Draft comment: Our zero-config harness also failed on this server (our run: handshake stage). Public result: https://vedanshio.github.io/mcp-health/server/ruvnet-ruflo.html — I can share the run log or exact repro command if that helps narrow it down.
+- Open: https://github.com/ruvnet/ruflo/issues/5473
+
+### 4. [czlonkowski/n8n-mcp #1288: stdio-wrapper.js ignores stdin EOF and requires SIGKILL on teardown](https://github.com/czlonkowski/n8n-mcp/issues/1288) — 6.3/10
+- czlonkowski/n8n-mcp · 23,255 stars · our test stage: list_tools
+- Captured error: `telemetry disable ║ ║ ║ ║ Data deletion requests: ║ ║ Email romuald@n8n-mcp.com with your installation ID ║ ║ ║ ║ Full policy: ║ ║ https://github.com/czlonkowsk`
+- Why: Recent setup issue in a repo we already tested
+- Draft comment: Our zero-config harness also failed on this server (our run: list_tools stage: telemetry disable ║ ║ ║ ║ Data deletion requests: ║ ║ Email romuald@n8n-mcp.com with your ). Public result: https://vedanshio.github.io/mcp-health/server/czlonkowski-n8n-mcp.html — I can share the run 
+- Open: https://github.com/czlonkowski/n8n-mcp/issues/1288
 
 ## Scanned
 
@@ -49,7 +73,7 @@ No lead scored 5+/10 this run. Automated setup reports are not buyers; do not ch
 - CryptoJobs: 1
 - GitHub bounties: 2
 - HN hiring: 0
-- MCP leads: 0
+- MCP leads: 6
 
 ## Human-only
 
