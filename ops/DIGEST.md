@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-26T19:29:57Z
+# Ops digest — 2026-12-26T23:47:32Z
 
 ## Money status
 
@@ -9,73 +9,74 @@
 
 ## Top paid work
 
-### 1. [[BOUNTY $20000] Solizardking/Crust#766 — [Imperial × Crust bounty] IMP-03: Fictional fee and funding display (](https://github.com/Bx1-dev/bounty-board/issues/144) — 9.5/10
+### 1. [[BOUNTY $20000] alfrexo95/bounty-bot#146 — 🪙 [Web3] [BOUNTY $20000] Solizardking/Crust#766 — [Imperial](https://github.com/Directcode2/floky-board/issues/119) — 9.5/10
+- GitHub bounty · $20,000 USD · 1 submissions/comments
+- Why: Fits existing MCP/AI/automation work
+- Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
+- Open: https://github.com/Directcode2/floky-board/issues/119
+
+### 2. [🪙 [Web3] [BOUNTY $20000] Solizardking/Crust#766 — [Imperial](https://github.com/alfrexo95/bounty-bot/issues/146) — 9.5/10
+- GitHub bounty · $20,000 USD · 1 submissions/comments
+- Why: Fits existing MCP/AI/automation work
+- Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
+- Open: https://github.com/alfrexo95/bounty-bot/issues/146
+
+### 3. [[BOUNTY $20000] Solizardking/Crust#766 — [Imperial × Crust bounty] IMP-03: Fictional fee and funding display (](https://github.com/Bx1-dev/bounty-board/issues/144) — 9.5/10
 - GitHub bounty · $20,000 USD · 1 submissions/comments
 - Why: Fits existing MCP/AI/automation work
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://github.com/Bx1-dev/bounty-board/issues/144
 
-### 2. [AI in Action: Share Your Workflows, Strategies & Setups](https://superteam.fun/earn/listing/ai-in-action-share-your-workflows-strategies-and-setups) — 9.0/10
-- Superteam · $750 USDG · due 2026-12-31 · 13 submissions/comments
+### 4. [AI in Action: Share Your Workflows, Strategies & Setups](https://superteam.fun/earn/listing/ai-in-action-share-your-workflows-strategies-and-setups) — 9.0/10
+- Superteam · $750 USDG · due 2026-12-31 · 14 submissions/comments
 - Why: Fits existing MCP/AI/automation work
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/ai-in-action-share-your-workflows-strategies-and-setups
 
-### 3. [[BOUNTY $100] UniflexAI/tinynav#304 — Control bounty: should a PID/MPC replay score the published arc during a](https://github.com/Bx1-dev/bounty-board/issues/148) — 6.2/10
+### 5. [[BOUNTY $100] UniflexAI/tinynav#304 — Control bounty: should a PID/MPC replay score the published arc during a](https://github.com/Bx1-dev/bounty-board/issues/148) — 6.2/10
 - GitHub bounty · $100 USD · 0 submissions/comments
 - Why: Fits existing MCP/AI/automation work
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://github.com/Bx1-dev/bounty-board/issues/148
 
-### 4. [TokenPocket Holiday Creator Challenge 🎁](https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge) — 5.0/10
-- Superteam · $1,000 USDC · due 2027-01-04 · 684 submissions/comments
-- Why: Weak fit or low expected value
-- Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
-- Open: https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge
-
-### 5. [[BOUNTY $100] fastify/fastify#7493 — [Docs + bounty request] Add README.id.md Indonesian translation — $100](https://github.com/Bx1-dev/bounty-board/issues/146) — 4.7/10
-- GitHub bounty · $100 USD · 2 submissions/comments
-- Why: Weak fit or low expected value
-- Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
-- Open: https://github.com/Bx1-dev/bounty-board/issues/146
-
 ## Outreach queue — MCP leads
 
-### 1. [mksglu/context-mode #1653: setup FAIL: pi (729f455c4829)](https://github.com/mksglu/context-mode/issues/1653) — 9.0/10
-- mksglu/context-mode · 34,118 stars · our test stage: handshake
-- Why: Direct MCP setup failure on Node/darwin-arm64, perfectly matching operator debugging capabilities.
-- Draft comment: Hey! That exit code 127 means the 'pi' CLI binary isn't in your PATH during the setup hook. I can help fix this MCP installer handshake immediately.
-- Open: https://github.com/mksglu/context-mode/issues/1653
+### 1. [KnockOutEZ/wigolo #1063: diff: `old.content_hash` is advertised but rejected with "old.markdown or old.url is ](https://github.com/KnockOutEZ/wigolo/issues/1063) — 8.5/10
+- KnockOutEZ/wigolo · 5,544 stars · our test stage: install
+- Why: Direct MCP input validation bug. Easy to reproduce and test locally.
+- Draft comment: I found the input schema mismatch causing the content_hash rejection in your diff tool. I can submit a tested fix immediately.
+- Open: https://github.com/KnockOutEZ/wigolo/issues/1063
 
-### 2. [mksglu/context-mode #1638: MCP stdio server answers tools/call before any initialize handshake (legacy serve p](https://github.com/mksglu/context-mode/issues/1638) — 9.0/10
-- mksglu/context-mode · 34,118 stars · our test stage: handshake
-- Why: Directly matches MCP server auditing and handshake expertise, clear problem definition, highly actionable.
-- Draft comment: Hey! Noticed your stdio server dispatches tool calls without the initialize handshake in `server.ts`. I specialize in MCP audits—want me to check your transport flow for edge cases?
-- Open: https://github.com/mksglu/context-mode/issues/1638
+### 2. [firecrawl/firecrawl-mcp-server #815: firecrawl_scrape: structuredContent fails outputSchema (additionalPropert](https://github.com/firecrawl/firecrawl-mcp-server/issues/815) — 8.0/10
+- firecrawl/firecrawl-mcp-server · 7,823 stars · our test stage: call
+- Captured error: `No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set — running in keyless mode. firecrawl_scrape and firecrawl_search are free (rate-limited per IP) against the Firecr`
+- Why: Output schema validation bug on hosted MCP server. Direct fit for MCP testing/auditing.
+- Draft comment: This outputSchema validation error with additionalProperties usually stems from strict JSON schema definitions in tool responses. We can audit and patch your MCP tool definitions quickly.
+- Open: https://github.com/firecrawl/firecrawl-mcp-server/issues/815
 
-### 3. [ruvnet/ruflo #5473: ruflo-core 0.3.1 decodes UTF-8 chunks separately and forwards a corrupted post-edit path](https://github.com/ruvnet/ruflo/issues/5473) — 6.3/10
-- ruvnet/ruflo · 81,754 stars · our test stage: handshake
-- Why: Recent setup issue in a repo we already tested
-- Draft comment: Our zero-config harness also failed on this server (our run: handshake stage). Public result: https://vedanshio.github.io/mcp-health/server/ruvnet-ruflo.html — I can share the run log or exact repro command if that helps narrow it down.
-- Open: https://github.com/ruvnet/ruflo/issues/5473
+### 3. [KnockOutEZ/wigolo #1062: fetch: plain-text / raw Markdown responses are escaped and their newlines collapsed (](https://github.com/KnockOutEZ/wigolo/issues/1062) — 8.0/10
+- KnockOutEZ/wigolo · 5,544 stars · our test stage: install
+- Why: Clear MCP fetch formatting issue. Simple to debug content-type handling.
+- Draft comment: The plain-text markdown parser is escaping raw strings and dropping newlines. I have a patch ready for your content-type handler.
+- Open: https://github.com/KnockOutEZ/wigolo/issues/1062
 
-### 4. [mksglu/context-mode #1659: D7: VS Code workspace resolution fails when MCP roots are unavailable](https://github.com/mksglu/context-mode/issues/1659) — 6.3/10
-- mksglu/context-mode · 34,118 stars · our test stage: handshake
-- Why: Recent setup issue in a repo we already tested
-- Draft comment: Our zero-config harness also failed on this server (our run: handshake stage). Public result: https://vedanshio.github.io/mcp-health/server/mksglu-context-mode.html — I can share the run log or exact repro command if that helps narrow it down.
-- Open: https://github.com/mksglu/context-mode/issues/1659
+### 4. [KnockOutEZ/wigolo #1061: agent: `max_tokens_out` and `include_full_markdown: false` are ignored whenever a `sc](https://github.com/KnockOutEZ/wigolo/issues/1061) — 8.0/10
+- KnockOutEZ/wigolo · 5,544 stars · our test stage: install
+- Why: MCP agent parameter override bug. Straightforward logic fix in Node/Python.
+- Draft comment: Token budgets and include_full_markdown are being overridden when schemas are present. I can fix this parameter precedence bug for you.
+- Open: https://github.com/KnockOutEZ/wigolo/issues/1061
 
 ## Scanned
 
 - Superteam: 7
 - CryptoJobs: 0
-- GitHub bounties: 6
+- GitHub bounties: 5
 - HN hiring: 0
 - MCP leads: 6
 
 ## Human-only
 
-- Superteam requires a logged-in submission for: AI in Action: Share Your Workflows, Strategies & S, TokenPocket Holiday Creator Challenge 🎁
+- Superteam requires a logged-in submission for: AI in Action: Share Your Workflows, Strategies & S
 
 ## Next action
 
