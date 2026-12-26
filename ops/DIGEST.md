@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-26T14:07:20Z
+# Ops digest — 2026-12-26T15:00:20Z
 
 ## Money status
 
@@ -10,13 +10,13 @@
 ## Top paid work
 
 ### 1. [AI in Action: Share Your Workflows, Strategies & Setups](https://superteam.fun/earn/listing/ai-in-action-share-your-workflows-strategies-and-setups) — 9.0/10
-- Superteam · $750 USDG · due 2026-12-31 · 11 submissions/comments
+- Superteam · $750 USDG · due 2026-12-31 · 12 submissions/comments
 - Why: Fits existing MCP/AI/automation work
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/ai-in-action-share-your-workflows-strategies-and-setups
 
 ### 2. [TokenPocket Holiday Creator Challenge 🎁](https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge) — 5.0/10
-- Superteam · $1,000 USDC · due 2027-01-04 · 665 submissions/comments
+- Superteam · $1,000 USDC · due 2027-01-04 · 669 submissions/comments
 - Why: Weak fit or low expected value
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge
@@ -49,7 +49,7 @@ No lead scored 5+/10 this run. Automated setup reports are not buyers; do not ch
 - CryptoJobs: 0
 - GitHub bounties: 3
 - HN hiring: 0
-- MCP leads: 1
+- MCP leads: 0
 
 ## Human-only
 
