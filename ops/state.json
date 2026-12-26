@@ -37,10 +37,10 @@
    "wei": 0
   },
   "sol": {
-   "lamports": 0
+   "error": "<urlopen error [Errno 111] Connection refused>"
   }
  },
- "last_run": "2026-12-26T10:07:18Z",
+ "last_run": "2026-12-26T11:07:50Z",
  "scores": {
   "cj:46755028a9ffaa0d": {
    "pitch": "N/A",
@@ -771,10 +771,10 @@
   "gh:7258130380": "2026-12-24T23:37:17Z",
   "gh:7265578563": "2026-12-26T06:07:47Z",
   "gh:7265579204": "2026-12-26T07:33:28Z",
-  "gh:7277822536": "2026-12-26T10:07:18Z",
+  "gh:7277822536": "2026-12-26T11:07:50Z",
   "gh:7278435701": "2026-12-26T09:07:24Z",
   "gh:7282216943": "2026-12-26T09:07:24Z",
-  "gh:7285955458": "2026-12-26T10:07:18Z",
+  "gh:7285955458": "2026-12-26T11:07:50Z",
   "mcp:DeusData/codebase-memory-mcp:3408": "2026-12-18T14:04:49Z",
   "mcp:DeusData/codebase-memory-mcp:3446": "2026-12-21T02:21:46Z",
   "mcp:DeusData/codebase-memory-mcp:3463": "2026-12-22T09:12:53Z",
@@ -847,15 +847,15 @@
   "mcp:ruvnet/ruflo:5486": "2026-12-26T08:07:17Z",
   "mcp:samuelgursky/davinci-resolve-mcp:432": "2026-12-26T10:07:18Z",
   "mcp:thetahealth/mirobody:478": "2026-12-20T22:35:11Z",
-  "st:07b4c3c6-2bc8-4848-aa9f-f6c3668c53f4": "2026-12-26T10:07:18Z",
-  "st:2a2bcef7-ba20-4799-ae5a-6fb09d89cf5a": "2026-12-26T10:07:18Z",
-  "st:33b93316-956c-436d-ad73-856aa8986a32": "2026-12-26T10:07:18Z",
+  "st:07b4c3c6-2bc8-4848-aa9f-f6c3668c53f4": "2026-12-26T11:07:50Z",
+  "st:2a2bcef7-ba20-4799-ae5a-6fb09d89cf5a": "2026-12-26T11:07:50Z",
+  "st:33b93316-956c-436d-ad73-856aa8986a32": "2026-12-26T11:07:50Z",
   "st:4a19829a-05ba-43ba-a55e-8f77ec989d6e": "2026-12-14T21:07:22Z",
-  "st:5457fede-a7b9-4a35-9f46-f46b7f870fce": "2026-12-26T10:07:18Z",
+  "st:5457fede-a7b9-4a35-9f46-f46b7f870fce": "2026-12-26T11:07:50Z",
   "st:591423c3-bb3e-4f91-8ff0-69f163038ede": "2026-12-24T18:58:24Z",
-  "st:6112b83b-2073-4065-90be-1c4498cee702": "2026-12-26T10:07:18Z",
-  "st:6140795e-615e-4398-a7dd-32cd19f54860": "2026-12-26T10:07:18Z",
-  "st:6506004c-0442-4233-8af1-cf5e26919d71": "2026-12-26T10:07:18Z",
+  "st:6112b83b-2073-4065-90be-1c4498cee702": "2026-12-26T11:07:50Z",
+  "st:6140795e-615e-4398-a7dd-32cd19f54860": "2026-12-26T11:07:50Z",
+  "st:6506004c-0442-4233-8af1-cf5e26919d71": "2026-12-26T11:07:50Z",
   "st:b8818072-79a0-4dbf-9091-72d902907757": "2026-12-14T21:07:22Z",
   "st:b9bb7618-20a9-4df8-ac79-4f26be59709e": "2026-12-13T22:07:19Z",
   "st:fccb1133-4eab-4a4a-bfc9-691316a8baaf": "2026-12-22T21:07:25Z"
@@ -866,8 +866,8 @@
   "IvanMurzak/Unity-MCP": "2026-12-26T10:07:09Z",
   "KnockOutEZ/wigolo": "2026-12-26T09:07:20Z",
   "achromat-ai/achromat-mcp-server": "2026-12-26T10:07:14Z",
-  "agent-bev/bev-door": "2026-12-26T07:32:57Z",
-  "agenttrust/mcp-server": "2026-12-26T07:32:58Z",
+  "agent-bev/bev-door": "2026-12-26T11:07:09Z",
+  "agenttrust/mcp-server": "2026-12-26T11:07:09Z",
   "antvis/mcp-server-chart": "2026-12-26T10:07:10Z",
   "apify/apify-mcp-server": "2026-12-26T09:07:14Z",
   "autonomous-ai/openharness": "2026-12-26T10:07:13Z",
@@ -878,10 +878,10 @@
   "kajisho5/ffmpeg-skill": "2026-12-26T09:07:19Z",
   "koala73/worldmonitor": "2026-12-26T08:07:08Z",
   "mcp-use/mcp-use": "2026-12-26T09:07:15Z",
-  "menaker/adtest-mcp": "2026-12-26T07:32:57Z",
+  "menaker/adtest-mcp": "2026-12-26T11:07:08Z",
   "mksglu/context-mode": "2026-12-26T08:07:11Z",
   "onehumanbeing/esp32-iphone-agent": "2026-12-26T10:07:08Z",
-  "rooz21/x402": "2026-12-26T07:33:20Z",
+  "rooz21/x402": "2026-12-26T11:07:34Z",
   "ruvnet/ruflo": "2026-12-26T08:07:09Z",
   "samuelgursky/davinci-resolve-mcp": "2026-12-26T10:07:11Z",
   "thetahealth/mirobody": "2026-12-26T10:07:12Z"

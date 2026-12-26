@@ -1,9 +1,9 @@
-# Ops digest — 2026-12-26T10:07:16Z
+# Ops digest — 2026-12-26T11:07:48Z
 
 ## Money status
 
 - BTC: 0 sats · 0 tx
-- SOL: 0.000000000 SOL
+- SOL: check failed (<urlopen error [Errno 111] Connection refused>)
 - ETH (Ethereum): 0.000000000 ETH
 - ETH (Base): 0.000000000 ETH
 
@@ -22,7 +22,7 @@
 - Open: https://github.com/Bx1-dev/bounty-board/issues/119
 
 ### 3. [TokenPocket Holiday Creator Challenge 🎁](https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge) — 5.0/10
-- Superteam · $1,000 USDC · due 2027-01-04 · 653 submissions/comments
+- Superteam · $1,000 USDC · due 2027-01-04 · 656 submissions/comments
 - Why: Weak fit or low expected value
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge
@@ -49,7 +49,7 @@ No lead scored 5+/10 this run. Automated setup reports are not buyers; do not ch
 - CryptoJobs: 0
 - GitHub bounties: 2
 - HN hiring: 0
-- MCP leads: 1
+- MCP leads: 0
 
 ## Human-only
 
