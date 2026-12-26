@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-26T08:07:16Z
+# Ops digest — 2026-12-26T09:07:23Z
 
 ## Money status
 
@@ -22,13 +22,13 @@
 - Open: https://github.com/Bx1-dev/bounty-board/issues/121
 
 ### 3. [[BOUNTY $75] Hobie1Kenobi/agentic-crypto-swarm-prototype#52 — [BOUNTY][Example] Python LangGraph buyer-agent q](https://github.com/Bx1-dev/bounty-board/issues/119) — 6.0/10
-- GitHub bounty · $75 USD · 2 submissions/comments
+- GitHub bounty · $75 USD · 4 submissions/comments
 - Why: Fits existing MCP/AI/automation work
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://github.com/Bx1-dev/bounty-board/issues/119
 
 ### 4. [TokenPocket Holiday Creator Challenge 🎁](https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge) — 5.0/10
-- Superteam · $1,000 USDC · due 2027-01-04 · 647 submissions/comments
+- Superteam · $1,000 USDC · due 2027-01-04 · 649 submissions/comments
 - Why: Weak fit or low expected value
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge
@@ -41,30 +41,29 @@
 
 ## Outreach queue — MCP leads
 
-### 1. [mksglu/context-mode #1658: setup FAIL: claude-code (11cd8a064470)](https://github.com/mksglu/context-mode/issues/1658) — 9.2/10
-- mksglu/context-mode · 34,118 stars · our test stage: handshake
-- Why: Clear setup failure with version mismatch and tools/list mismatch. Highly targeted for MCP audit.
-- Draft comment: The tools/list handshake mismatch and version drift are causing this setup fail. I can run an automated MCP handshake and protocol audit to resolve this exact Node.js issue.
-- Open: https://github.com/mksglu/context-mode/issues/1658
+### 1. [KnockOutEZ/wigolo #1063: diff: `old.content_hash` is advertised but rejected with "old.markdown or old.url is ](https://github.com/KnockOutEZ/wigolo/issues/1063) — 8.5/10
+- KnockOutEZ/wigolo · 5,544 stars · our test stage: install
+- Why: Direct MCP input validation bug. Easy to reproduce and test locally.
+- Draft comment: I found the input schema mismatch causing the content_hash rejection in your diff tool. I can submit a tested fix immediately.
+- Open: https://github.com/KnockOutEZ/wigolo/issues/1063
 
-### 2. [mksglu/context-mode #1657: setup FAIL: codex (2e26442450f2)](https://github.com/mksglu/context-mode/issues/1657) — 9.0/10
-- mksglu/context-mode · 34,118 stars · our test stage: handshake
-- Why: Explicit missing tools in tools/list response during agent setup. Perfect fit for MCP debugging.
-- Draft comment: Codex setup is rolling back because expected tools (ctx_batch, ctx_execute, etc.) are missing from tools/list. I specialize in MCP handshake auditing and can fix this schema mismatch.
-- Open: https://github.com/mksglu/context-mode/issues/1657
+### 2. [KnockOutEZ/wigolo #1060: extract: no `blocked_by_challenge` check, returns empty or wrong data as success on b](https://github.com/KnockOutEZ/wigolo/issues/1060) — 8.5/10
+- KnockOutEZ/wigolo · 5,544 stars · our test stage: install
+- Why: Bot protection handling gap in extract tool. High-value reliability fix.
+- Draft comment: Your extract tool fails silently on bot challenges instead of propagating the error. I can add proper status propagation to match fetch.
+- Open: https://github.com/KnockOutEZ/wigolo/issues/1060
 
-### 3. [mksglu/context-mode #1653: setup FAIL: pi (729f455c4829)](https://github.com/mksglu/context-mode/issues/1653) — 9.0/10
-- mksglu/context-mode · 34,118 stars · our test stage: handshake
-- Why: Direct MCP setup failure on Node/darwin-arm64, perfectly matching operator debugging capabilities.
-- Draft comment: Hey! That exit code 127 means the 'pi' CLI binary isn't in your PATH during the setup hook. I can help fix this MCP installer handshake immediately.
-- Open: https://github.com/mksglu/context-mode/issues/1653
+### 3. [KnockOutEZ/wigolo #1062: fetch: plain-text / raw Markdown responses are escaped and their newlines collapsed (](https://github.com/KnockOutEZ/wigolo/issues/1062) — 8.0/10
+- KnockOutEZ/wigolo · 5,544 stars · our test stage: install
+- Why: Clear MCP fetch formatting issue. Simple to debug content-type handling.
+- Draft comment: The plain-text markdown parser is escaping raw strings and dropping newlines. I have a patch ready for your content-type handler.
+- Open: https://github.com/KnockOutEZ/wigolo/issues/1062
 
-### 4. [czlonkowski/n8n-mcp #1288: stdio-wrapper.js ignores stdin EOF and requires SIGKILL on teardown](https://github.com/czlonkowski/n8n-mcp/issues/1288) — 6.3/10
-- czlonkowski/n8n-mcp · 23,255 stars · our test stage: list_tools
-- Captured error: `telemetry disable ║ ║ ║ ║ Data deletion requests: ║ ║ Email romuald@n8n-mcp.com with your installation ID ║ ║ ║ ║ Full policy: ║ ║ https://github.com/czlonkowsk`
-- Why: Recent setup issue in a repo we already tested
-- Draft comment: Our zero-config harness also failed on this server (our run: list_tools stage: telemetry disable ║ ║ ║ ║ Data deletion requests: ║ ║ Email romuald@n8n-mcp.com with your ). Public result: https://vedanshio.github.io/mcp-health/server/czlonkowski-n8n-mcp.html — I can share the run 
-- Open: https://github.com/czlonkowski/n8n-mcp/issues/1288
+### 4. [KnockOutEZ/wigolo #1061: agent: `max_tokens_out` and `include_full_markdown: false` are ignored whenever a `sc](https://github.com/KnockOutEZ/wigolo/issues/1061) — 8.0/10
+- KnockOutEZ/wigolo · 5,544 stars · our test stage: install
+- Why: MCP agent parameter override bug. Straightforward logic fix in Node/Python.
+- Draft comment: Token budgets and include_full_markdown are being overridden when schemas are present. I can fix this parameter precedence bug for you.
+- Open: https://github.com/KnockOutEZ/wigolo/issues/1061
 
 ## Scanned
 
