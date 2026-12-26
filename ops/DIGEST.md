@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-26T13:07:16Z
+# Ops digest — 2026-12-26T14:07:20Z
 
 ## Money status
 
@@ -15,63 +15,41 @@
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/ai-in-action-share-your-workflows-strategies-and-setups
 
-### 2. [[BOUNTY $75] Hobie1Kenobi/agentic-crypto-swarm-prototype#52 — [BOUNTY][Example] Python LangGraph buyer-agent q](https://github.com/Bx1-dev/bounty-board/issues/119) — 6.0/10
-- GitHub bounty · $75 USD · 4 submissions/comments
-- Why: Fits existing MCP/AI/automation work
-- Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
-- Open: https://github.com/Bx1-dev/bounty-board/issues/119
-
-### 3. [TokenPocket Holiday Creator Challenge 🎁](https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge) — 5.0/10
-- Superteam · $1,000 USDC · due 2027-01-04 · 658 submissions/comments
+### 2. [TokenPocket Holiday Creator Challenge 🎁](https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge) — 5.0/10
+- Superteam · $1,000 USDC · due 2027-01-04 · 665 submissions/comments
 - Why: Weak fit or low expected value
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge
 
-### 4. [[BOUNTY $200] UniflexAI/tinynav#292 — [Bounty] Would desktop GPU benchmarks qualify for DINOv2 INT8?](https://github.com/Bx1-dev/bounty-board/issues/141) — 4.0/10
+### 3. [[BOUNTY $200] UniflexAI/tinynav#292 — [Bounty] Would desktop GPU benchmarks qualify for DINOv2 INT8?](https://github.com/Bx1-dev/bounty-board/issues/141) — 4.0/10
 - GitHub bounty · $200 USD · 0 submissions/comments
 - Why: Python and benchmarking skills apply, but DINOv2 INT8 and desktop GPU specifics may exceed 3-day turnaround.
 - Draft first line: I can help structure your DINOv2 INT8 benchmarking scripts and validate performance metrics across your target desktop GPUs.
 - Open: https://github.com/Bx1-dev/bounty-board/issues/141
 
-### 5. [[BOUNTY $200] UniflexAI/tinynav#291 — Unitree Go2 Isaac Sim bounty: is native Windows simulation eligible?](https://github.com/Bx1-dev/bounty-board/issues/142) — 3.0/10
+### 4. [[BOUNTY $200] UniflexAI/tinynav#291 — Unitree Go2 Isaac Sim bounty: is native Windows simulation eligible?](https://github.com/Bx1-dev/bounty-board/issues/142) — 3.0/10
 - GitHub bounty · $200 USD · 2 submissions/comments
 - Why: Requires Isaac Sim and robotics setup on Windows, outside core Python data/automation/MCP stack.
 - Draft first line: I can help clarify Windows simulation eligibility and set up your testing pipeline, but Isaac Sim requires specific hardware.
 - Open: https://github.com/Bx1-dev/bounty-board/issues/142
 
+### 5. [[BOUNTY $50] firecrawl/firecrawl#6679 — [Propuesta bounty] Ejemplo JS/Node: extraer entradas recientes de un c](https://github.com/Bx1-dev/bounty-board/issues/136) — 3.0/10
+- GitHub bounty · $50 USD · 1 submissions/comments
+- Why: Very low reward ($50) for TypeScript scraping task with broker fee, better suited for bulk automation.
+- Draft first line: Not pitching for this low-value bounty; focus remains on high-value MCP audits and developer tool debugging.
+- Open: https://github.com/Bx1-dev/bounty-board/issues/136
+
 ## Outreach queue — MCP leads
 
-### 1. [KnockOutEZ/wigolo #1063: diff: `old.content_hash` is advertised but rejected with "old.markdown or old.url is ](https://github.com/KnockOutEZ/wigolo/issues/1063) — 8.5/10
-- KnockOutEZ/wigolo · 5,544 stars · our test stage: install
-- Why: Direct MCP input validation bug. Easy to reproduce and test locally.
-- Draft comment: I found the input schema mismatch causing the content_hash rejection in your diff tool. I can submit a tested fix immediately.
-- Open: https://github.com/KnockOutEZ/wigolo/issues/1063
-
-### 2. [KnockOutEZ/wigolo #1060: extract: no `blocked_by_challenge` check, returns empty or wrong data as success on b](https://github.com/KnockOutEZ/wigolo/issues/1060) — 8.5/10
-- KnockOutEZ/wigolo · 5,544 stars · our test stage: install
-- Why: Bot protection handling gap in extract tool. High-value reliability fix.
-- Draft comment: Your extract tool fails silently on bot challenges instead of propagating the error. I can add proper status propagation to match fetch.
-- Open: https://github.com/KnockOutEZ/wigolo/issues/1060
-
-### 3. [KnockOutEZ/wigolo #1062: fetch: plain-text / raw Markdown responses are escaped and their newlines collapsed (](https://github.com/KnockOutEZ/wigolo/issues/1062) — 8.0/10
-- KnockOutEZ/wigolo · 5,544 stars · our test stage: install
-- Why: Clear MCP fetch formatting issue. Simple to debug content-type handling.
-- Draft comment: The plain-text markdown parser is escaping raw strings and dropping newlines. I have a patch ready for your content-type handler.
-- Open: https://github.com/KnockOutEZ/wigolo/issues/1062
-
-### 4. [KnockOutEZ/wigolo #1061: agent: `max_tokens_out` and `include_full_markdown: false` are ignored whenever a `sc](https://github.com/KnockOutEZ/wigolo/issues/1061) — 8.0/10
-- KnockOutEZ/wigolo · 5,544 stars · our test stage: install
-- Why: MCP agent parameter override bug. Straightforward logic fix in Node/Python.
-- Draft comment: Token budgets and include_full_markdown are being overridden when schemas are present. I can fix this parameter precedence bug for you.
-- Open: https://github.com/KnockOutEZ/wigolo/issues/1061
+No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
 
 ## Scanned
 
 - Superteam: 7
 - CryptoJobs: 0
-- GitHub bounties: 4
+- GitHub bounties: 3
 - HN hiring: 0
-- MCP leads: 6
+- MCP leads: 1
 
 ## Human-only
 
