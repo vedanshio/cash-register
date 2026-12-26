@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-26T04:07:17Z
+# Ops digest — 2026-12-26T06:07:46Z
 
 ## Money status
 
@@ -10,13 +10,13 @@
 ## Top paid work
 
 ### 1. [AI in Action: Share Your Workflows, Strategies & Setups](https://superteam.fun/earn/listing/ai-in-action-share-your-workflows-strategies-and-setups) — 9.0/10
-- Superteam · $750 USDG · due 2026-12-31 · 10 submissions/comments
+- Superteam · $750 USDG · due 2026-12-31 · 11 submissions/comments
 - Why: Fits existing MCP/AI/automation work
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/ai-in-action-share-your-workflows-strategies-and-setups
 
 ### 2. [[BOUNTY $100] fastify/fastify#7475 — [Docs + bounty request] Getting-Started: document pnpm/bun install alongs](https://github.com/Bx1-dev/bounty-board/issues/121) — 8.0/10
-- GitHub bounty · $100 USD · 4 submissions/comments
+- GitHub bounty · $100 USD · 11 submissions/comments
 - Why: Clear docs task in Fastify. Fast to deliver using markdown and Node ecosystem knowledge.
 - Draft first line: Hey! I can update the Getting-Started guide to cleanly document pnpm and bun alongside npm today. Let's claim this.
 - Open: https://github.com/Bx1-dev/bounty-board/issues/121
@@ -28,44 +28,42 @@
 - Open: https://github.com/Bx1-dev/bounty-board/issues/119
 
 ### 4. [TokenPocket Holiday Creator Challenge 🎁](https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge) — 5.0/10
-- Superteam · $1,000 USDC · due 2027-01-04 · 635 submissions/comments
+- Superteam · $1,000 USDC · due 2027-01-04 · 644 submissions/comments
 - Why: Weak fit or low expected value
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge
 
 ### 5. [[BOUNTY $100] fastify/fastify#7476 — [Docs bounty request $100] Runnable validation + serialization example wi](https://github.com/Bx1-dev/bounty-board/issues/128) — 3.0/10
-- GitHub bounty · $100 USD · 0 submissions/comments
+- GitHub bounty · $100 USD · 10 submissions/comments
 - Why: Fastify docs require deep framework knowledge; low reward ($100) and high competition make it inefficient.
 - Draft first line: I can quickly write the runnable validation and serialization example for Fastify. Let me know if you want me to claim it.
 - Open: https://github.com/Bx1-dev/bounty-board/issues/128
 
 ## Outreach queue — MCP leads
 
-### 1. [mksglu/context-mode #1653: setup FAIL: pi (729f455c4829)](https://github.com/mksglu/context-mode/issues/1653) — 9.0/10
-- mksglu/context-mode · 34,118 stars · our test stage: handshake
-- Why: Direct MCP setup failure on Node/darwin-arm64, perfectly matching operator debugging capabilities.
-- Draft comment: Hey! That exit code 127 means the 'pi' CLI binary isn't in your PATH during the setup hook. I can help fix this MCP installer handshake immediately.
-- Open: https://github.com/mksglu/context-mode/issues/1653
+### 1. [KnockOutEZ/wigolo #1063: diff: `old.content_hash` is advertised but rejected with "old.markdown or old.url is ](https://github.com/KnockOutEZ/wigolo/issues/1063) — 8.5/10
+- KnockOutEZ/wigolo · 5,544 stars · our test stage: install
+- Why: Direct MCP input validation bug. Easy to reproduce and test locally.
+- Draft comment: I found the input schema mismatch causing the content_hash rejection in your diff tool. I can submit a tested fix immediately.
+- Open: https://github.com/KnockOutEZ/wigolo/issues/1063
 
-### 2. [mksglu/context-mode #1638: MCP stdio server answers tools/call before any initialize handshake (legacy serve p](https://github.com/mksglu/context-mode/issues/1638) — 9.0/10
-- mksglu/context-mode · 34,118 stars · our test stage: handshake
-- Why: Directly matches MCP server auditing and handshake expertise, clear problem definition, highly actionable.
-- Draft comment: Hey! Noticed your stdio server dispatches tool calls without the initialize handshake in `server.ts`. I specialize in MCP audits—want me to check your transport flow for edge cases?
-- Open: https://github.com/mksglu/context-mode/issues/1638
+### 2. [KnockOutEZ/wigolo #1060: extract: no `blocked_by_challenge` check, returns empty or wrong data as success on b](https://github.com/KnockOutEZ/wigolo/issues/1060) — 8.5/10
+- KnockOutEZ/wigolo · 5,544 stars · our test stage: install
+- Why: Bot protection handling gap in extract tool. High-value reliability fix.
+- Draft comment: Your extract tool fails silently on bot challenges instead of propagating the error. I can add proper status propagation to match fetch.
+- Open: https://github.com/KnockOutEZ/wigolo/issues/1060
 
-### 3. [czlonkowski/n8n-mcp #1288: stdio-wrapper.js ignores stdin EOF and requires SIGKILL on teardown](https://github.com/czlonkowski/n8n-mcp/issues/1288) — 6.3/10
-- czlonkowski/n8n-mcp · 23,255 stars · our test stage: list_tools
-- Captured error: `telemetry disable ║ ║ ║ ║ Data deletion requests: ║ ║ Email romuald@n8n-mcp.com with your installation ID ║ ║ ║ ║ Full policy: ║ ║ https://github.com/czlonkowsk`
-- Why: Recent setup issue in a repo we already tested
-- Draft comment: Our zero-config harness also failed on this server (our run: list_tools stage: telemetry disable ║ ║ ║ ║ Data deletion requests: ║ ║ Email romuald@n8n-mcp.com with your ). Public result: https://vedanshio.github.io/mcp-health/server/czlonkowski-n8n-mcp.html — I can share the run 
-- Open: https://github.com/czlonkowski/n8n-mcp/issues/1288
+### 3. [KnockOutEZ/wigolo #1062: fetch: plain-text / raw Markdown responses are escaped and their newlines collapsed (](https://github.com/KnockOutEZ/wigolo/issues/1062) — 8.0/10
+- KnockOutEZ/wigolo · 5,544 stars · our test stage: install
+- Why: Clear MCP fetch formatting issue. Simple to debug content-type handling.
+- Draft comment: The plain-text markdown parser is escaping raw strings and dropping newlines. I have a patch ready for your content-type handler.
+- Open: https://github.com/KnockOutEZ/wigolo/issues/1062
 
-### 4. [firecrawl/firecrawl-mcp-server #899: Hosted v2 MCP server (mcp.firecrawl.dev/v2/mcp) has unclosed nested input](https://github.com/firecrawl/firecrawl-mcp-server/issues/899) — 6.3/10
-- firecrawl/firecrawl-mcp-server · 7,823 stars · our test stage: call
-- Captured error: `No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set — running in keyless mode. firecrawl_scrape and firecrawl_search are free (rate-limited per IP) against the Firecr`
-- Why: Recent setup issue in a repo we already tested
-- Draft comment: Our zero-config harness also failed on this server (our run: call stage: No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set — running in keyless mode. firecrawl_scrape ). Public result: https://vedanshio.github.io/mcp-health/server/firecrawl-firecrawl-mcp-server.html — I can share the
-- Open: https://github.com/firecrawl/firecrawl-mcp-server/issues/899
+### 4. [KnockOutEZ/wigolo #1061: agent: `max_tokens_out` and `include_full_markdown: false` are ignored whenever a `sc](https://github.com/KnockOutEZ/wigolo/issues/1061) — 8.0/10
+- KnockOutEZ/wigolo · 5,544 stars · our test stage: install
+- Why: MCP agent parameter override bug. Straightforward logic fix in Node/Python.
+- Draft comment: Token budgets and include_full_markdown are being overridden when schemas are present. I can fix this parameter precedence bug for you.
+- Open: https://github.com/KnockOutEZ/wigolo/issues/1061
 
 ## Scanned
 
