@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-26T07:07:19Z
+# Ops digest — 2026-12-26T07:33:27Z
 
 ## Money status
 
@@ -28,7 +28,7 @@
 - Open: https://github.com/Bx1-dev/bounty-board/issues/119
 
 ### 4. [TokenPocket Holiday Creator Challenge 🎁](https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge) — 5.0/10
-- Superteam · $1,000 USDC · due 2027-01-04 · 645 submissions/comments
+- Superteam · $1,000 USDC · due 2027-01-04 · 646 submissions/comments
 - Why: Weak fit or low expected value
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge
@@ -49,7 +49,7 @@ No lead scored 5+/10 this run. Automated setup reports are not buyers; do not ch
 - CryptoJobs: 0
 - GitHub bounties: 5
 - HN hiring: 0
-- MCP leads: 1
+- MCP leads: 0
 
 ## Human-only
 
