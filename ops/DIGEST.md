@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-26T03:07:41Z
+# Ops digest — 2026-12-26T04:07:17Z
 
 ## Money status
 
@@ -16,7 +16,7 @@
 - Open: https://superteam.fun/earn/listing/ai-in-action-share-your-workflows-strategies-and-setups
 
 ### 2. [[BOUNTY $100] fastify/fastify#7475 — [Docs + bounty request] Getting-Started: document pnpm/bun install alongs](https://github.com/Bx1-dev/bounty-board/issues/121) — 8.0/10
-- GitHub bounty · $100 USD · 2 submissions/comments
+- GitHub bounty · $100 USD · 4 submissions/comments
 - Why: Clear docs task in Fastify. Fast to deliver using markdown and Node ecosystem knowledge.
 - Draft first line: Hey! I can update the Getting-Started guide to cleanly document pnpm and bun alongside npm today. Let's claim this.
 - Open: https://github.com/Bx1-dev/bounty-board/issues/121
@@ -41,7 +41,31 @@
 
 ## Outreach queue — MCP leads
 
-No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
+### 1. [mksglu/context-mode #1653: setup FAIL: pi (729f455c4829)](https://github.com/mksglu/context-mode/issues/1653) — 9.0/10
+- mksglu/context-mode · 34,118 stars · our test stage: handshake
+- Why: Direct MCP setup failure on Node/darwin-arm64, perfectly matching operator debugging capabilities.
+- Draft comment: Hey! That exit code 127 means the 'pi' CLI binary isn't in your PATH during the setup hook. I can help fix this MCP installer handshake immediately.
+- Open: https://github.com/mksglu/context-mode/issues/1653
+
+### 2. [mksglu/context-mode #1638: MCP stdio server answers tools/call before any initialize handshake (legacy serve p](https://github.com/mksglu/context-mode/issues/1638) — 9.0/10
+- mksglu/context-mode · 34,118 stars · our test stage: handshake
+- Why: Directly matches MCP server auditing and handshake expertise, clear problem definition, highly actionable.
+- Draft comment: Hey! Noticed your stdio server dispatches tool calls without the initialize handshake in `server.ts`. I specialize in MCP audits—want me to check your transport flow for edge cases?
+- Open: https://github.com/mksglu/context-mode/issues/1638
+
+### 3. [czlonkowski/n8n-mcp #1288: stdio-wrapper.js ignores stdin EOF and requires SIGKILL on teardown](https://github.com/czlonkowski/n8n-mcp/issues/1288) — 6.3/10
+- czlonkowski/n8n-mcp · 23,255 stars · our test stage: list_tools
+- Captured error: `telemetry disable ║ ║ ║ ║ Data deletion requests: ║ ║ Email romuald@n8n-mcp.com with your installation ID ║ ║ ║ ║ Full policy: ║ ║ https://github.com/czlonkowsk`
+- Why: Recent setup issue in a repo we already tested
+- Draft comment: Our zero-config harness also failed on this server (our run: list_tools stage: telemetry disable ║ ║ ║ ║ Data deletion requests: ║ ║ Email romuald@n8n-mcp.com with your ). Public result: https://vedanshio.github.io/mcp-health/server/czlonkowski-n8n-mcp.html — I can share the run 
+- Open: https://github.com/czlonkowski/n8n-mcp/issues/1288
+
+### 4. [firecrawl/firecrawl-mcp-server #899: Hosted v2 MCP server (mcp.firecrawl.dev/v2/mcp) has unclosed nested input](https://github.com/firecrawl/firecrawl-mcp-server/issues/899) — 6.3/10
+- firecrawl/firecrawl-mcp-server · 7,823 stars · our test stage: call
+- Captured error: `No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set — running in keyless mode. firecrawl_scrape and firecrawl_search are free (rate-limited per IP) against the Firecr`
+- Why: Recent setup issue in a repo we already tested
+- Draft comment: Our zero-config harness also failed on this server (our run: call stage: No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set — running in keyless mode. firecrawl_scrape ). Public result: https://vedanshio.github.io/mcp-health/server/firecrawl-firecrawl-mcp-server.html — I can share the
+- Open: https://github.com/firecrawl/firecrawl-mcp-server/issues/899
 
 ## Scanned
 
@@ -49,7 +73,7 @@ No lead scored 5+/10 this run. Automated setup reports are not buyers; do not ch
 - CryptoJobs: 0
 - GitHub bounties: 5
 - HN hiring: 0
-- MCP leads: 0
+- MCP leads: 6
 
 ## Human-only
 
