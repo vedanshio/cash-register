@@ -42,7 +42,7 @@
    "lamports": 0
   }
  },
- "last_run": "2026-12-26T23:47:34Z",
+ "last_run": "2026-12-27T06:03:31Z",
  "scores": {
   "cj:46755028a9ffaa0d": {
    "pitch": "N/A",
@@ -334,6 +334,31 @@
    "reason": "Fits existing MCP/AI/automation work",
    "score": 9.5
   },
+  "gh:7300999606": {
+   "pitch": "I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/",
+   "reason": "Fits existing MCP/AI/automation work",
+   "score": 6.2
+  },
+  "gh:7304382370": {
+   "pitch": "I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/",
+   "reason": "Fits existing MCP/AI/automation work",
+   "score": 6.5
+  },
+  "gh:7304382649": {
+   "pitch": "I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/",
+   "reason": "Fits existing MCP/AI/automation work",
+   "score": 7.2
+  },
+  "gh:7304444118": {
+   "pitch": "I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/",
+   "reason": "Fits existing MCP/AI/automation work",
+   "score": 7.2
+  },
+  "gh:7304444422": {
+   "pitch": "I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/",
+   "reason": "Fits existing MCP/AI/automation work",
+   "score": 7.2
+  },
   "mcp:DeusData/codebase-memory-mcp:3408": {
    "pitch": "Our zero-config harness also failed on this server (our run: install stage). Public result: https://vedanshio.github.io/mcp-health/server/deusdata-codebase-memory-mcp.html \u2014 I can share the run log or exact repro command if that helps narrow it down.",
    "reason": "Recent setup issue in a repo we already tested",
@@ -388,6 +413,11 @@
    "pitch": "Not suited for this firmware watchdog issue. Our MCP server audits focus on Node/Python tool handshake and read-only protocol checks.",
    "reason": "Hardware/firmware watchdog crashes on embedded Pro devices, out of scope for MCP server testing.",
    "score": 2.0
+  },
+  "mcp:autonomous-ai/openharness:6308": {
+   "pitch": "Our zero-config harness also failed on this server (our run: list_tools stage). Public result: https://vedanshio.github.io/mcp-health/server/ai.autonomous.harness-harness.html \u2014 I can share the run log or exact repro command if that helps narrow it down.",
+   "reason": "Recent setup issue in a repo we already tested",
+   "score": 6.3
   },
   "mcp:czlonkowski/n8n-mcp:1284": {
    "pitch": "Hey! Noticed this SSRF DNS proxy bug in n8n-mcp. If you need a quick security audit on your other MCP tools to prevent similar vulnerabilities, let's chat about a $249 MCP audit.",
@@ -824,6 +854,11 @@
   "gh:7296006290": "2026-12-26T23:47:34Z",
   "gh:7298070011": "2026-12-26T23:47:34Z",
   "gh:7298089256": "2026-12-26T23:47:34Z",
+  "gh:7300999606": "2026-12-27T06:03:31Z",
+  "gh:7304382370": "2026-12-27T06:03:31Z",
+  "gh:7304382649": "2026-12-27T06:03:31Z",
+  "gh:7304444118": "2026-12-27T06:03:31Z",
+  "gh:7304444422": "2026-12-27T06:03:31Z",
   "mcp:DeusData/codebase-memory-mcp:3408": "2026-12-18T14:04:49Z",
   "mcp:DeusData/codebase-memory-mcp:3446": "2026-12-21T02:21:46Z",
   "mcp:DeusData/codebase-memory-mcp:3463": "2026-12-22T09:12:53Z",
@@ -835,6 +870,7 @@
   "mcp:apify/apify-mcp-server:2023": "2026-12-11T10:07:16Z",
   "mcp:autonomous-ai/openharness:5184": "2026-12-11T12:07:24Z",
   "mcp:autonomous-ai/openharness:5467": "2026-12-16T18:07:23Z",
+  "mcp:autonomous-ai/openharness:6308": "2026-12-27T06:03:31Z",
   "mcp:czlonkowski/n8n-mcp:1284": "2026-12-26T12:07:23Z",
   "mcp:czlonkowski/n8n-mcp:1288": "2026-12-26T19:29:59Z",
   "mcp:firecrawl/firecrawl-mcp-server:710": "2026-12-10T06:59:33Z",
@@ -897,15 +933,15 @@
   "mcp:ruvnet/ruflo:5486": "2026-12-26T19:29:59Z",
   "mcp:samuelgursky/davinci-resolve-mcp:432": "2026-12-26T14:07:21Z",
   "mcp:thetahealth/mirobody:478": "2026-12-20T22:35:11Z",
-  "st:07b4c3c6-2bc8-4848-aa9f-f6c3668c53f4": "2026-12-26T23:47:34Z",
-  "st:2a2bcef7-ba20-4799-ae5a-6fb09d89cf5a": "2026-12-26T23:47:34Z",
-  "st:33b93316-956c-436d-ad73-856aa8986a32": "2026-12-26T23:47:34Z",
+  "st:07b4c3c6-2bc8-4848-aa9f-f6c3668c53f4": "2026-12-27T06:03:31Z",
+  "st:2a2bcef7-ba20-4799-ae5a-6fb09d89cf5a": "2026-12-27T06:03:31Z",
+  "st:33b93316-956c-436d-ad73-856aa8986a32": "2026-12-27T06:03:31Z",
   "st:4a19829a-05ba-43ba-a55e-8f77ec989d6e": "2026-12-14T21:07:22Z",
-  "st:5457fede-a7b9-4a35-9f46-f46b7f870fce": "2026-12-26T23:47:34Z",
+  "st:5457fede-a7b9-4a35-9f46-f46b7f870fce": "2026-12-27T06:03:31Z",
   "st:591423c3-bb3e-4f91-8ff0-69f163038ede": "2026-12-24T18:58:24Z",
-  "st:6112b83b-2073-4065-90be-1c4498cee702": "2026-12-26T23:47:34Z",
-  "st:6140795e-615e-4398-a7dd-32cd19f54860": "2026-12-26T23:47:34Z",
-  "st:6506004c-0442-4233-8af1-cf5e26919d71": "2026-12-26T23:47:34Z",
+  "st:6112b83b-2073-4065-90be-1c4498cee702": "2026-12-27T06:03:31Z",
+  "st:6140795e-615e-4398-a7dd-32cd19f54860": "2026-12-27T06:03:31Z",
+  "st:6506004c-0442-4233-8af1-cf5e26919d71": "2026-12-27T06:03:31Z",
   "st:b8818072-79a0-4dbf-9091-72d902907757": "2026-12-14T21:07:22Z",
   "st:b9bb7618-20a9-4df8-ac79-4f26be59709e": "2026-12-13T22:07:19Z",
   "st:fccb1133-4eab-4a4a-bfc9-691316a8baaf": "2026-12-22T21:07:25Z"
@@ -913,15 +949,15 @@
  "target_scans": {
   "AgentDeskAI/browser-tools-mcp": "2026-12-26T23:47:29Z",
   "DeusData/codebase-memory-mcp": "2026-12-26T19:29:55Z",
-  "IvanMurzak/Unity-MCP": "2026-12-26T14:07:11Z",
+  "IvanMurzak/Unity-MCP": "2026-12-27T06:03:26Z",
   "KnockOutEZ/wigolo": "2026-12-26T23:47:31Z",
-  "achromat-ai/achromat-mcp-server": "2026-12-26T14:07:16Z",
+  "achromat-ai/achromat-mcp-server": "2026-12-27T06:03:29Z",
   "agent-bev/bev-door": "2026-12-26T14:59:51Z",
   "agenttrust/mcp-server": "2026-12-26T14:59:51Z",
-  "antvis/mcp-server-chart": "2026-12-26T14:07:12Z",
+  "antvis/mcp-server-chart": "2026-12-27T06:03:27Z",
   "apify/apify-mcp-server": "2026-12-26T23:47:27Z",
-  "autonomous-ai/openharness": "2026-12-26T14:07:15Z",
-  "clidey/whodb": "2026-12-26T14:07:09Z",
+  "autonomous-ai/openharness": "2026-12-27T06:03:28Z",
+  "clidey/whodb": "2026-12-27T06:03:25Z",
   "czlonkowski/n8n-mcp": "2026-12-26T19:29:56Z",
   "firecrawl/firecrawl-mcp-server": "2026-12-26T23:47:28Z",
   "getsentry/MobileBuildMCP": "2026-12-26T23:47:30Z",
@@ -930,10 +966,10 @@
   "mcp-use/mcp-use": "2026-12-26T23:47:28Z",
   "menaker/adtest-mcp": "2026-12-26T14:59:50Z",
   "mksglu/context-mode": "2026-12-26T19:29:56Z",
-  "onehumanbeing/esp32-iphone-agent": "2026-12-26T14:07:10Z",
+  "onehumanbeing/esp32-iphone-agent": "2026-12-27T06:03:26Z",
   "rooz21/x402": "2026-12-26T15:00:14Z",
   "ruvnet/ruflo": "2026-12-26T19:29:55Z",
-  "samuelgursky/davinci-resolve-mcp": "2026-12-26T14:07:13Z",
-  "thetahealth/mirobody": "2026-12-26T14:07:14Z"
+  "samuelgursky/davinci-resolve-mcp": "2026-12-27T06:03:27Z",
+  "thetahealth/mirobody": "2026-12-27T06:03:28Z"
  }
 }
