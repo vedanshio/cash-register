@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-27T06:03:30Z
+# Ops digest — 2026-12-27T13:40:43Z
 
 ## Money status
 
@@ -10,50 +10,46 @@
 ## Top paid work
 
 ### 1. [AI in Action: Share Your Workflows, Strategies & Setups](https://superteam.fun/earn/listing/ai-in-action-share-your-workflows-strategies-and-setups) — 9.0/10
-- Superteam · $750 USDG · due 2026-12-31 · 14 submissions/comments
+- Superteam · $750 USDG · due 2026-12-31 · 15 submissions/comments
 - Why: Fits existing MCP/AI/automation work
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/ai-in-action-share-your-workflows-strategies-and-setups
 
-### 2. [[BOUNTY $250] laymanzzh/bounty-scout#1 — Bounty Scout 简报 2026-12-27](https://github.com/Bx1-dev/bounty-board/issues/159) — 7.2/10
+### 2. [[BOUNTY $500] bad-antics/lateralus-lang#3058 — [bounty] aoc-2024-all-25](https://github.com/Bx1-dev/bounty-board/issues/160) — 8.8/10
+- GitHub bounty · $500 USD · 0 submissions/comments
+- Why: Fits existing MCP/AI/automation work
+- Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
+- Open: https://github.com/Bx1-dev/bounty-board/issues/160
+
+### 3. [[BOUNTY $400] bad-antics/lateralus-lang#3060 — [bounty] package-registry-mvp](https://github.com/Bx1-dev/bounty-board/issues/161) — 8.2/10
+- GitHub bounty · $400 USD · 0 submissions/comments
+- Why: Fits existing MCP/AI/automation work
+- Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
+- Open: https://github.com/Bx1-dev/bounty-board/issues/161
+
+### 4. [[BOUNTY $300] bad-antics/lateralus-lang#3063 — [bounty] lsp-hover-signatures](https://github.com/Bx1-dev/bounty-board/issues/163) — 7.5/10
+- GitHub bounty · $300 USD · 0 submissions/comments
+- Why: Fits existing MCP/AI/automation work
+- Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
+- Open: https://github.com/Bx1-dev/bounty-board/issues/163
+
+### 5. [[BOUNTY $250] laymanzzh/bounty-scout#1 — Bounty Scout 简报 2026-12-27](https://github.com/Bx1-dev/bounty-board/issues/159) — 7.2/10
 - GitHub bounty · $250 USD · 0 submissions/comments
 - Why: Fits existing MCP/AI/automation work
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://github.com/Bx1-dev/bounty-board/issues/159
 
-### 3. [[BOUNTY $250] laymanzzh/bounty-scout#2 — Bounty Scout 简报 2026-12-27](https://github.com/Bx1-dev/bounty-board/issues/158) — 7.2/10
-- GitHub bounty · $250 USD · 0 submissions/comments
-- Why: Fits existing MCP/AI/automation work
-- Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
-- Open: https://github.com/Bx1-dev/bounty-board/issues/158
-
-### 4. [[BOUNTY $250] bad-antics/lateralus-lang#3050 — [bounty] benchmark-ingest](https://github.com/Bx1-dev/bounty-board/issues/157) — 7.2/10
-- GitHub bounty · $250 USD · 0 submissions/comments
-- Why: Fits existing MCP/AI/automation work
-- Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
-- Open: https://github.com/Bx1-dev/bounty-board/issues/157
-
-### 5. [[BOUNTY $150] bad-antics/lateralus-lang#3051 — [bounty] rosetta-20](https://github.com/Bx1-dev/bounty-board/issues/156) — 6.5/10
-- GitHub bounty · $150 USD · 0 submissions/comments
-- Why: Fits existing MCP/AI/automation work
-- Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
-- Open: https://github.com/Bx1-dev/bounty-board/issues/156
-
 ## Outreach queue — MCP leads
 
-### 1. [autonomous-ai/openharness #6308: Flaky: a disk the test before left unanswered blocks the next one until its t](https://github.com/autonomous-ai/openharness/issues/6308) — 6.3/10
-- autonomous-ai/openharness · 1,489 stars · our test stage: list_tools
-- Why: Recent setup issue in a repo we already tested
-- Draft comment: Our zero-config harness also failed on this server (our run: list_tools stage). Public result: https://vedanshio.github.io/mcp-health/server/ai.autonomous.harness-harness.html — I can share the run log or exact repro command if that helps narrow it down.
-- Open: https://github.com/autonomous-ai/openharness/issues/6308
+No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
 
 ## Scanned
 
 - Superteam: 7
 - CryptoJobs: 0
-- GitHub bounties: 5
+- GitHub bounties: 8
 - HN hiring: 0
-- MCP leads: 1
+- MCP leads: 0
 
 ## Human-only
 
