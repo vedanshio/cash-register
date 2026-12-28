@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-28T11:55:29Z
+# Ops digest — 2026-12-28T22:45:15Z
 
 ## Money status
 
@@ -9,69 +9,67 @@
 
 ## Top paid work
 
-### 1. [[BOUNTY $2665.98] itzebe/blackheart-toolkit#16 — [bounty-watch] policy-blocked](https://github.com/Bx1-dev/bounty-board/issues/175) — 9.5/10
-- GitHub bounty · $2,665 USD · 0 submissions/comments
-- Why: Fits existing MCP/AI/automation work
-- Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
-- Open: https://github.com/Bx1-dev/bounty-board/issues/175
-
-### 2. [AI in Action: Share Your Workflows, Strategies & Setups](https://superteam.fun/earn/listing/ai-in-action-share-your-workflows-strategies-and-setups) — 9.0/10
-- Superteam · $750 USDG · due 2026-12-31 · 17 submissions/comments
+### 1. [AI in Action: Share Your Workflows, Strategies & Setups](https://superteam.fun/earn/listing/ai-in-action-share-your-workflows-strategies-and-setups) — 9.0/10
+- Superteam · $750 USDG · due 2026-12-31 · 22 submissions/comments
 - Why: Fits existing MCP/AI/automation work
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/ai-in-action-share-your-workflows-strategies-and-setups
 
-### 3. [[BOUNTY $250] bad-antics/lateralus-lang#3242 — [bounty] benchmark-ingest](https://github.com/Bx1-dev/bounty-board/issues/181) — 7.2/10
-- GitHub bounty · $250 USD · 0 submissions/comments
+### 2. [[BOUNTY $300] bad-antics/lateralus-lang#3280 — [bounty] lsp-hover-signatures](https://github.com/Bx1-dev/bounty-board/issues/191) — 7.5/10
+- GitHub bounty · $300 USD · 0 submissions/comments
 - Why: Fits existing MCP/AI/automation work
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
-- Open: https://github.com/Bx1-dev/bounty-board/issues/181
+- Open: https://github.com/Bx1-dev/bounty-board/issues/191
 
-### 4. [[BOUNTY $200] NoFxAiOS/nofx#1831 — [BOUNTY提案]PR标题指南简体中文版($50)](https://github.com/Bx1-dev/bounty-board/issues/174) — 5.3/10
-- GitHub bounty · $200 USD · 0 submissions/comments
-- Why: Weak fit or low expected value
+### 3. [[BOUNTY $250] bad-antics/lateralus-lang#3288 — [bounty] benchmark-ingest](https://github.com/Bx1-dev/bounty-board/issues/194) — 7.2/10
+- GitHub bounty · $250 USD · 2 submissions/comments
+- Why: Fits existing MCP/AI/automation work
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
-- Open: https://github.com/Bx1-dev/bounty-board/issues/174
+- Open: https://github.com/Bx1-dev/bounty-board/issues/194
 
-### 5. [TokenPocket Holiday Creator Challenge 🎁](https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge) — 5.0/10
-- Superteam · $1,000 USDC · due 2027-01-04 · 828 submissions/comments
+### 4. [TokenPocket Holiday Creator Challenge 🎁](https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge) — 5.0/10
+- Superteam · $1,000 USDC · due 2027-01-04 · 877 submissions/comments
 - Why: Weak fit or low expected value
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge
 
+### 5. [[BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#7 — [$80 bounty] Kamra + Tongxin: checkout and card retur](https://github.com/Bx1-dev/bounty-board/issues/195) — 4.7/10
+- GitHub bounty · $100 USD · 2 submissions/comments
+- Why: Weak fit or low expected value
+- Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
+- Open: https://github.com/Bx1-dev/bounty-board/issues/195
+
 ## Outreach queue — MCP leads
 
-### 1. [ruvnet/ruflo #5507: bug(cli): doctor --json and --json -c auto-approve exit before running checks in 3.88.1](https://github.com/ruvnet/ruflo/issues/5507) — 6.3/10
-- ruvnet/ruflo · 81,754 stars · our test stage: handshake
-- Why: Recent setup issue in a repo we already tested
-- Draft comment: Our zero-config harness also failed on this server (our run: handshake stage). Public result: https://vedanshio.github.io/mcp-health/server/ruvnet-ruflo.html — I can share the run log or exact repro command if that helps narrow it down.
-- Open: https://github.com/ruvnet/ruflo/issues/5507
+### 1. [KnockOutEZ/wigolo #1063: diff: `old.content_hash` is advertised but rejected with "old.markdown or old.url is ](https://github.com/KnockOutEZ/wigolo/issues/1063) — 8.5/10
+- KnockOutEZ/wigolo · 5,544 stars · our test stage: install
+- Why: Direct MCP input validation bug. Easy to reproduce and test locally.
+- Draft comment: I found the input schema mismatch causing the content_hash rejection in your diff tool. I can submit a tested fix immediately.
+- Open: https://github.com/KnockOutEZ/wigolo/issues/1063
 
-### 2. [mksglu/context-mode #1659: D7: VS Code workspace resolution fails when MCP roots are unavailable](https://github.com/mksglu/context-mode/issues/1659) — 6.3/10
-- mksglu/context-mode · 34,118 stars · our test stage: handshake
-- Why: Recent setup issue in a repo we already tested
-- Draft comment: Our zero-config harness also failed on this server (our run: handshake stage). Public result: https://vedanshio.github.io/mcp-health/server/mksglu-context-mode.html — I can share the run log or exact repro command if that helps narrow it down.
-- Open: https://github.com/mksglu/context-mode/issues/1659
+### 2. [KnockOutEZ/wigolo #1060: extract: no `blocked_by_challenge` check, returns empty or wrong data as success on b](https://github.com/KnockOutEZ/wigolo/issues/1060) — 8.5/10
+- KnockOutEZ/wigolo · 5,544 stars · our test stage: install
+- Why: Bot protection handling gap in extract tool. High-value reliability fix.
+- Draft comment: Your extract tool fails silently on bot challenges instead of propagating the error. I can add proper status propagation to match fetch.
+- Open: https://github.com/KnockOutEZ/wigolo/issues/1060
 
-### 3. [czlonkowski/n8n-mcp #1288: stdio-wrapper.js ignores stdin EOF and requires SIGKILL on teardown](https://github.com/czlonkowski/n8n-mcp/issues/1288) — 6.3/10
-- czlonkowski/n8n-mcp · 23,255 stars · our test stage: list_tools
-- Captured error: `telemetry disable ║ ║ ║ ║ Data deletion requests: ║ ║ Email romuald@n8n-mcp.com with your installation ID ║ ║ ║ ║ Full policy: ║ ║ https://github.com/czlonkowsk`
-- Why: Recent setup issue in a repo we already tested
-- Draft comment: Our zero-config harness also failed on this server (our run: list_tools stage: telemetry disable ║ ║ ║ ║ Data deletion requests: ║ ║ Email romuald@n8n-mcp.com with your ). Public result: https://vedanshio.github.io/mcp-health/server/czlonkowski-n8n-mcp.html — I can share the run 
-- Open: https://github.com/czlonkowski/n8n-mcp/issues/1288
+### 3. [KnockOutEZ/wigolo #1062: fetch: plain-text / raw Markdown responses are escaped and their newlines collapsed (](https://github.com/KnockOutEZ/wigolo/issues/1062) — 8.0/10
+- KnockOutEZ/wigolo · 5,544 stars · our test stage: install
+- Why: Clear MCP fetch formatting issue. Simple to debug content-type handling.
+- Draft comment: The plain-text markdown parser is escaping raw strings and dropping newlines. I have a patch ready for your content-type handler.
+- Open: https://github.com/KnockOutEZ/wigolo/issues/1062
 
-### 4. [firecrawl/firecrawl-mcp-server #899: Hosted v2 MCP server (mcp.firecrawl.dev/v2/mcp) has unclosed nested input](https://github.com/firecrawl/firecrawl-mcp-server/issues/899) — 6.3/10
-- firecrawl/firecrawl-mcp-server · 7,823 stars · our test stage: call
-- Captured error: `No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set — running in keyless mode. firecrawl_scrape and firecrawl_search are free (rate-limited per IP) against the Firecr`
-- Why: Recent setup issue in a repo we already tested
-- Draft comment: Our zero-config harness also failed on this server (our run: call stage: No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set — running in keyless mode. firecrawl_scrape ). Public result: https://vedanshio.github.io/mcp-health/server/firecrawl-firecrawl-mcp-server.html — I can share the
-- Open: https://github.com/firecrawl/firecrawl-mcp-server/issues/899
+### 4. [KnockOutEZ/wigolo #1061: agent: `max_tokens_out` and `include_full_markdown: false` are ignored whenever a `sc](https://github.com/KnockOutEZ/wigolo/issues/1061) — 8.0/10
+- KnockOutEZ/wigolo · 5,544 stars · our test stage: install
+- Why: MCP agent parameter override bug. Straightforward logic fix in Node/Python.
+- Draft comment: Token budgets and include_full_markdown are being overridden when schemas are present. I can fix this parameter precedence bug for you.
+- Open: https://github.com/KnockOutEZ/wigolo/issues/1061
 
 ## Scanned
 
-- Superteam: 6
+- Superteam: 5
 - CryptoJobs: 0
-- GitHub bounties: 3
+- GitHub bounties: 5
 - HN hiring: 0
 - MCP leads: 6
 
