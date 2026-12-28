@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-27T22:59:01Z
+# Ops digest — 2026-12-28T02:57:55Z
 
 ## Money status
 
@@ -9,74 +9,51 @@
 
 ## Top paid work
 
-### 1. [AI in Action: Share Your Workflows, Strategies & Setups](https://superteam.fun/earn/listing/ai-in-action-share-your-workflows-strategies-and-setups) — 9.0/10
+### 1. [[BOUNTY $2665.98] itzebe/blackheart-toolkit#16 — [bounty-watch] policy-blocked](https://github.com/Bx1-dev/bounty-board/issues/175) — 9.5/10
+- GitHub bounty · $2,665 USD · 0 submissions/comments
+- Why: Fits existing MCP/AI/automation work
+- Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
+- Open: https://github.com/Bx1-dev/bounty-board/issues/175
+
+### 2. [AI in Action: Share Your Workflows, Strategies & Setups](https://superteam.fun/earn/listing/ai-in-action-share-your-workflows-strategies-and-setups) — 9.0/10
 - Superteam · $750 USDG · due 2026-12-31 · 17 submissions/comments
 - Why: Fits existing MCP/AI/automation work
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/ai-in-action-share-your-workflows-strategies-and-setups
 
-### 2. [TokenPocket Holiday Creator Challenge 🎁](https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge) — 5.0/10
-- Superteam · $1,000 USDC · due 2027-01-04 · 771 submissions/comments
+### 3. [[BOUNTY $200] NoFxAiOS/nofx#1831 — [BOUNTY提案]PR标题指南简体中文版($50)](https://github.com/Bx1-dev/bounty-board/issues/174) — 5.3/10
+- GitHub bounty · $200 USD · 0 submissions/comments
+- Why: Weak fit or low expected value
+- Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
+- Open: https://github.com/Bx1-dev/bounty-board/issues/174
+
+### 4. [TokenPocket Holiday Creator Challenge 🎁](https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge) — 5.0/10
+- Superteam · $1,000 USDC · due 2027-01-04 · 786 submissions/comments
 - Why: Weak fit or low expected value
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge
 
-### 3. [MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share](https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1) — 2.0/10
+### 5. [MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share](https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1) — 2.0/10
 - Superteam · $5,000 USDC · due 2027-01-11 · 125 submissions/comments
 - Why: Too broad, high competition, and requires long-term business development rather than technical delivery.
 - Draft first line: I can build the backend automation for your MultiHopper integration. Let's focus on the technical execution of your routing logic to ensure reliable onchain transaction flow.
 - Open: https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1
 
-### 4. [Superteam UK Internships with Startups](https://superteam.fun/earn/listing/superteam-uk-internships-with-startups) — 1.0/10
-- Superteam · $1,000 USDG · due 2027-02-13 · 0 submissions/comments
-- Why: Vague internship program, mostly unpaid, requires emailing a startup matchmaker instead of a direct paid task.
-- Draft first line: Not suitable for an independent solo operator seeking direct paid technical deliverables within 3 days.
-- Application questions: Have you ensured that your submission link is publicly accessible?
-- Open: https://superteam.fun/earn/listing/superteam-uk-internships-with-startups
-
-### 5. [Build Station: Winter Challenge | Race Updates](https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates) — 1.0/10
-- Superteam · $1,000 USDC · due 2027-01-19 · 207 submissions/comments
-- Why: Requires video content creation and community engagement, not technical development.
-- Draft first line: N/A
-- Open: https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates
-
 ## Outreach queue — MCP leads
 
-### 1. [KnockOutEZ/wigolo #1063: diff: `old.content_hash` is advertised but rejected with "old.markdown or old.url is ](https://github.com/KnockOutEZ/wigolo/issues/1063) — 8.5/10
-- KnockOutEZ/wigolo · 5,544 stars · our test stage: install
-- Why: Direct MCP input validation bug. Easy to reproduce and test locally.
-- Draft comment: I found the input schema mismatch causing the content_hash rejection in your diff tool. I can submit a tested fix immediately.
-- Open: https://github.com/KnockOutEZ/wigolo/issues/1063
-
-### 2. [KnockOutEZ/wigolo #1060: extract: no `blocked_by_challenge` check, returns empty or wrong data as success on b](https://github.com/KnockOutEZ/wigolo/issues/1060) — 8.5/10
-- KnockOutEZ/wigolo · 5,544 stars · our test stage: install
-- Why: Bot protection handling gap in extract tool. High-value reliability fix.
-- Draft comment: Your extract tool fails silently on bot challenges instead of propagating the error. I can add proper status propagation to match fetch.
-- Open: https://github.com/KnockOutEZ/wigolo/issues/1060
-
-### 3. [KnockOutEZ/wigolo #1062: fetch: plain-text / raw Markdown responses are escaped and their newlines collapsed (](https://github.com/KnockOutEZ/wigolo/issues/1062) — 8.0/10
-- KnockOutEZ/wigolo · 5,544 stars · our test stage: install
-- Why: Clear MCP fetch formatting issue. Simple to debug content-type handling.
-- Draft comment: The plain-text markdown parser is escaping raw strings and dropping newlines. I have a patch ready for your content-type handler.
-- Open: https://github.com/KnockOutEZ/wigolo/issues/1062
-
-### 4. [KnockOutEZ/wigolo #1061: agent: `max_tokens_out` and `include_full_markdown: false` are ignored whenever a `sc](https://github.com/KnockOutEZ/wigolo/issues/1061) — 8.0/10
-- KnockOutEZ/wigolo · 5,544 stars · our test stage: install
-- Why: MCP agent parameter override bug. Straightforward logic fix in Node/Python.
-- Draft comment: Token budgets and include_full_markdown are being overridden when schemas are present. I can fix this parameter precedence bug for you.
-- Open: https://github.com/KnockOutEZ/wigolo/issues/1061
+No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
 
 ## Scanned
 
 - Superteam: 6
 - CryptoJobs: 0
-- GitHub bounties: 0
+- GitHub bounties: 2
 - HN hiring: 0
-- MCP leads: 5
+- MCP leads: 0
 
 ## Human-only
 
-- Superteam requires a logged-in submission for: AI in Action: Share Your Workflows, Strategies & S, TokenPocket Holiday Creator Challenge 🎁, MultiHopper Build & Route Challenge | Up to $50,00, Superteam UK Internships with Startups, Build Station: Winter Challenge | Race Updates
+- Superteam requires a logged-in submission for: AI in Action: Share Your Workflows, Strategies & S, TokenPocket Holiday Creator Challenge 🎁, MultiHopper Build & Route Challenge | Up to $50,00
 
 ## Next action
 
