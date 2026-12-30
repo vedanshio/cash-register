@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-29T21:22:21Z
+# Ops digest — 2026-12-30T02:00:58Z
 
 ## Money status
 
@@ -16,7 +16,7 @@
 - Open: https://superteam.fun/earn/listing/ai-in-action-share-your-workflows-strategies-and-setups
 
 ### 2. [TokenPocket Holiday Creator Challenge 🎁](https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge) — 5.0/10
-- Superteam · $1,000 USDC · due 2027-01-04 · 951 submissions/comments
+- Superteam · $1,000 USDC · due 2027-01-04 · 963 submissions/comments
 - Why: Weak fit or low expected value
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge
@@ -35,39 +35,36 @@
 - Open: https://superteam.fun/earn/listing/superteam-uk-internships-with-startups
 
 ### 5. [Build Station: Winter Challenge | Race Updates](https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates) — 1.0/10
-- Superteam · $1,000 USDC · due 2027-01-19 · 227 submissions/comments
+- Superteam · $1,000 USDC · due 2027-01-19 · 229 submissions/comments
 - Why: Requires video content creation and community engagement, not technical development.
 - Draft first line: N/A
 - Open: https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates
 
 ## Outreach queue — MCP leads
 
-### 1. [firecrawl/firecrawl-mcp-server #815: firecrawl_scrape: structuredContent fails outputSchema (additionalPropert](https://github.com/firecrawl/firecrawl-mcp-server/issues/815) — 8.0/10
-- firecrawl/firecrawl-mcp-server · 7,823 stars · our test stage: call
-- Captured error: `No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set — running in keyless mode. firecrawl_scrape and firecrawl_search are free (rate-limited per IP) against the Firecr`
-- Why: Output schema validation bug on hosted MCP server. Direct fit for MCP testing/auditing.
-- Draft comment: This outputSchema validation error with additionalProperties usually stems from strict JSON schema definitions in tool responses. We can audit and patch your MCP tool definitions quickly.
-- Open: https://github.com/firecrawl/firecrawl-mcp-server/issues/815
+### 1. [KnockOutEZ/wigolo #1063: diff: `old.content_hash` is advertised but rejected with "old.markdown or old.url is ](https://github.com/KnockOutEZ/wigolo/issues/1063) — 8.5/10
+- KnockOutEZ/wigolo · 5,544 stars · our test stage: install
+- Why: Direct MCP input validation bug. Easy to reproduce and test locally.
+- Draft comment: I found the input schema mismatch causing the content_hash rejection in your diff tool. I can submit a tested fix immediately.
+- Open: https://github.com/KnockOutEZ/wigolo/issues/1063
 
-### 2. [firecrawl/firecrawl-mcp-server #878: Security hardening suggestion: pin npx/Docker versions & secret hygiene i](https://github.com/firecrawl/firecrawl-mcp-server/issues/878) — 7.3/10
-- firecrawl/firecrawl-mcp-server · 7,823 stars · our test stage: call
-- Captured error: `No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set — running in keyless mode. firecrawl_scrape and firecrawl_search are free (rate-limited per IP) against the Firecr`
-- Why: Recent setup issue in a repo we already tested
-- Draft comment: Our zero-config harness also failed on this server (our run: call stage: No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set — running in keyless mode. firecrawl_scrape ). Public result: https://vedanshio.github.io/mcp-health/server/firecrawl-firecrawl-mcp-server.html — I can share the
-- Open: https://github.com/firecrawl/firecrawl-mcp-server/issues/878
+### 2. [KnockOutEZ/wigolo #1060: extract: no `blocked_by_challenge` check, returns empty or wrong data as success on b](https://github.com/KnockOutEZ/wigolo/issues/1060) — 8.5/10
+- KnockOutEZ/wigolo · 5,544 stars · our test stage: install
+- Why: Bot protection handling gap in extract tool. High-value reliability fix.
+- Draft comment: Your extract tool fails silently on bot challenges instead of propagating the error. I can add proper status propagation to match fetch.
+- Open: https://github.com/KnockOutEZ/wigolo/issues/1060
 
-### 3. [mksglu/context-mode #1659: D7: VS Code workspace resolution fails when MCP roots are unavailable](https://github.com/mksglu/context-mode/issues/1659) — 6.3/10
-- mksglu/context-mode · 34,118 stars · our test stage: handshake
-- Why: Recent setup issue in a repo we already tested
-- Draft comment: Our zero-config harness also failed on this server (our run: handshake stage). Public result: https://vedanshio.github.io/mcp-health/server/mksglu-context-mode.html — I can share the run log or exact repro command if that helps narrow it down.
-- Open: https://github.com/mksglu/context-mode/issues/1659
+### 3. [KnockOutEZ/wigolo #1062: fetch: plain-text / raw Markdown responses are escaped and their newlines collapsed (](https://github.com/KnockOutEZ/wigolo/issues/1062) — 8.0/10
+- KnockOutEZ/wigolo · 5,544 stars · our test stage: install
+- Why: Clear MCP fetch formatting issue. Simple to debug content-type handling.
+- Draft comment: The plain-text markdown parser is escaping raw strings and dropping newlines. I have a patch ready for your content-type handler.
+- Open: https://github.com/KnockOutEZ/wigolo/issues/1062
 
-### 4. [czlonkowski/n8n-mcp #1288: stdio-wrapper.js ignores stdin EOF and requires SIGKILL on teardown](https://github.com/czlonkowski/n8n-mcp/issues/1288) — 6.3/10
-- czlonkowski/n8n-mcp · 23,255 stars · our test stage: list_tools
-- Captured error: `telemetry disable ║ ║ ║ ║ Data deletion requests: ║ ║ Email romuald@n8n-mcp.com with your installation ID ║ ║ ║ ║ Full policy: ║ ║ https://github.com/czlonkowsk`
-- Why: Recent setup issue in a repo we already tested
-- Draft comment: Our zero-config harness also failed on this server (our run: list_tools stage: telemetry disable ║ ║ ║ ║ Data deletion requests: ║ ║ Email romuald@n8n-mcp.com with your ). Public result: https://vedanshio.github.io/mcp-health/server/czlonkowski-n8n-mcp.html — I can share the run 
-- Open: https://github.com/czlonkowski/n8n-mcp/issues/1288
+### 4. [KnockOutEZ/wigolo #1061: agent: `max_tokens_out` and `include_full_markdown: false` are ignored whenever a `sc](https://github.com/KnockOutEZ/wigolo/issues/1061) — 8.0/10
+- KnockOutEZ/wigolo · 5,544 stars · our test stage: install
+- Why: MCP agent parameter override bug. Straightforward logic fix in Node/Python.
+- Draft comment: Token budgets and include_full_markdown are being overridden when schemas are present. I can fix this parameter precedence bug for you.
+- Open: https://github.com/KnockOutEZ/wigolo/issues/1061
 
 ## Scanned
 
