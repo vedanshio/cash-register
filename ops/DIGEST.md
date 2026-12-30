@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-30T09:35:59Z
+# Ops digest — 2026-12-30T17:49:46Z
 
 ## Money status
 
@@ -10,19 +10,19 @@
 ## Top paid work
 
 ### 1. [AI in Action: Share Your Workflows, Strategies & Setups](https://superteam.fun/earn/listing/ai-in-action-share-your-workflows-strategies-and-setups) — 9.0/10
-- Superteam · $750 USDG · due 2026-12-31 · 29 submissions/comments
+- Superteam · $750 USDG · due 2026-12-31 · 33 submissions/comments
 - Why: Fits existing MCP/AI/automation work
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/ai-in-action-share-your-workflows-strategies-and-setups
 
 ### 2. [TokenPocket Holiday Creator Challenge 🎁](https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge) — 5.0/10
-- Superteam · $1,000 USDC · due 2027-01-04 · 989 submissions/comments
+- Superteam · $1,000 USDC · due 2027-01-04 · 1012 submissions/comments
 - Why: Weak fit or low expected value
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge
 
 ### 3. [MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share](https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1) — 2.0/10
-- Superteam · $5,000 USDC · due 2027-01-11 · 128 submissions/comments
+- Superteam · $5,000 USDC · due 2027-01-11 · 129 submissions/comments
 - Why: Too broad, high competition, and requires long-term business development rather than technical delivery.
 - Draft first line: I can build the backend automation for your MultiHopper integration. Let's focus on the technical execution of your routing logic to ensure reliable onchain transaction flow.
 - Open: https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1
@@ -35,7 +35,7 @@
 - Open: https://superteam.fun/earn/listing/superteam-uk-internships-with-startups
 
 ### 5. [Build Station: Winter Challenge | Race Updates](https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates) — 1.0/10
-- Superteam · $1,000 USDC · due 2027-01-19 · 233 submissions/comments
+- Superteam · $1,000 USDC · due 2027-01-19 · 240 submissions/comments
 - Why: Requires video content creation and community engagement, not technical development.
 - Draft first line: N/A
 - Open: https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates
