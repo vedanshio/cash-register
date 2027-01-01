@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-31T15:29:37Z
+# Ops digest — 2027-01-01T02:55:08Z
 
 ## Money status
 
@@ -9,20 +9,20 @@
 
 ## Top paid work
 
-### 1. [AI in Action: Share Your Workflows, Strategies & Setups](https://superteam.fun/earn/listing/ai-in-action-share-your-workflows-strategies-and-setups) — 9.0/10
-- Superteam · $750 USDG · due 2026-12-31 · 41 submissions/comments
+### 1. [RaptorX Research Challenge 2027: Ask Better Questions. Find Better Alpha.](https://superteam.fun/earn/listing/raptorx-research-challenge-2027-ask-better-questions-find-better-alpha) — 8.8/10
+- Superteam · $500 USDC · due 2027-01-26 · 12 submissions/comments
 - Why: Fits existing MCP/AI/automation work
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
-- Open: https://superteam.fun/earn/listing/ai-in-action-share-your-workflows-strategies-and-setups
+- Open: https://superteam.fun/earn/listing/raptorx-research-challenge-2027-ask-better-questions-find-better-alpha
 
 ### 2. [TokenPocket Holiday Creator Challenge 🎁](https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge) — 5.0/10
-- Superteam · $1,000 USDC · due 2027-01-04 · 1072 submissions/comments
+- Superteam · $1,000 USDC · due 2027-01-04 · 1100 submissions/comments
 - Why: Weak fit or low expected value
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge
 
 ### 3. [MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share](https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1) — 2.0/10
-- Superteam · $5,000 USDC · due 2027-01-11 · 134 submissions/comments
+- Superteam · $5,000 USDC · due 2027-01-11 · 137 submissions/comments
 - Why: Too broad, high competition, and requires long-term business development rather than technical delivery.
 - Draft first line: I can build the backend automation for your MultiHopper integration. Let's focus on the technical execution of your routing logic to ensure reliable onchain transaction flow.
 - Open: https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1
@@ -35,7 +35,7 @@
 - Open: https://superteam.fun/earn/listing/superteam-uk-internships-with-startups
 
 ### 5. [Build Station: Winter Challenge | Race Updates](https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates) — 1.0/10
-- Superteam · $1,000 USDC · due 2027-01-19 · 247 submissions/comments
+- Superteam · $1,000 USDC · due 2027-01-19 · 253 submissions/comments
 - Why: Requires video content creation and community engagement, not technical development.
 - Draft first line: N/A
 - Open: https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates
@@ -54,7 +54,7 @@ No lead scored 5+/10 this run. Automated setup reports are not buyers; do not ch
 
 ## Human-only
 
-- Superteam requires a logged-in submission for: AI in Action: Share Your Workflows, Strategies & S, TokenPocket Holiday Creator Challenge 🎁, MultiHopper Build & Route Challenge | Up to $50,00, Superteam UK Internships with Startups, Build Station: Winter Challenge | Race Updates
+- Superteam requires a logged-in submission for: RaptorX Research Challenge 2027: Ask Better Questi, TokenPocket Holiday Creator Challenge 🎁, MultiHopper Build & Route Challenge | Up to $50,00, Superteam UK Internships with Startups, Build Station: Winter Challenge | Race Updates
 
 ## Next action
 
