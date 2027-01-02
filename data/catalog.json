@@ -38,7 +38,7 @@
     "usd_eth": 0.0006614981610351123,
     "usd_sol": 0.01750087504375219,
     "source": "live",
-    "updated_at": "2027-01-02T15:00:03Z"
+    "updated_at": "2027-01-02T15:10:06Z"
   },
   "tools": {
     "crypto-invoice-generator": {
@@ -202,5 +202,5 @@
     "release_file": "cash-register-bundle-v1.1.1.zip"
   },
   "manual_confirm_note": "Payments are confirmed by the founder (manual CSV, assisted by on-chain watchers). Allow a few minutes after paying.",
-  "generated_at": "2027-01-02T15:00:03Z"
+  "generated_at": "2027-01-02T15:10:06Z"
 }
