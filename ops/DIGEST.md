@@ -1,4 +1,4 @@
-# Ops digest — 2027-01-02T07:55:55Z
+# Ops digest — 2027-01-02T15:31:28Z
 
 ## Money status
 
@@ -10,13 +10,13 @@
 ## Top paid work
 
 ### 1. [RaptorX Research Challenge 2027: Ask Better Questions. Find Better Alpha.](https://superteam.fun/earn/listing/raptorx-research-challenge-2027-ask-better-questions-find-better-alpha) — 8.8/10
-- Superteam · $500 USDC · due 2027-01-26 · 101 submissions/comments
+- Superteam · $500 USDC · due 2027-01-26 · 117 submissions/comments
 - Why: Fits existing MCP/AI/automation work
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/raptorx-research-challenge-2027-ask-better-questions-find-better-alpha
 
 ### 2. [TokenPocket Holiday Creator Challenge 🎁](https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge) — 5.0/10
-- Superteam · $1,000 USDC · due 2027-01-04 · 1220 submissions/comments
+- Superteam · $1,000 USDC · due 2027-01-04 · 1266 submissions/comments
 - Why: Weak fit or low expected value
 - Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
 - Open: https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge
@@ -35,14 +35,38 @@
 - Open: https://superteam.fun/earn/listing/superteam-uk-internships-with-startups
 
 ### 5. [Build Station: Winter Challenge | Race Updates](https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates) — 1.0/10
-- Superteam · $1,000 USDC · due 2027-01-19 · 261 submissions/comments
+- Superteam · $1,000 USDC · due 2027-01-19 · 265 submissions/comments
 - Why: Requires video content creation and community engagement, not technical development.
 - Draft first line: N/A
 - Open: https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates
 
 ## Outreach queue — MCP leads
 
-No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
+### 1. [mksglu/context-mode #1681: setup FAIL: vscode (68b36a67fd15)](https://github.com/mksglu/context-mode/issues/1681) — 8.2/10
+- mksglu/context-mode · 34,118 stars · our test stage: handshake
+- Why: Recent setup issue in a repo we already tested
+- Draft comment: Our zero-config harness also failed on this server (our run: handshake stage). Public result: https://vedanshio.github.io/mcp-health/server/mksglu-context-mode.html — I can share the run log or exact repro command if that helps narrow it down.
+- Open: https://github.com/mksglu/context-mode/issues/1681
+
+### 2. [mksglu/context-mode #1689: setup FAIL: pi (49e4caddb3ed)](https://github.com/mksglu/context-mode/issues/1689) — 7.6/10
+- mksglu/context-mode · 34,118 stars · our test stage: handshake
+- Why: Recent setup issue in a repo we already tested
+- Draft comment: Our zero-config harness also failed on this server (our run: handshake stage). Public result: https://vedanshio.github.io/mcp-health/server/mksglu-context-mode.html — I can share the run log or exact repro command if that helps narrow it down.
+- Open: https://github.com/mksglu/context-mode/issues/1689
+
+### 3. [czlonkowski/n8n-mcp #1301: Free read-only review: two small install suggestions](https://github.com/czlonkowski/n8n-mcp/issues/1301) — 7.3/10
+- czlonkowski/n8n-mcp · 23,255 stars · our test stage: list_tools
+- Captured error: `telemetry disable ║ ║ ║ ║ Data deletion requests: ║ ║ Email romuald@n8n-mcp.com with your installation ID ║ ║ ║ ║ Full policy: ║ ║ https://github.com/czlonkowsk`
+- Why: Recent setup issue in a repo we already tested
+- Draft comment: Our zero-config harness also failed on this server (our run: list_tools stage: telemetry disable ║ ║ ║ ║ Data deletion requests: ║ ║ Email romuald@n8n-mcp.com with your ). Public result: https://vedanshio.github.io/mcp-health/server/czlonkowski-n8n-mcp.html — I can share the run 
+- Open: https://github.com/czlonkowski/n8n-mcp/issues/1301
+
+### 4. [mcp-use/mcp-use #3369: client(python): auto-reconnect skips MCP initialize after a stdio server exits](https://github.com/mcp-use/mcp-use/issues/3369) — 7.3/10
+- mcp-use/mcp-use · 10,966 stars · our test stage: handshake
+- Captured error: `ytics domains Manage server domains github Manage GitHub App access alerts Manage alert rules checklist Run publishing checks Account: login Sign in to Manufact`
+- Why: Recent setup issue in a repo we already tested
+- Draft comment: Our zero-config harness also failed on this server (our run: handshake stage: ytics domains Manage server domains github Manage GitHub App access alerts Manage alert ru). Public result: https://vedanshio.github.io/mcp-health/server/mcp-use-mcp-use.html — I can share the run log o
+- Open: https://github.com/mcp-use/mcp-use/issues/3369
 
 ## Scanned
 
@@ -50,7 +74,7 @@ No lead scored 5+/10 this run. Automated setup reports are not buyers; do not ch
 - CryptoJobs: 0
 - GitHub bounties: 0
 - HN hiring: 0
-- MCP leads: 0
+- MCP leads: 6
 
 ## Human-only
 
